@@ -446,8 +446,9 @@ const pad = n => String(n).padStart(2, '0');
 
 /* poster tipografi per item (canvas), dipakai di WebGL dan DOM */
 const posters = [], posterURL = [];
+const PS = 2;   // skala kanvas poster & label (resolusi 2×)
 function drawPoster(it, k, sh) {
-  const W = 600, Hh = 816, c = document.createElement('canvas'); c.width = W; c.height = Hh; const g = c.getContext('2d');
+  const W = 600, Hh = 816, c = document.createElement('canvas'); c.width = W * PS; c.height = Hh * PS; const g = c.getContext('2d'); g.scale(PS, PS);   // digambar 2× agar tajam saat didekati di HP
   const tone = TONES[k % TONES.length], bg = g.createLinearGradient(0, 0, 0, Hh);
   bg.addColorStop(0, tone[0]); bg.addColorStop(1, tone[1]); g.fillStyle = bg; g.fillRect(0, 0, W, Hh);
   const rg = g.createRadialGradient(300, 330, 10, 300, 330, 330); rg.addColorStop(0, 'rgba(240,214,160,.30)'); rg.addColorStop(1, 'rgba(240,214,160,0)');
@@ -603,7 +604,7 @@ scene.add(new THREE.HemisphereLight(0xfffdf6, 0xe9cfa6, 1.55), new THREE.Ambient
 const R = 18, RIN = 12.2, H = 6.2, STEP = Math.PI * 2 / 36;
 const DOOR_SLOT = 1, DOOR_TH = DOOR_SLOT * STEP, DOOR_W = 2.5, DOOR_H = 3.3, DOOR_G = DOOR_W / 2 / R;   // pintu masuk di dinding luar
 const PW = 1.36, PH = 1.36 * 763 / 567, PY = 2.45, DADO = .8;   // poster dinaikkan agar di atas panel dinding (dado)
-const canvasTex = (w, h, draw) => { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), c); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; };
+const canvasTex = (w, h, draw, s = 1) => { const c = document.createElement('canvas'); c.width = w * s; c.height = h * s; const g = c.getContext('2d'); g.scale(s, s); draw(g, c); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; };
 const vGrad = stops => canvasTex(4, 256, (g) => { const lg = g.createLinearGradient(0, 0, 0, 256); stops.forEach(([o, c]) => lg.addColorStop(o, c)); g.fillStyle = lg; g.fillRect(0, 0, 4, 256); });
 
 
@@ -1313,8 +1314,8 @@ function doorEase(x, opening) {
 const DOOR_OPEN = 1.85;
 const an = renderer.capabilities.getMaxAnisotropy();
 const loadImg = src => new Promise(res => { const im = new Image(); im.crossOrigin = 'anonymous'; im.onload = () => res(im); im.onerror = () => res(null); im.src = src; });
-const fitPoster = im => { const c = document.createElement('canvas'); c.width = 600; c.height = 816;   // potong cover (rata atas), tidak gepeng
-  const k = Math.max(600 / im.naturalWidth, 816 / im.naturalHeight); c.getContext('2d').drawImage(im, (600 - im.naturalWidth * k) / 2, 0, im.naturalWidth * k, im.naturalHeight * k); return c; };
+const fitPoster = im => { const c = document.createElement('canvas'); c.width = 600 * PS; c.height = 816 * PS;   // potong cover (rata atas), tidak gepeng
+  const k = Math.max(600 * PS / im.naturalWidth, 816 * PS / im.naturalHeight); c.getContext('2d').drawImage(im, (600 * PS - im.naturalWidth * k) / 2, 0, im.naturalWidth * k, im.naturalHeight * k); return c; };
 const texReady = fontsReady.then(() => Promise.all(ITEMS.map(async (it, i) => {
   let src, url = null;
   if (it.kind === 'Work' && it.poster !== 'name' && it.shots && it.shots.length) {   // karya: poster gabungan nama + screenshot desktop (melebar) & HP (meninggi)
@@ -1334,7 +1335,7 @@ const texReady = fontsReady.then(() => Promise.all(ITEMS.map(async (it, i) => {
     g.font = '500 58px Newsreader'; let f = 58; while (g.measureText(it.sub).width > 590 && f > 34) { f -= 2; g.font = `500 ${f}px Newsreader`; } g.fillText(it.sub, 30, 82);
     g.font = 'italic 400 54px Newsreader'; f = 54; while (g.measureText(it.title).width > 590 && f > 32) { f -= 2; g.font = `italic 400 ${f}px Newsreader`; } g.fillText(it.title, 30, 150);
     g.fillStyle = '#E0C488'; g.font = '500 40px Cinzel'; g.fillText(/^\d/.test(it.year) ? `${it.year} · WORK` : it.year, 30, 222);
-  });
+  }, PS);
   labelMats[i].opacity = 1; labelMats[i].needsUpdate = true; sceneVer++;
 }))).then(() => paintAll());
 
@@ -1600,7 +1601,7 @@ function updatePos() {
 
 function resize() {
   const w = innerWidth, h = innerHeight; sceneVer++;
-  renderer.setSize(w, h); if (composer) { composer.setPixelRatio(Math.min(devicePixelRatio, small() ? 1.5 : 2)); composer.setSize(w, h); }
+  renderer.setSize(w, h); if (composer) { composer.setPixelRatio(Math.min(devicePixelRatio, 2)); composer.setSize(w, h); }
   camera.aspect = w / h;
   // FOV vertikal dihitung dari target FOV horizontal 80°, dibatasi 60–70° → komposisi pintu + kandelar konsisten di semua rasio layar
   camera.fov = THREE.MathUtils.clamp(2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(40)) / camera.aspect) * 180 / Math.PI, 60, 70); camera.updateProjectionMatrix();
