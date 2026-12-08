@@ -1,0 +1,1822 @@
+<!doctype html>
+<html lang="en" class="pre">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rayhan Marsa.A · Portfolio</title>
+<meta name="description" content="The portfolio of Rayhan Marsa.A: selected websites and applications, presented in a three-dimensional gallery.">
+<meta name="theme-color" content="#0B0A09">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230B0A09'/%3E%3Cpath d='M32 9 55 32 32 55 9 32Z' fill='none' stroke='%23C8A764' stroke-width='3'/%3E%3Cpath d='M32 22 42 32 32 42 22 32Z' fill='%23C8A764'/%3E%3C/svg%3E">
+<!-- pratinjau saat link dibagikan. Setelah online, ganti "og.jpg" menjadi alamat lengkap, mis. https://domainanda.com/og.jpg -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rayhan Marsa.A · Portfolio">
+<meta property="og:description" content="The portfolio of Rayhan Marsa.A: selected websites and applications, presented in a three-dimensional gallery.">
+<meta property="og:image" content="og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A candlelit gallery corridor leading to a pair of carved wooden doors">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rayhan Marsa.A · Portfolio">
+<meta name="twitter:description" content="The portfolio of Rayhan Marsa.A: selected websites and applications, presented in a three-dimensional gallery.">
+<meta name="twitter:image" content="og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Newsreader:ital,wght@0,200..800;1,400&display=swap" rel="stylesheet">
+<style>
+html, body { background:#0B0A09; }
+:root {
+  --wall:#0B0A09; --ink:#F3EEE3; --ink-60:rgba(243,238,227,.62); --ink-35:rgba(243,238,227,.34); --ink-15:rgba(200,167,100,.22);
+  --chip-on:#D6BA7C; --chip-ink:#0B0A09; --drawer:#151311; --page:#0D0C0B; --band:#141210; --mat:#B8975A; --gold:#C8A764;
+  --pill:#D6BA7C; --pill-ink:#0B0A09; --accent:#D6BA7C; --accent-ink:#0B0A09; --add-hover:#E6CF98; --toggle:#D6BA7C;
+  --serif:"Newsreader", Georgia, serif; --mono:"Cinzel", "Trajan Pro", Georgia, serif; --cond:"Cormorant Garamond", "Garamond", Georgia, serif;   /* label huruf prasasti + judul serif klasik */
+  --u:min(calc(100vw / 1440), calc(100vh / 900)); --w:calc(100vw / 1440);
+  --ease:cubic-bezier(.2,.7,.2,1); --ease-io:cubic-bezier(.65,0,.35,1);
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+html, body { height:100%; overflow:hidden; color:var(--ink); -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; font-family:var(--serif); }
+button { font:inherit; color:inherit; background:none; border:0; cursor:pointer; }
+a { color:inherit; text-decoration:none; }
+:focus-visible { outline:1.5px solid var(--ink); outline-offset:3px; border-radius:4px; }
+svg { display:block; }
+.sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+[data-p] { background-size:cover; background-position:center top; background-repeat:no-repeat; background-color:#1A1815; }
+
+/* ---------- nav ---------- */
+.nav { position:fixed; top:0; left:0; right:0; height:calc(58 * var(--u)); display:flex; align-items:center; padding:0 calc(27 * var(--u)); z-index:30; transition:background .3s, box-shadow .3s; }
+body.ov .nav { background:var(--page); box-shadow:inset 0 -1px 0 var(--ink-15); }
+.logo { font:500 max(11px, calc(21 * var(--u)))/1 var(--serif); letter-spacing:-.01em; margin-right:calc(36 * var(--u)); min-height:24px; display:inline-flex; align-items:center; }
+.links { display:flex; gap:calc(22 * var(--u)); }
+.links a { font:400 max(11px, calc(13.5 * var(--u)))/1 var(--serif); opacity:.85; min-height:24px; display:inline-flex; align-items:center; transition:opacity .2s; }
+.links a:hover { opacity:1; }
+.right { margin-left:auto; display:flex; align-items:center; gap:calc(14 * var(--u)); }
+.search { width:calc(159 * var(--u)); min-width:120px; height:max(24px, calc(27 * var(--u))); border:1px solid var(--ink-35); border-radius:99px; padding:0 calc(6 * var(--u)) 0 calc(11 * var(--u)); display:flex; align-items:center; gap:calc(7 * var(--u)); font:400 max(11px, calc(12 * var(--u))) var(--serif); color:var(--ink-60); }
+.search svg { width:max(11px, calc(12 * var(--u))); height:max(11px, calc(12 * var(--u))); fill:none; stroke:currentColor; stroke-width:1.6; }
+.search span { flex:1; text-align:left; }
+kbd { font:400 max(11px, calc(9 * var(--u)))/1 var(--mono); border:1px solid var(--ink-15); border-radius:4px; padding:2px 4px; color:var(--ink-35); }
+.ic { width:max(24px, calc(26 * var(--u))); height:max(24px, calc(26 * var(--u))); display:grid; place-items:center; position:relative; }
+.ic svg { width:max(16px, calc(18 * var(--u))); height:max(16px, calc(18 * var(--u))); fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+
+/* ---------- galeri ---------- */
+#gallery { position:fixed; inset:0; touch-action:none; cursor:grab; }
+#gallery.drag { cursor:grabbing; }
+#gallery.hot { cursor:pointer; }
+#gallery canvas { display:block; width:100%; height:100%; transition:opacity .3s; }
+#veil { position:absolute; inset:0; background:var(--wall); pointer-events:none; }
+
+.gui { position:fixed; inset:0; z-index:20; pointer-events:none; transition:opacity .3s, visibility 0s; }
+body.ov .gui { opacity:0; visibility:hidden; transition:opacity .3s, visibility 0s .3s; }
+.gui button, .gui a { pointer-events:auto; }
+.ln { display:block; overflow:hidden; }
+.ln > span { display:block; }
+html.pre .ln > span { transform:translateY(105%); }
+html.pre .nav > *, html.pre .links a, html.pre .right > * { opacity:0; }
+.arrows { position:absolute; left:calc(27 * var(--u)); top:calc(262 * var(--u)); display:flex; flex-direction:column; gap:calc(10 * var(--u)); }
+.arr { width:max(24px, calc(50 * var(--u))); height:max(24px, calc(50 * var(--u))); border:1.5px solid var(--ink); border-radius:50%; display:grid; place-items:center; transition:background .25s, color .25s; }
+.arr:hover { background:var(--ink); color:var(--wall); }
+.arr svg { width:calc(20 * var(--u)); height:calc(20 * var(--u)); min-width:14px; min-height:14px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+.hint { position:absolute; right:calc(27 * var(--u)); bottom:calc(300 * var(--u)); text-align:right; font:400 max(12px, calc(12 * var(--u)))/1.65 var(--mono); letter-spacing:.12em; text-transform:uppercase; }
+.toggle { position:absolute; right:calc(29 * var(--u)); bottom:calc(245 * var(--u)); display:flex; gap:calc(2 * var(--u)); padding:calc(2 * var(--u)); border:1px solid var(--ink-35); border-radius:99px; }
+.toggle button { height:max(24px, calc(22 * var(--u))); padding:0 calc(14 * var(--u)); border-radius:99px; font:400 max(11px, calc(9.5 * var(--u)))/1 var(--mono); letter-spacing:.12em; transition:background .25s, color .25s; }
+.toggle button[aria-pressed=true] { background:var(--toggle); color:#0B0A09; }
+.cap { position:absolute; left:calc(25 * var(--u)); bottom:calc(30 * var(--u)); }
+.kicker { font:400 max(12px, calc(13 * var(--u)))/1.3 var(--mono); letter-spacing:.14em; width:max-content; margin:0 0 calc(10 * var(--u)) calc(3 * var(--u)); }
+.hrow { position:relative; }
+h1 { font:500 calc(108 * var(--u))/.92 var(--cond); letter-spacing:.015em; white-space:nowrap; width:max-content; padding-top:.04em; text-shadow:0 2px 24px rgba(0,0,0,.45); }
+h1 .wd { display:inline; }
+h1 { --h1-full:calc(108 * var(--u)); --h1-min:calc(50 * var(--u)); font-size:calc(var(--h1-full) * (1 - var(--tk, 0)) + var(--h1-min) * var(--tk, 0)); }   /* --tk diatur JS: ikut gerak kamera saat masuk/keluar galeri */
+.enter { font:400 max(12px, calc(13 * var(--u)))/1.3 var(--mono); letter-spacing:.12em; border-bottom:1px solid var(--ink); padding-bottom:calc(2 * var(--u)); min-height:24px; display:inline-flex; align-items:flex-end; white-space:nowrap; }
+.pill { position:fixed; left:0; top:0; z-index:25; pointer-events:none; background:var(--pill); color:var(--pill-ink); font:500 max(11px, calc(10 * var(--u)))/1 var(--mono); letter-spacing:.14em; padding:calc(7 * var(--u)) calc(13 * var(--u)); min-height:24px; display:flex; align-items:center; border-radius:99px; opacity:0; transition:opacity .12s; transform:translate(-50%, -50%); white-space:nowrap; }
+.pill.on { opacity:1; }
+
+/* ---------- halaman print ---------- */
+.sheet { position:fixed; inset:0; background:var(--page); overflow-y:auto; overflow-x:hidden; opacity:0; visibility:hidden; transition:opacity .4s var(--ease), visibility 0s .4s; }
+.sheet.on { opacity:1; visibility:visible; transition:opacity .45s var(--ease), visibility 0s; }
+#page { z-index:15; }
+#list { z-index:14; padding:calc(110 * var(--w)) calc(48 * var(--w)) calc(80 * var(--w)); }
+.pp { display:grid; grid-template-columns:calc(712 * var(--w)) calc(638 * var(--w)); padding-top:calc(96 * var(--w)); }
+.pp-left { position:sticky; top:calc(96 * var(--w)); align-self:start; padding-left:calc(184 * var(--w)); width:calc(544 * var(--w)); }
+.pp-img { width:calc(360 * var(--w)); aspect-ratio:3 / 4.08; margin-top:calc(10 * var(--w)); box-shadow:0 0 0 calc(10 * var(--w)) var(--mat), 0 calc(2 * var(--w)) calc(10 * var(--w)) calc(10 * var(--w)) rgba(0,0,0,.06); }
+.pp-meta { width:calc(360 * var(--w)); margin-top:calc(34 * var(--w)); display:flex; align-items:center; justify-content:space-between; font:400 max(11px, calc(11 * var(--w)))/1 var(--mono); }
+.pp-meta button { display:flex; align-items:center; gap:8px; min-height:24px; }
+.pp-meta svg { width:max(14px, calc(17 * var(--w))); height:max(14px, calc(17 * var(--w))); fill:none; stroke:currentColor; stroke-width:1.5; stroke-linejoin:round; }
+.dt { opacity:0; transform:translateY(8px); transition:opacity .5s var(--ease), transform .6s var(--ease); }
+.dt.on { opacity:1; transform:none; }
+.dt.on:nth-of-type(2) { transition-delay:.06s; } .dt.on:nth-of-type(3) { transition-delay:.12s; } .dt.on:nth-of-type(n+4) { transition-delay:.18s; }
+.pp-title { font:600 calc(46 * var(--w))/1 var(--cond); text-transform:uppercase; }
+.pp-artist { font:italic 400 max(11px, calc(19 * var(--w)))/1.3 var(--serif); margin-top:calc(6 * var(--w)); }
+.pp-desc { font:400 max(11px, calc(16 * var(--w)))/1.6 var(--serif); color:var(--ink-60); max-width:calc(560 * var(--w)); margin-top:calc(18 * var(--w)); }
+.pp-price { font:400 max(11px, calc(15 * var(--w)))/1 var(--mono); margin-top:calc(22 * var(--w)); }
+.band { margin-top:calc(70 * var(--w)); background:var(--band); padding:calc(36 * var(--w)) 0 calc(80 * var(--w)) calc(48 * var(--w)); }
+.band h2, #list h2 { font:600 calc(38 * var(--w))/1 var(--cond); text-transform:uppercase; }
+.band h2 { margin-left:calc(-15 * var(--w)); padding-left:calc(15 * var(--w)); }
+.cards { display:flex; gap:calc(87 * var(--w)); margin-top:calc(34 * var(--w)); }
+#list .cards { flex-wrap:wrap; row-gap:calc(46 * var(--w)); margin-top:calc(40 * var(--w)); }
+.card { width:calc(168 * var(--w)); min-width:120px; text-align:left; display:block; }
+.card .im { display:block; margin:calc(7 * var(--w)); aspect-ratio:3 / 4; box-shadow:0 0 0 calc(7 * var(--w)) var(--mat); transition:transform .35s var(--ease); }
+.card:hover .im { transform:translateY(calc(-4 * var(--w))); }
+.card .ct { display:block; font:500 max(11px, calc(14 * var(--w)))/1.3 var(--serif); margin-top:calc(18 * var(--w)); }
+.card .ca { display:block; font:italic 400 max(11px, calc(13.5 * var(--w)))/1.3 var(--serif); color:var(--ink-60); }
+.card .cp { display:block; font:400 max(11px, calc(11 * var(--w)))/1 var(--mono); margin-top:calc(8 * var(--w)); }
+.pp-kind { font:400 max(11px, calc(12 * var(--w)))/1 var(--mono); letter-spacing:.14em; color:var(--gold); margin-bottom:calc(12 * var(--w)); }
+#flyer { position:fixed; left:0; top:0; z-index:16; pointer-events:none; display:none; transform-origin:0 0; }
+
+
+/* ---------- UX tambahan ---------- */
+.lead { max-width:max(300px, calc(430 * var(--u))); margin:calc(14 * var(--u)) 0 0 calc(4 * var(--u)); display:flex; flex-direction:column; align-items:flex-start; }   /* satu blok rata kiri: judul → kalimat → VIEW ALL */
+.tag { font:italic 400 max(14px, calc(18 * var(--u)))/1.45 var(--serif); color:var(--ink); text-shadow:0 1px 12px rgba(0,0,0,.6); margin-bottom:calc(18 * var(--u)); }
+html.pre .lead { opacity:0; }
+#kick { transition:opacity .3s var(--ease); }
+.ld { position:absolute; left:50%; top:50%; transform:translate(-50%, -50%); text-align:center; font:400 12px/1 var(--mono); letter-spacing:.2em; text-transform:uppercase; color:var(--gold); }
+.ld i { display:block; width:140px; height:1px; margin:14px auto 0; background:var(--ink-15); position:relative; overflow:hidden; }
+.ld i::after { content:""; position:absolute; inset:0; width:40%; background:var(--gold); animation:ld 1.2s ease-in-out infinite; }
+@keyframes ld { from { transform:translateX(-100%); } to { transform:translateX(250%); } }
+.fail-box { display:none; position:fixed; inset:0; z-index:60; background:var(--wall); place-items:center; padding:24px; text-align:center; }
+html.fail .fail-box { display:grid; }
+.fail-box p { font:400 16px/1.5 var(--serif); color:var(--ink-60); max-width:380px; margin:12px auto 22px; }
+.fail-box h2 { font:600 34px/1 var(--cond); letter-spacing:.02em; }
+.fail-box .row { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+.fail-box a, .fail-box button { height:44px; padding:0 20px; border-radius:99px; display:inline-flex; align-items:center; font:500 14px/1 var(--mono); letter-spacing:.12em; border:1px solid var(--ink-35); }
+.fail-box a { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
+.hint { background:rgba(11,10,9,.66); padding:8px 12px; border-radius:4px; -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
+body.nogl #gallery, body.nogl .gui, body.nogl #tGal, body.nogl #room { display:none !important; }
+
+/* ---------- kaca: halaman detail & daftar memburamkan lorong di belakangnya ---------- */
+.sheet { background:radial-gradient(120% 80% at 80% 0%, rgba(214,186,124,.10), transparent 60%), radial-gradient(90% 70% at 0% 100%, rgba(74,18,25,.22), transparent 65%), rgba(10,9,8,.52);
+  -webkit-backdrop-filter:blur(26px) saturate(135%); backdrop-filter:blur(26px) saturate(135%); }
+.glass { background:linear-gradient(155deg, rgba(255,255,255,.075), rgba(255,255,255,.02)); border:1px solid rgba(214,186,124,.22); border-radius:22px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10), 0 30px 60px -20px rgba(0,0,0,.55); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); }
+.pp-right.glass { padding:calc(34 * var(--w)) calc(38 * var(--w)) calc(38 * var(--w)); margin:calc(-6 * var(--w)) calc(40 * var(--w)) 0 0; align-self:start; }
+.pp-meta.glass { padding:10px 14px; border-radius:99px; }
+.band { background:linear-gradient(rgba(255,255,255,.04), rgba(255,255,255,.01)); border-top:1px solid rgba(214,186,124,.18); }
+.card .im { transition:transform .35s var(--ease), box-shadow .35s; }
+.card:hover .im { box-shadow:0 0 0 calc(7 * var(--w)) var(--mat), 0 18px 40px -12px rgba(214,186,124,.35); }
+body.ov .nav { background:rgba(10,9,8,.45); -webkit-backdrop-filter:blur(18px) saturate(140%); backdrop-filter:blur(18px) saturate(140%); box-shadow:inset 0 -1px 0 rgba(214,186,124,.18); }
+.sheet.on .glass { animation:glassIn .6s var(--ease) both; }
+@keyframes glassIn { from { opacity:0; transform:translateY(14px); } }
+@media (prefers-reduced-motion: reduce) { .sheet.on .glass { animation:none; } }
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) { .sheet { background:rgba(13,12,11,.96); } }
+
+/* ---------- tampilan bersih ---------- */
+.toggle { display:none !important; }                 /* diganti LIHAT SEMUA + tombol kembali */
+.hint { bottom:calc(230 * var(--u)); transition:opacity .5s, visibility 0s; }
+body.compact .hint { opacity:0; visibility:hidden; transition:opacity .5s, visibility 0s .5s; }   /* petunjuk hilang setelah mulai berjalan */
+.back { font:400 max(11px, calc(11 * var(--w)))/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; color:var(--gold); margin-bottom:calc(18 * var(--w)); min-height:32px; }
+.back:hover { color:var(--ink); }
+.pp-left .back { display:flex; align-items:center; margin:0 0 calc(14 * var(--w)); }
+
+/* ---------- layar kecil ---------- */
+@media (max-width:819px), (orientation:portrait) and (max-width:1100px), (orientation:landscape) and (max-height:500px) {
+  :root { --u:1px; --w:1px; }
+  .nav { height:52px; padding:0 16px; }
+  .logo { font-size:19px; }
+  .links { margin-left:auto; gap:0; }   /* About tetap tampil di ponsel, di sisi kanan */
+  .links a { font-size:15px; min-height:44px; padding:0 4px; }
+  .right { gap:10px; margin-left:0; }
+  .hint { top:62px; left:16px; right:16px; bottom:auto; text-align:left; font-size:12px; }
+  .cap { left:14px; right:14px; bottom:100px; }
+  .kicker { font-size:12px; }
+  h1 { --h1-full:min(15.5vw, 14vh); line-height:.9; white-space:normal; }
+  h1 .wd { display:block; }
+  .enter { font-size:12px; }
+  .lead { max-width:none; margin:12px 0 0; }
+  .tag { font-size:15px; max-width:330px; margin-bottom:12px; }
+  .arrows { top:auto; left:16px; bottom:24px; flex-direction:row; gap:10px; }
+  .arr { width:44px; height:44px; }
+  .arr svg { width:18px; height:18px; }
+  .toggle { right:16px; bottom:30px; padding:2px; gap:2px; }
+  .toggle button { height:26px; padding:0 12px; font-size:11px; }
+  .pp { grid-template-columns:1fr; max-width:680px; margin:0 auto; padding:64px 20px 0; }
+  .pp-left { position:static; padding:0; width:auto; }
+  .pp-img { width:calc(100% - 16px); max-width:420px; margin:8px auto 0; box-shadow:0 0 0 8px var(--mat), 0 2px 10px 10px rgba(0,0,0,.06); }
+  .pp-meta { width:100%; max-width:420px; margin:28px auto 30px; }
+  .pp-right.glass { margin:0 0 0; padding:22px 18px 26px; border-radius:18px; }
+  .pp-title { font-size:36px; } .pp-artist { font-size:18px; } .pp-desc { font-size:14.5px; max-width:none; }
+  .band { padding:30px 0 60px max(20px, calc((100vw - 640px) / 2)); }
+  .band h2 { margin-left:0; padding-left:0; font-size:30px; }
+  .band .cards { overflow-x:auto; scroll-snap-type:x mandatory; gap:16px; padding-right:20px; }
+  .band .card { width:150px; flex:none; scroll-snap-align:start; }
+  #list { padding:80px 16px 60px; }
+  #list h2 { font-size:30px; }
+  #list .cards { display:grid; grid-template-columns:1fr 1fr; gap:28px 16px; }
+  #list .card { width:auto; min-width:0; }
+}
+@media (orientation:landscape) and (max-height:500px) {
+  h1 { --h1-full:min(9.5vw, 19vh); white-space:nowrap; }
+  h1 .wd { display:inline; }
+  .cap { bottom:18px; }
+  .hint { display:none; }
+  .tag { display:none; }
+  .arrows { left:auto; right:16px; bottom:24px; }
+  .toggle { top:60px; bottom:auto; }
+}
+@media (min-width:1101px) and (orientation:portrait) { h1 { --h1-full:calc(96 * var(--u)); } }
+@media (prefers-reduced-motion:reduce) {
+  *, *::before, *::after { transition:none !important; animation:none !important; }
+}
+/* ---------- judul ringkas setelah pengunjung mulai berjalan ---------- */
+.tag { transition:opacity .4s, max-height .6s var(--ease), margin .6s var(--ease); max-height:200px; overflow:hidden; }
+.lead { transition:opacity .5s var(--ease), transform .6s var(--ease), visibility 0s; }
+body.compact:not(.door) .tag { opacity:0; max-height:0; margin-bottom:0; pointer-events:none; }   /* saat menjelajah: kalimat dilipat, tinggal judul ringkas + VIEW ALL */
+body.compact:not(.door) .lead { margin-top:calc(10 * var(--u)); }
+.hint, .toggle { transition:bottom .6s var(--ease); }
+body.compact .hint { bottom:calc(230 * var(--u)); }
+body.compact .toggle { bottom:calc(175 * var(--u)); }
+@media (max-width:819px), (orientation:portrait) and (max-width:1100px), (orientation:landscape) and (max-height:500px) {
+  h1 { --h1-min:min(8.6vw, 6.8vh); }
+  body.compact .tag { opacity:0; max-height:0; margin-bottom:0; pointer-events:none; }
+  body.compact .lead { margin-top:0; }
+  body.compact .hint { bottom:auto; }
+  body.compact .toggle { bottom:30px; }
+}
+@media (orientation:landscape) and (max-height:500px) { h1 { --h1-min:min(4.6vw, 9vh); } body.compact .toggle { bottom:auto; } }
+@media (prefers-reduced-motion: reduce) { h1, .tag { transition:none; } }
+
+/* ---------- depan pintu ---------- */
+body.door .arrows, body.door .hint { opacity:0; visibility:hidden; pointer-events:none; }
+body.door .kicker { color:var(--gold); background:rgba(11,10,9,.62); padding:7px 12px 6px; border-radius:99px; -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }   /* ajakan masuk lebih terbaca di atas karpet & tali */
+body.door #enter { color:var(--gold); border-color:var(--gold); }   /* jalan pintas ke daftar karya langsung dari halaman awal */
+.arrows, #enter { transition:opacity .6s, visibility 0s; }
+/* tombol panah kiri/kanan disembunyikan; navigasi lewat gulir, seret, atau tombol panah keyboard */
+.arrows { display:none !important; }
+
+/* ---------- karya sebelumnya / berikutnya di halaman detail ---------- */
+.pp-step { display:flex; align-items:center; gap:4px; margin-left:-6px; }
+.pp-step button { width:32px; height:32px; justify-content:center; border-radius:50%; color:var(--ink-60); transition:color .25s, background .25s; }
+.pp-step button:hover { color:var(--gold); background:rgba(214,186,124,.1); }
+.pp-step svg { width:15px !important; height:15px !important; stroke-width:1.6 !important; }
+.pp-img { touch-action:pan-y; }
+/* ---------- screenshot proyek di halaman detail: desktop selebar panel, ponsel dua per baris ---------- */
+.pp-shots { display:grid; grid-template-columns:1fr 1fr; gap:max(10px, calc(14 * var(--w))); margin-top:max(22px, calc(34 * var(--w))); padding-top:max(18px, calc(26 * var(--w))); border-top:1px solid rgba(214,186,124,.22); }
+.pp-shots-h { grid-column:1 / -1; font:400 max(11px, calc(11 * var(--w)))/1 var(--mono); letter-spacing:.16em; color:var(--gold); }
+.pp-shots a { grid-column:1 / -1; display:block; border-radius:6px; overflow:hidden; border:1px solid rgba(214,186,124,.22); background:#1A1815; transition:border-color .25s; }
+.pp-shots a.tall { grid-column:auto; }
+.pp-shots a:hover { border-color:var(--gold); }
+.pp-shots img { display:block; width:100%; height:auto; }
+.pp-shots a { cursor:zoom-in; }
+/* penampil screenshot: kaca buram di atas halaman detail, dengan tombol kembali / berikutnya */
+.lb { position:fixed; inset:0; z-index:40; display:grid; place-items:center; padding:72px 84px 40px; opacity:0; visibility:hidden; transition:opacity .3s var(--ease), visibility 0s .3s;
+  background:radial-gradient(90% 70% at 85% 0%, rgba(214,186,124,.14), transparent 60%), radial-gradient(80% 70% at 0% 100%, rgba(74,18,25,.30), transparent 65%), rgba(10,9,8,.58);
+  -webkit-backdrop-filter:blur(24px) saturate(140%); backdrop-filter:blur(24px) saturate(140%); }
+.lb.on { opacity:1; visibility:visible; transition:opacity .3s var(--ease), visibility 0s; }
+.lb-fig { margin:0; padding:10px; border-radius:18px; background:linear-gradient(155deg, rgba(255,255,255,.10), rgba(255,255,255,.03)); border:1px solid rgba(214,186,124,.30);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14), 0 40px 80px -24px rgba(0,0,0,.7); max-width:100%; max-height:100%; display:flex; transition:transform .35s var(--ease); }
+.lb:not(.on) .lb-fig { transform:scale(.96); }
+.lb-fig img { display:block; max-width:min(1200px, calc(100vw - 188px)); max-height:calc(100vh - 132px); width:auto; height:auto; border-radius:10px; object-fit:contain; }
+.lb-top { position:absolute; top:0; left:0; right:0; height:64px; display:flex; align-items:center; justify-content:space-between; padding:0 20px 0 28px; }
+.lb-cap { font:400 max(11px, 12px)/1 var(--mono); letter-spacing:.16em; color:var(--gold); }
+.lb-btn { width:48px; height:48px; border-radius:99px; display:grid; place-items:center; color:var(--ink); font:400 20px/1 var(--serif); cursor:pointer;
+  background:linear-gradient(155deg, rgba(255,255,255,.12), rgba(255,255,255,.03)); border:1px solid rgba(214,186,124,.32);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14), 0 12px 30px -10px rgba(0,0,0,.6); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); transition:border-color .2s, background .2s, opacity .2s; }
+.lb-btn:hover { border-color:var(--gold); background:linear-gradient(155deg, rgba(214,186,124,.22), rgba(214,186,124,.06)); }
+.lb-btn:focus-visible { outline:2px solid var(--gold); outline-offset:3px; }
+.lb-btn[disabled] { opacity:.3; cursor:default; }
+.lb-nav { position:absolute; top:50%; transform:translateY(-50%); }
+.lb-prev { left:18px; } .lb-next { right:18px; }
+@media (max-width: 700px) {
+  .lb { padding:64px 12px 92px; }
+  .lb-fig { padding:6px; border-radius:14px; }
+  .lb-fig img { max-width:calc(100vw - 36px); max-height:calc(100vh - 170px); }
+  .lb-nav { top:auto; bottom:22px; transform:none; } .lb-prev { left:calc(50% - 62px); } .lb-next { right:calc(50% - 62px); }
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) { .lb { background:rgba(13,12,11,.96); } }
+
+/* ---------- footer (colophon galeri) di dasar halaman detail & daftar ---------- */
+.foot { position:relative; margin-top:calc(90 * var(--w)); padding:calc(64 * var(--w)) calc(184 * var(--w)) calc(36 * var(--w)); background:linear-gradient(rgba(255,255,255,.035), rgba(255,255,255,0)); border-top:1px solid rgba(214,186,124,.28);
+  opacity:0; transform:translateY(16px); transition:opacity .8s var(--ease), transform .9s var(--ease); }
+.foot.in { opacity:1; transform:none; }
+.foot::before { content:""; position:absolute; left:50%; top:0; width:9px; height:9px; background:var(--wall); border:1px solid var(--gold); transform:translate(-50%, -50%) rotate(45deg); }
+#list .foot { margin:calc(100 * var(--w)) calc(-48 * var(--w)) calc(-80 * var(--w)); }
+.band + .foot { margin-top:0; }
+.ft-grid { display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:calc(48 * var(--w)); }
+.ft-name { font:500 max(22px, calc(30 * var(--w)))/1 var(--serif); }
+.ft-line { font:italic 400 max(14px, calc(16 * var(--w)))/1.55 var(--serif); color:var(--ink-60); margin-top:14px; max-width:300px; }
+.ft-h { font:400 max(11px, calc(11 * var(--w)))/1 var(--mono); letter-spacing:.18em; color:var(--gold); margin-bottom:18px; }
+.ft-col a, .ft-col button { display:block; width:max-content; font:400 max(14px, calc(15.5 * var(--w)))/1.4 var(--serif); color:var(--ink-60); padding:4px 0; min-height:28px; background-image:linear-gradient(var(--gold), var(--gold)); background-size:0 1px; background-repeat:no-repeat; background-position:0 100%; transition:color .25s, background-size .35s var(--ease); }
+.ft-col a:hover, .ft-col button:hover { color:var(--ink); background-size:100% 1px; }
+.ft-base { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-top:calc(56 * var(--w)); padding-top:18px; border-top:1px solid var(--ink-15); font:400 max(11px, calc(11 * var(--w)))/1.5 var(--mono); letter-spacing:.12em; color:var(--ink-60); }
+@media (max-width:819px), (orientation:portrait) and (max-width:1100px), (orientation:landscape) and (max-height:500px) {
+  .foot { padding:48px 24px 28px; }
+  .band + .foot { margin-top:0; }
+  #list .foot { margin:72px -16px -60px; }
+  .ft-grid { grid-template-columns:1fr; gap:34px; }
+  .ft-base { flex-direction:column; gap:6px; margin-top:40px; }
+}
+@media (prefers-reduced-motion: reduce) { .foot { opacity:1; transform:none; transition:none; } }
+</style>
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#" id="logo">Altheon</a>
+  <nav class="links" aria-label="Main">
+    <a href="#" data-go="about">About</a>
+  </nav>
+  <div class="right">
+  </div>
+</header>
+
+<main id="gallery" aria-label="A 3D gallery of works and services"><div id="veil"><p class="ld" role="status">Preparing the gallery<i></i></p></div></main>
+<div class="fail-box" role="alert"><div>
+  <h2>THE GALLERY COULD NOT LOAD</h2>
+  <p>The connection may be slow, or this browser may not support 3D. Please reload the page, or reach me directly.</p>
+  <div class="row"><a href="https://wa.me/6287757856929" target="_blank" rel="noopener">MESSAGE ON WHATSAPP</a><button type="button" onclick="location.reload()">RELOAD</button></div>
+</div></div>
+<script>setTimeout(function () { if (!window.__ready) document.documentElement.classList.add('fail'); }, 10000);</script>
+
+<div class="gui">
+  <div class="arrows">
+    <button class="arr" id="prev" aria-label="Previous"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H4m5-5-5 5 5 5"/></svg></button>
+    <button class="arr" id="next" aria-label="Next"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></button>
+  </div>
+  <p class="hint" aria-live="polite"><span class="ln"><span id="h1t">Scroll or drag to wander</span></span><span class="ln"><span id="h2t">Select a work to view it closely</span></span></p>
+  <div class="toggle" role="group" aria-label="View">
+    <button id="tGal" aria-pressed="true">GALLERY</button><button id="tList" aria-pressed="false">INDEX</button>
+  </div>
+  <div class="cap">
+    <p class="kicker ln"><span id="kick">SELECTED WORKS</span></p>
+    <div class="hrow">
+      <h1 class="ln" id="hl"><span><span class="wd">PORTFOLIO</span></span></h1>
+    </div>
+    <div class="lead" id="lead">
+      <p class="tag">A curated collection of websites and applications, each one designed and built by Rayhan Marsa.A.</p>
+      <a class="enter ln" href="#" id="enter"><span>VIEW ALL →</span></a>
+    </div>
+  </div>
+</div>
+<div class="pill" id="pill">VIEW DETAILS</div>
+
+<section class="sheet" id="page" aria-label="Detail" aria-hidden="true">
+  <div class="pp">
+    <div class="pp-left">
+      <button class="back" type="button" id="ppBack">← Back to the gallery</button>
+      <div class="pp-img" id="ppImg" data-p="0" role="img"></div>
+      <div class="pp-meta dt glass">
+        <span class="pp-step"><button type="button" id="ppPrev" aria-label="Previous work"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H4m5-5-5 5 5 5"/></svg></button><span id="ppNum">01/09</span><button type="button" id="ppNext" aria-label="Next work"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></button></span>
+        <button type="button" id="room"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/></svg>View in the gallery</button>
+      </div>
+    </div>
+    <div class="pp-right dt glass" id="ppRight"></div>
+  </div>
+  <div class="band dt">
+    <h2>More from the collection</h2>
+    <div class="cards" id="colCards"></div>
+  </div>
+  <footer class="foot" aria-label="Footer">
+    <div class="ft-grid">
+      <div><p class="ft-name">Altheon</p><p class="ft-line">Websites and applications, crafted by Rayhan Marsa.A.</p></div>
+      <div class="ft-col"><p class="ft-h">CONTACT</p><a href="mailto:marsaarayhan@gmail.com">marsaarayhan@gmail.com</a><a href="https://wa.me/6287757856929" target="_blank" rel="noopener">WhatsApp</a></div>
+      <div class="ft-col"><p class="ft-h">GALLERY</p><button type="button" data-go="list">The full collection</button><button type="button" data-go="about">About</button></div>
+    </div>
+    <div class="ft-base"><span>© <span class="ft-yr">2026</span> Altheon · Banyuwangi, Indonesia</span><span>Designed &amp; built by Rayhan Marsa.A</span></div>
+  </footer>
+</section>
+
+<section class="sheet" id="list" aria-label="All works and services" aria-hidden="true">
+  <button class="back" type="button" data-go="gallery">← Back to the gallery</button>
+  <h2>The full collection</h2>
+  <div class="cards" id="listCards"></div>
+</section>
+
+<div id="flyer" data-p="0"></div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Screenshot viewer" aria-hidden="true">
+  <div class="lb-top"><span class="lb-cap" id="lbCap"></span><button type="button" class="lb-btn lb-x" id="lbX" aria-label="Close viewer">✕</button></div>
+  <figure class="lb-fig"><img id="lbImg" alt=""></figure>
+  <button type="button" class="lb-btn lb-nav lb-prev" id="lbPrev" aria-label="Previous screen">←</button>
+  <button type="button" class="lb-btn lb-nav lb-next" id="lbNext" aria-label="Next screen">→</button>
+</div>
+
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
+import { Reflector } from 'three/addons/objects/Reflector.js';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+
+/* ================= data: 10 "lukisan" = 4 karya + 4 layanan + proses + tentang =================
+   Isi `shots` dengan daftar screenshot proyek, mis. ['assets/app1-1.jpg', 'assets/app1-mobile.jpg']: semuanya tampil di halaman detail.
+   Poster karya dibuat otomatis dengan format yang sama: nama + screenshot desktop pertama (melebar) + screenshot HP pertama (meninggi).
+   poster: 'name' = poster hanya berisi nama aplikasi. `img` (opsional) = sampul khusus untuk lukisan non-karya. */
+const ITEMS = [
+  { kind: 'Work', title: 'Time Capsule', sub: 'Web app · Digital time capsule', year: '2026', motif: 'web', need: 'Web app', img: null,
+    shots: ['assets/timecapsule-1.jpg', 'assets/timecapsule-2.jpg', 'assets/timecapsule-3.jpg', 'assets/timecapsule-mobile-1.jpg'],
+    desc: 'A private place to write letters to the future. Users write a message, choose the exact date it may be opened, and seal it; the capsule stays locked until that moment, with a live countdown showing the time left.', meta: 'Live at timecapsule.my.id · Full case study in preparation' },
+  { kind: 'Work', title: 'Jinsei Work', sub: 'Website · Online store', year: '2026', motif: 'web', need: 'Toko online', img: null,
+    shots: ['assets/jinsei-1.jpg', 'assets/jinsei-2.jpg', 'assets/jinsei-3.jpg', 'assets/jinsei-mobile-1.jpg'],
+    desc: 'An online store for Jinsei Work, a streetwear label from Bali. Visitors browse new arrivals, collections and artist series, pick a colour and size on each product page, save favourites to a wishlist, and order directly through WhatsApp.', meta: 'Live at jinseiworks.web.id · Full case study in preparation' },
+  { kind: 'Work', title: 'Klinik Utama Intan', sub: 'Web app · Clinic system', year: '2026', motif: 'dash', need: 'Web app', img: null,
+    shots: ['assets/klinik-dashboard.jpg', 'assets/klinik-inventaris.jpg', 'assets/klinik-kasir.jpg', 'assets/klinik-home.jpg', 'assets/klinik-mobile-1.jpg'],
+    desc: 'An internal operations system for Klinik Utama Intan, an eye clinic. One sign-in opens five tools: optical admin for inventory, transactions, customers and reports; an optical cashier for sales, eyeglass prescriptions and printed receipts; pharmacy admin with batch-level stock, stock movements and stock-taking; a pharmacy cashier; and clinic settings. Staff accounts are created and managed by the clinic’s admin.', meta: 'Private system · Full case study in preparation' },
+  { kind: 'Work', title: 'Andini Pure Milk', sub: 'Web app · Point of sale & back office', year: '2026', motif: 'app', need: 'Web app', img: null,
+    shots: ['assets/andini-kasir.jpg', 'assets/andini-dashboard.jpg', 'assets/andini-produk.jpg', 'assets/andini-booth.jpg', 'assets/andini-mobile-1.jpg'],
+    desc: 'A point-of-sale and back-office system for Andini Pure Milk, a Banyuwangi dairy brand selling fresh milk, spiced STMJ and dairy snacks. Cashiers sell from a categorised menu with a running order; the admin console covers sales by segment, a seven-day cash flow, the product catalogue with SKUs and stock, discounts and promotions, booth locations, staff accounts and financial reports.', meta: 'Private system · Full case study in preparation' },
+  { kind: 'Service', title: 'Web', sub: 'Service 01', year: 'SERVICE', motif: 'web', need: 'Website', img: null,
+    desc: 'Marketing sites, web applications and dashboards, built on Next.js with performance you can measure.', meta: '' },
+  { kind: 'Service', title: 'Apps', sub: 'Service 02', year: 'SERVICE', motif: 'app', need: 'Aplikasi mobile', img: null,
+    desc: 'iOS and Android from a single codebase, carried all the way to the store.', meta: '' },
+  { kind: 'Service', title: 'Products', sub: 'Service 03', year: 'SERVICE', motif: 'steps', need: 'Produk / MVP', img: null,
+    desc: 'From idea to MVP: scope, design, build, launch, and refine.', meta: '' },
+  { kind: 'Service', title: 'Systems', sub: 'Service 04', year: 'SERVICE', motif: 'grid', need: 'Design system', img: null,
+    desc: 'Design systems and components your team can care for with ease.', meta: '' },
+  { kind: 'Process', title: 'Four steps', sub: 'From idea to launch', year: 'PROCESS', motif: 'steps', need: 'Website', img: null,
+    desc: 'Map (week 1): a ninety-minute workshop and a written scope. Design (weeks 1–2): interactive prototypes, never slides. Build (weeks 2–5): a fresh preview every Friday. Launch (week 6): deployment, store submission, and a complete handover of documents and access.',
+    meta: 'Clarity at every stage of the work' },
+  { kind: 'About', title: 'Rayhan Marsa.A', sub: 'Founder & Lead Developer at Altheon', year: 'ABOUT', motif: 'person', need: 'Website', img: null,
+    desc: 'I am Rayhan Marsa.A, founder and lead developer of Altheon, a technology studio that builds websites and applications for businesses that expect their digital tools to work as well as they look. I lead every project from the first conversation to launch, defining the scope, shaping the experience, writing the code, and seeing it into production. Each work in this gallery reflects the same standard: clear structure, considered design, and software built to last.',
+    meta: 'Banyuwangi, East Java, Indonesia (WIB) · Indonesian & English' },
+];
+/* versi aset: naikkan angka ini setiap kali file screenshot diganti, agar browser tidak memakai gambar lama dari cache */
+const ASSET_V = 2;
+ITEMS.forEach(it => { if (it.shots) it.shots = it.shots.map(u => `${u}?v=${ASSET_V}`); if (it.img) it.img = `${it.img}?v=${ASSET_V}`; });
+const TONES = [['#2A2620', '#0C0B0A'], ['#211F1C', '#090908'], ['#2E2719', '#0E0C08'], ['#1E1E1E', '#080808'], ['#2B2219', '#0D0A07'], ['#24221E', '#0A0A09']];
+
+const $ = id => document.getElementById(id);
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const MQ = matchMedia('(max-width:819px), (orientation:portrait) and (max-width:1100px), (orientation:landscape) and (max-height:500px)');
+const small = () => MQ.matches;
+const portraitSmall = () => MQ.matches && innerWidth < innerHeight;
+const esc = t => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+const pad = n => String(n).padStart(2, '0');
+
+/* poster tipografi per item (canvas), dipakai di WebGL dan DOM */
+const posters = [], posterURL = [];
+function drawPoster(it, k, sh) {
+  const W = 600, Hh = 816, c = document.createElement('canvas'); c.width = W; c.height = Hh; const g = c.getContext('2d');
+  const tone = TONES[k % TONES.length], bg = g.createLinearGradient(0, 0, 0, Hh);
+  bg.addColorStop(0, tone[0]); bg.addColorStop(1, tone[1]); g.fillStyle = bg; g.fillRect(0, 0, W, Hh);
+  const rg = g.createRadialGradient(300, 330, 10, 300, 330, 330); rg.addColorStop(0, 'rgba(240,214,160,.30)'); rg.addColorStop(1, 'rgba(240,214,160,0)');
+  g.fillStyle = rg; g.fillRect(0, 0, W, Hh);
+  const frames = () => { g.strokeStyle = 'rgba(200,167,100,.55)'; g.lineWidth = 2; g.strokeRect(18, 18, W - 36, Hh - 36); g.globalAlpha = .35; g.strokeRect(28, 28, W - 56, Hh - 56); g.globalAlpha = 1; };
+  if (sh && sh.desk) {   // poster karya: nama di atas + screenshot desktop & HP dalam bingkai gelap bergaris emas (sama untuk semua karya)
+    const shot = (im, x, y, w, h, bz, r) => {
+      g.save(); g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 34; g.shadowOffsetY = 16; g.fillStyle = '#0E0D0B';
+      g.beginPath(); g.roundRect(x - bz, y - bz, w + bz * 2, h + bz * 2, r + bz); g.fill(); g.restore();
+      g.strokeStyle = 'rgba(200,167,100,.6)'; g.lineWidth = 1.5; g.beginPath(); g.roundRect(x - bz, y - bz, w + bz * 2, h + bz * 2, r + bz); g.stroke();
+      g.save(); g.beginPath(); g.roundRect(x, y, w, h, r); g.clip();
+      const s = Math.max(w / im.naturalWidth, h / im.naturalHeight); g.drawImage(im, x + (w - im.naturalWidth * s) / 2, y, im.naturalWidth * s, im.naturalHeight * s); g.restore();
+    };
+    g.textAlign = 'center'; g.fillStyle = '#C8A764';
+    g.save(); g.translate(W / 2, 74); g.rotate(Math.PI / 4); g.fillRect(-5, -5, 10, 10); g.restore();
+    g.fillRect(W / 2 - 62, 73, 40, 1.5); g.fillRect(W / 2 + 22, 73, 40, 1.5);
+    g.fillStyle = '#F3EEE3'; let fs = 66; g.font = `italic 400 ${fs}px Newsreader`;
+    while (g.measureText(it.title).width > 500 && fs > 36) { fs -= 2; g.font = `italic 400 ${fs}px Newsreader`; }
+    g.fillText(it.title, W / 2, 158);
+    g.fillStyle = '#C8A764'; g.globalAlpha = .9; g.font = '400 17px Cinzel'; if ('letterSpacing' in g) g.letterSpacing = '3px';
+    g.fillText(it.sub.toUpperCase(), W / 2, 204); g.globalAlpha = 1; if ('letterSpacing' in g) g.letterSpacing = '0px';
+    const dw = sh.phone ? 440 : 512, dx = sh.phone ? 52 : (W - 512) / 2;
+    shot(sh.desk, dx, 262, dw, Math.round(dw / 1.6), 7, 6);
+    if (sh.phone) shot(sh.phone, 404, 404, 144, 312, 7, 16);
+    g.textAlign = 'left'; g.fillStyle = '#C8A764'; g.globalAlpha = .85; g.font = '400 18px Cinzel'; if ('letterSpacing' in g) g.letterSpacing = '3px';
+    g.fillText(`${it.year} · ${it.kind.toUpperCase()}`, 52, sh.phone ? 700 : 690); g.globalAlpha = 1; if ('letterSpacing' in g) g.letterSpacing = '0px';
+    frames(); return c;
+  }
+  if (it.poster === 'name' || it.kind === 'Work') {   // poster nama saja: nama besar di tengah, jenis proyek kecil di bawahnya
+    g.textAlign = 'center'; g.fillStyle = '#C8A764';
+    g.save(); g.translate(W / 2, 318); g.rotate(Math.PI / 4); g.fillRect(-7, -7, 14, 14); g.restore();
+    g.fillRect(W / 2 - 70, 317, 46, 1.5); g.fillRect(W / 2 + 24, 317, 46, 1.5);
+    g.fillStyle = '#F3EEE3'; let fs = 104; g.font = `italic 400 ${fs}px Newsreader`;
+    while (g.measureText(it.title).width > 480 && fs > 40) { fs -= 2; g.font = `italic 400 ${fs}px Newsreader`; }
+    g.fillText(it.title, W / 2, 440);
+    g.fillStyle = '#C8A764'; g.globalAlpha = .9; g.font = '400 21px Cinzel'; if ('letterSpacing' in g) g.letterSpacing = '4px';
+    g.fillText(it.sub.toUpperCase(), W / 2, 500); g.globalAlpha = 1;
+    g.strokeStyle = 'rgba(200,167,100,.55)'; g.lineWidth = 2; g.strokeRect(18, 18, W - 36, Hh - 36); g.globalAlpha = .35; g.strokeRect(28, 28, W - 56, Hh - 56); g.globalAlpha = 1;
+    return c;
+  }
+  g.strokeStyle = 'rgba(214,186,124,.9)'; g.fillStyle = 'rgba(214,186,124,.9)'; g.lineWidth = 3; g.lineJoin = 'round'; g.lineCap = 'round';
+  const m = it.motif;   // motif garis sederhana di tengah
+  g.save(); g.translate(300, 360);
+  if (m === 'web') { g.strokeRect(-150, -100, 300, 200); g.beginPath(); g.moveTo(-150, -66); g.lineTo(150, -66); g.stroke();
+    [-128, -110, -92].forEach(x => { g.beginPath(); g.arc(x, -83, 5, 0, 7); g.fill(); }); g.globalAlpha = .45; g.fillRect(-120, -36, 140, 14); g.fillRect(-120, -8, 200, 8); g.fillRect(-120, 10, 170, 8); g.globalAlpha = 1; g.strokeRect(-120, 40, 90, 34); }
+  else if (m === 'app') { g.beginPath(); g.roundRect(-70, -130, 140, 260, 22); g.stroke(); g.beginPath(); g.moveTo(-20, -112); g.lineTo(20, -112); g.stroke();
+    g.globalAlpha = .45; for (let r = 0; r < 3; r++) for (let q = 0; q < 3; q++) g.fillRect(-48 + q * 34, -80 + r * 34, 22, 22); g.globalAlpha = 1; g.beginPath(); g.arc(0, 104, 10, 0, 7); g.stroke(); }
+  else if (m === 'dash') { g.strokeRect(-160, -105, 320, 210); g.globalAlpha = .5; [60, 110, 80, 140, 100, 160].forEach((h, q) => g.fillRect(-130 + q * 42, 80 - h, 26, h)); g.globalAlpha = 1;
+    g.beginPath(); g.moveTo(-130, 40); g.lineTo(-60, -20); g.lineTo(10, 10); g.lineTo(120, -70); g.stroke(); }
+  else if (m === 'grid') { for (let r = 0; r < 3; r++) for (let q = 0; q < 3; q++) { g.globalAlpha = (r + q) % 2 ? .4 : .9; g.strokeRect(-120 + q * 84, -120 + r * 84, 72, 72); } g.globalAlpha = 1; }
+  else if (m === 'steps') { [-120, -40, 40, 120].forEach((x, q) => { g.beginPath(); g.arc(x, 0, 26, 0, 7); q === 3 ? g.fill() : g.stroke(); if (q < 3) { g.beginPath(); g.moveTo(x + 32, 0); g.lineTo(x + 48, 0); g.stroke(); } }); }
+  else if (m === 'person') { g.beginPath(); g.arc(0, -50, 54, 0, 7); g.stroke(); g.beginPath(); g.arc(0, 120, 110, Math.PI * 1.15, Math.PI * 1.85); g.stroke(); }
+  g.restore();
+  g.fillStyle = '#F3EEE3'; g.globalAlpha = .92; g.font = '500 128px "Cormorant Garamond"'; g.fillText(pad(k + 1), 40, 200);
+  g.globalAlpha = 1; g.fillStyle = '#C8A764'; g.font = '400 22px Cinzel'; g.fillText(it.kind.toUpperCase(), 44, 64); g.fillStyle = '#F3EEE3';
+  g.font = 'italic 400 54px Newsreader'; let fs = 54; while (g.measureText(it.title).width > 520 && fs > 30) { fs -= 2; g.font = `italic 400 ${fs}px Newsreader`; }
+  g.fillText(it.title, 40, 690);
+  g.globalAlpha = .7; g.font = '400 22px Cinzel'; g.fillText(it.sub.toUpperCase(), 42, 744);
+  g.globalAlpha = 1; g.strokeStyle = 'rgba(200,167,100,.55)'; g.lineWidth = 2; g.strokeRect(18, 18, W - 36, Hh - 36); g.globalAlpha = .35; g.strokeRect(28, 28, W - 56, Hh - 56); g.globalAlpha = 1;
+  return c;
+}
+
+function paint(el) { const u = posterURL[+el.dataset.p]; if (u && el.dataset.u !== u) { el.style.backgroundImage = `url("${u}")`; el.dataset.u = u; } }
+const paintAll = (root = document) => root.querySelectorAll('[data-p]').forEach(paint);
+
+/* ================= ruang 3D ================= */
+const gallery = $('gallery');
+let renderer, NOGL = false;   // tanpa WebGL: jatuh ke tampilan Daftar
+try { renderer = new THREE.WebGLRenderer({ antialias: true }); }
+catch (err) { NOGL = true; document.body.classList.add('nogl');
+  renderer = { setPixelRatio() {}, setSize() {}, render() {}, capabilities: { getMaxAnisotropy: () => 1 }, domElement: document.createElement('div') }; }
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.NoToneMapping;
+gallery.prepend(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#060505');
+scene.fog = new THREE.Fog('#060505', 10, 44);
+const camera = new THREE.PerspectiveCamera(56, 1, .05, 100);
+
+/* ================= realisme: pantulan logam, bloom lampu, vignette + grain film ================= */
+const glowC = (hex, k) => new THREE.Color(hex).multiplyScalar(k);
+let envMap = null, composer = null, bloom = null, film = null;
+let sceneVer = 0, lastSig = '', shadowSwing = NaN;   // render-on-demand: adegan 3D hanya dirender ulang bila kamera/pintu/tekstur/ukuran berubah
+if (!NOGL) {
+  // ruang pantul kecil: gelap dengan titik-titik lampu hangat, supaya kuningan berkilau seperti di lorong ini
+  const es = new THREE.Scene();
+  es.add(new THREE.Mesh(new THREE.BoxGeometry(20, 8, 20), new THREE.MeshBasicMaterial({ color: '#4A3A28', side: THREE.BackSide })));
+  const hot = new THREE.MeshBasicMaterial({ color: new THREE.Color('#FFD39A').multiplyScalar(7) });
+  for (let k = 0; k < 9; k++) { const a = k / 9 * Math.PI * 2, m = new THREE.Mesh(new THREE.SphereGeometry(.9, 12, 8), hot); m.position.set(6 * Math.cos(a), 3.2, 6 * Math.sin(a)); es.add(m); }
+  const bounce = new THREE.Mesh(new THREE.PlaneGeometry(16, 16), new THREE.MeshBasicMaterial({ color: '#4A1A1C' })); bounce.rotation.x = -Math.PI / 2; bounce.position.y = -3.9; es.add(bounce);
+  const band = new THREE.Mesh(new THREE.CylinderGeometry(9.5, 9.5, 1.6, 48, 1, true), new THREE.MeshBasicMaterial({ color: glowC('#E8C890', 1.6), side: THREE.BackSide })); band.position.y = .6; es.add(band);
+  const pm = new THREE.PMREMGenerator(renderer); envMap = pm.fromScene(es, .04).texture; pm.dispose();
+
+  const rt = new THREE.WebGLRenderTarget(2, 2, { type: THREE.HalfFloatType, samples: 4 });   // MSAA tetap aktif di jalur post-processing
+  composer = new EffectComposer(renderer, rt);
+  composer.addPass(new RenderPass(scene, camera));
+  if (!small()) {   // bayangan kontak & sudut (ambient occlusion GTAO), hanya di desktop karena berat
+    const ao = new GTAOPass(scene, camera, 2, 2);
+    ao.updateGtaoMaterial({ radius: .9, distanceExponent: 1.6, thickness: 1.6, scale: 2.2, samples: 12 });
+    ao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 6, rings: 2, samples: 12 });
+    ao.blendIntensity = 1;
+    const base = ao.render.bind(ao), hid = [], noop = () => {};
+    ao.render = (...a) => {   // pendar, sprite & bidang transparan tidak ikut menghasilkan bayangan; cermin lantai tidak dirender ulang
+      scene.traverseVisible(o => { const m = o.material; if (o.isSprite || (m && !Array.isArray(m) && m.transparent)) hid.push(o); });
+      hid.forEach(o => o.visible = false); const rb = reflectors.map(r => r.onBeforeRender); reflectors.forEach(r => r.onBeforeRender = noop);
+      base(...a); hid.forEach(o => o.visible = true); hid.length = 0; reflectors.forEach((r, k) => r.onBeforeRender = rb[k]); };
+    const aoSize = ao.setSize.bind(ao); ao.setSize = (w, h) => aoSize(Math.max(1, Math.round(w / 2)), Math.max(1, Math.round(h / 2)));   // AO dihitung di ½ resolusi lalu diperbesar (bayangan AO memang lembut)
+    composer.addPass(ao);
+  }
+  bloom = new UnrealBloomPass(new THREE.Vector2(2, 2), .16, .35, 1.0); composer.addPass(bloom);   // hanya nilai > 1 (lampu) yang berpendar
+  composer.addPass(new OutputPass());
+  film = new ShaderPass({ uniforms: { tDiffuse: { value: null }, t: { value: 0 }, vig: { value: .32 }, grain: { value: .03 }, expo: { value: .92 } },   // expo: eksposur keseluruhan (<1 = lebih gelap)
+    vertexShader: 'varying vec2 vUv; void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
+    fragmentShader: `uniform sampler2D tDiffuse; uniform float t, vig, grain, expo; varying vec2 vUv;
+      float h(vec2 p) { return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
+      void main() { vec4 c = texture2D(tDiffuse, vUv); float v = smoothstep(.9, .3, length((vUv - .5) * vec2(1.15, 1.)));
+        c.rgb *= mix(1. - vig, 1., v) * expo; c.rgb += (h(vUv * 917. + t) - .5) * grain; gl_FragColor = c; }` });
+  film.renderToScreen = true; composer.renderToScreen = false;   // film (grain + vinyet) digambar tiap frame di atas hasil render 3D yang disimpan
+}
+const metal = (color, rough = .3, inten = 1.5) => new THREE.MeshStandardMaterial({ color, metalness: 1, roughness: rough, envMap, envMapIntensity: inten });
+const glow = (hex, k) => new THREE.Color(hex).multiplyScalar(k);   // warna > 1 = sumber cahaya untuk bloom
+// tekstur detail (dipakai sebagai aoMap: menggelapkan halus tanpa mengganti warna dasar)
+const detailTex = (w, h, draw) => { const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'); draw(g, w, h);
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; return t; };
+const rnd = (a, b) => a + Math.random() * (b - a);
+const plasterImg = detailTex(512, 512, (g, w, h) => {
+  g.fillStyle = '#F2F2F2'; g.fillRect(0, 0, w, h);
+  for (let k = 0; k < 60; k++) { const x = rnd(0, w), y = rnd(0, h), r = rnd(30, 120), rg = g.createRadialGradient(x, y, 0, x, y, r);
+    rg.addColorStop(0, `rgba(0,0,0,${rnd(.03, .08)})`); rg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = rg;
+    for (const dx of [-w, 0, w]) for (const dy of [-h, 0, h]) { g.save(); g.translate(dx, dy); g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore(); } }
+  for (let k = 0; k < 26000; k++) { const v = rnd(0, 1); g.fillStyle = v < .5 ? `rgba(0,0,0,${rnd(.04, .12)})` : `rgba(255,255,255,${rnd(.04, .1)})`; g.fillRect(rnd(0, w), rnd(0, h), 1.2, 1.2); }
+}).image;
+const fiberImg = detailTex(256, 256, (g, w, h) => {
+  g.fillStyle = '#E6E6E6'; g.fillRect(0, 0, w, h);
+  for (let k = 0; k < 9000; k++) { const x = rnd(0, w), y = rnd(0, h), a = rnd(0, Math.PI), l = rnd(1.5, 4);
+    g.strokeStyle = Math.random() < .55 ? `rgba(0,0,0,${rnd(.1, .3)})` : `rgba(255,255,255,${rnd(.15, .35)})`; g.lineWidth = .8;
+    g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); g.stroke(); }
+}).image;
+const plankImg = detailTex(512, 512, (g, w, h) => {   // parket: 4 bilah per tile, ujung bersilang
+  const pw = w / 4;
+  for (let i = 0; i < 4; i++) { const off = (i % 2) * h / 2;
+    for (const y0 of [off - h, off]) { const v = rnd(185, 235) | 0; g.fillStyle = `rgb(${v},${v},${v})`; g.fillRect(i * pw, y0, pw, h);
+      for (let k = 0; k < 40; k++) { const x = i * pw + rnd(4, pw - 4); g.strokeStyle = `rgba(0,0,0,${rnd(.04, .14)})`; g.lineWidth = rnd(.6, 1.8);
+        g.beginPath(); g.moveTo(x, y0); g.bezierCurveTo(x + rnd(-6, 6), y0 + h * .33, x + rnd(-6, 6), y0 + h * .66, x + rnd(-3, 3), y0 + h); g.stroke(); }
+      g.fillStyle = 'rgba(0,0,0,.55)'; g.fillRect(i * pw, y0 + h - 2, pw, 2); }
+    g.fillStyle = 'rgba(0,0,0,.6)'; g.fillRect(i * pw, 0, 2, h); }
+}).image;
+const detail = (mat, img, rx, ry, k = 1) => { const t = new THREE.CanvasTexture(img); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rx, ry); t.anisotropy = 8;
+  mat.aoMap = t; mat.aoMapIntensity = k; mat.needsUpdate = true; return mat; };
+scene.add(new THREE.HemisphereLight(0xfffdf6, 0xe9cfa6, 1.55), new THREE.AmbientLight(0xfff6e6, .55));
+
+const R = 18, RIN = 12.2, H = 6.2, STEP = Math.PI * 2 / 36;
+const DOOR_SLOT = 1, DOOR_TH = DOOR_SLOT * STEP, DOOR_W = 2.5, DOOR_H = 3.3, DOOR_G = DOOR_W / 2 / R;   // pintu masuk di dinding luar
+const PW = 1.36, PH = 1.36 * 763 / 567, PY = 2.45, DADO = .8;   // poster dinaikkan agar di atas panel dinding (dado)
+const canvasTex = (w, h, draw) => { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), c); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; };
+const vGrad = stops => canvasTex(4, 256, (g) => { const lg = g.createLinearGradient(0, 0, 0, 256); stops.forEach(([o, c]) => lg.addColorStop(o, c)); g.fillStyle = lg; g.fillRect(0, 0, 4, 256); });
+
+
+/* ===== pencahayaan "dipanggang": cahaya NLAMP lampu gantung dihitung per titik dinding/lantai (jatuh 1/d², sudut datang,
+   kap mengarah ke bawah) + bayangan sudut di sambungan dinding-lantai-plafon. Sekali hitung saat muat, gratis saat jalan. ===== */
+const NLAMP = 12, MIDR = (R + RIN) / 2, LAMPS = [...Array(NLAMP)].map((_, k) => { const a = (k + .5) * Math.PI * 2 / NLAMP; return [MIDR * Math.cos(a), H - 1.4, MIDR * Math.sin(a)]; });
+const WARM = [1, .84, .62];
+function irr(px, py, pz, nx, ny, nz) {
+  let e = 0;
+  for (const [lx, ly, lz] of LAMPS) { const dx = lx - px, dy = ly - py, dz = lz - pz, d2 = dx * dx + dy * dy + dz * dz, d = Math.sqrt(d2);
+    const c = (dx * nx + dy * ny + dz * nz) / d; if (c <= 0) continue;
+    e += c / d2 * (Math.pow(Math.max(0, dy / d), .6) + .15); }
+  return e * 18 / NLAMP;   // terang total tetap seperti 18 lampu
+}
+const shadeTex = (W, Hc, f) => canvasTex(W, Hc, g => { const im = g.createImageData(W, Hc), d = im.data;
+  for (let j = 0; j < Hc; j++) for (let i = 0; i < W; i++) { const c = f(i, j), k = (j * W + i) * 4; d[k] = c[0]; d[k + 1] = c[1]; d[k + 2] = c[2]; d[k + 3] = 255; }
+  g.putImageData(im, 0, 0); });
+const lit = (alb, amb, gain, e, ao) => alb.map((a, ch) => Math.min(255, a * (amb + gain * e * WARM[ch]) * ao));
+function bakeCyl(rad, t0, tl, inward, W, Hc, alb) {
+  return shadeTex(W, Hc, (i, j) => { const th = Math.PI / 2 - (t0 + (i + .5) / W * tl), c = Math.cos(th), s = Math.sin(th), y = (1 - (j + .5) / Hc) * H;
+    const e = irr(rad * c, y, rad * s, inward ? -c : c, 0, inward ? -s : s);
+    const ao = (.4 + .6 * Math.min(1, y / .8)) * (.55 + .45 * Math.min(1, (H - y) / 1.4));
+    return lit(alb, .5, 17, e, ao); });
+}
+const bakeFloor = (N, alb) => shadeTex(N, N, (i, j) => { const X = ((i + .5) / N * 2 - 1) * R, Z = ((j + .5) / N * 2 - 1) * R, r = Math.hypot(X, Z);
+  if (r > R || r < RIN) return [6, 5, 4];
+  const ao = .4 + .6 * Math.min(1, Math.min(R - r, r - RIN) / .9);
+  return lit(alb, .45, 15, irr(X, 0, Z, 0, 1, 0), ao); });
+const WALL_ALB = [30, 26, 22];
+
+/* lantai kayu berpernis: pantulan kabur (glossy) dari Reflector + tekstur cahaya panggang + serat bilah */
+const reflectors = [], REF_K = () => (small() ? .25 : .35) * Math.min(devicePixelRatio, 2);   // pantulan lantai sudah kabur (glossy), resolusi rendah cukup
+const plankT = new THREE.CanvasTexture(plankImg); plankT.wrapS = plankT.wrapT = THREE.RepeatWrapping;
+function glossyFloor(geo, tex, rx, ry, refl = .3) {
+  const m = new Reflector(geo, { textureWidth: innerWidth * REF_K(), textureHeight: innerHeight * REF_K(), clipBias: .003, multisample: 0,
+    shader: {
+      uniforms: THREE.UniformsUtils.merge([THREE.UniformsLib.fog, { color: { value: null }, tDiffuse: { value: null }, textureMatrix: { value: null }, tFloor: { value: null }, tPlank: { value: null }, uRefl: { value: refl }, uRep: { value: new THREE.Vector2(rx, ry) } }]),
+      vertexShader: `uniform mat4 textureMatrix; varying vec4 vUv; varying vec2 vUv0;
+        #include <common>
+        #include <fog_pars_vertex>
+        void main() { vUv = textureMatrix * vec4(position, 1.); vUv0 = uv; vec4 mvPosition = modelViewMatrix * vec4(position, 1.); gl_Position = projectionMatrix * mvPosition;
+        #include <fog_vertex>
+        }`,
+      fragmentShader: `uniform vec3 color; uniform sampler2D tDiffuse, tFloor, tPlank; uniform float uRefl; uniform vec2 uRep; varying vec4 vUv; varying vec2 vUv0;
+        #include <common>
+        #include <fog_pars_fragment>
+        void main() {
+          float pl = texture2D(tPlank, vUv0 * uRep).r;
+          vec3 base = texture2D(tFloor, vUv0).rgb * mix(.72, 1., pl);
+          vec2 p = vUv.xy / vUv.w; vec3 r = vec3(0.);
+          for (int i = 0; i < 12; i++) { float a = float(i) * 2.39996, rr = .0015 + .007 * sqrt(float(i) / 12.); r += texture2D(tDiffuse, p + vec2(cos(a), sin(a) * 2.5) * rr).rgb; }
+          gl_FragColor = vec4(base + r / 12. * uRefl * mix(.55, 1., pl), 1.);
+          #include <tonemapping_fragment>
+          #include <colorspace_fragment>
+          #include <fog_fragment>
+        }` } });
+  m.material.fog = true; m.material.uniforms.tFloor.value = tex; m.material.uniforms.tPlank.value = plankT;
+  const own = m.onBeforeRender;   // lantai pantul lain disembunyikan saat merender pantulan ini (hindari render bersarang)
+  m.onBeforeRender = (...args) => { const o = reflectors.filter(r => r !== m && r.visible); o.forEach(r => r.visible = false); own.apply(m, args); o.forEach(r => r.visible = true); };
+  reflectors.push(m); return m;
+}
+{ // dinding luar, pilar dalam, lantai, plafon
+  const outer = new THREE.Mesh(new THREE.CylinderGeometry(R, R, H, 160, 1, true, Math.PI / 2 - DOOR_TH + DOOR_G, Math.PI * 2 - 2 * DOOR_G),
+    new THREE.MeshBasicMaterial({ map: bakeCyl(R, Math.PI / 2 - DOOR_TH + DOOR_G, Math.PI * 2 - 2 * DOOR_G, true, 1024, 128, WALL_ALB), side: THREE.BackSide }));
+  outer.position.y = H / 2; scene.add(outer); detail(outer.material, plasterImg, 56, 3, .9);
+  { // ambang di atas lubang pintu, UV disamakan dengan dinding supaya gradasinya menyambung
+    const hh = H - DOOR_H, geo = new THREE.CylinderGeometry(R, R, hh, 12, 1, true, Math.PI / 2 - DOOR_TH - DOOR_G, 2 * DOOR_G);
+    const pos = geo.attributes.position, uv = geo.attributes.uv;
+    for (let k = 0; k < uv.count; k++) uv.setY(k, (pos.getY(k) + hh / 2 + DOOR_H) / H);
+    const lintel = new THREE.Mesh(geo, detail(new THREE.MeshBasicMaterial({ map: bakeCyl(R, Math.PI / 2 - DOOR_TH - DOOR_G, 2 * DOOR_G, true, 16, 128, WALL_ALB), side: THREE.BackSide }), plasterImg, 1, 3, .9)); lintel.position.y = DOOR_H + hh / 2; scene.add(lintel);
+  }
+  const inner = new THREE.Mesh(new THREE.CylinderGeometry(RIN, RIN, H, 120, 1, true),
+    new THREE.MeshBasicMaterial({ map: bakeCyl(RIN, 0, Math.PI * 2, false, 768, 128, WALL_ALB), side: THREE.FrontSide }));
+  inner.position.y = H / 2; scene.add(inner); detail(inner.material, plasterImg, 38, 3, .9);
+  // lantai kayu berpernis: pantulan kabur (glossy) dari Reflector + cahaya panggang + serat bilah
+  const floorTex = bakeFloor(512, [22, 18, 14]);
+  const floor = glossyFloor(new THREE.CircleGeometry(R, 160), floorTex, 22, 22);
+  floor.rotation.x = -Math.PI / 2; scene.add(floor);
+  const ceil = new THREE.Mesh(new THREE.CircleGeometry(R, 160), new THREE.MeshBasicMaterial({ color: '#050404', side: THREE.BackSide }));
+  ceil.rotation.x = -Math.PI / 2; ceil.position.y = H + .005; scene.add(ceil);
+  // list kuningan: plint bawah + rel lukisan di dinding luar dan pilar
+  const brass = metal('#B8944F', .3, 1.6);
+  [[R - .01, THREE.BackSide, .14, .1, true], [R - .01, THREE.BackSide, 3.75, .025], [RIN + .01, THREE.FrontSide, .14, .1], [RIN + .01, THREE.FrontSide, 3.75, .025],
+   [R - .014, THREE.BackSide, DADO, .05, true], [RIN + .014, THREE.FrontSide, DADO, .05]]   // + rel dado
+    .forEach(([rr, side, y, h, gap]) => { const g = gap ? [Math.PI / 2 - DOOR_TH + DOOR_G + .004, Math.PI * 2 - 2 * DOOR_G - .008] : [0, Math.PI * 2];
+      const m = new THREE.Mesh(new THREE.CylinderGeometry(rr, rr, h, 160, 1, true, ...g), brass.clone()); m.material.side = side; m.position.y = y; scene.add(m); });
+  // panel dinding bawah (wainscot): bingkai list kuningan persegi di bawah rel dado, 2 panel per slot poster
+  const pan = [], PY0 = .27, PY1 = DADO - .14, TW = .022;
+  const panels = (r, n, off, dir, skip) => { for (let k = 0; k < n; k++) for (const q of [-1, 1]) {
+    const sl = Math.PI * 2 / n, c = (k + off) * sl + q * sl / 4, a0 = c - sl * .21, a1 = c + sl * .21, rr = r + dir * .01;
+    if (skip && Math.abs(Math.atan2(Math.sin(c - DOOR_TH), Math.cos(c - DOOR_TH))) < DOOR_G + sl * .25) continue;
+    for (const y of [PY0, PY1]) pan.push(new THREE.CylinderGeometry(rr, rr, TW, 24, 1, true, Math.PI / 2 - a1, a1 - a0).translate(0, y, 0));
+    for (const a of [a0, a1]) pan.push(new THREE.BoxGeometry(TW, PY1 - PY0 + TW, .016).rotateY(-(a + Math.PI / 2)).translate(rr * Math.cos(a), (PY0 + PY1) / 2, rr * Math.sin(a))); } };
+  panels(R, 36, 0, -1, true); panels(RIN, 24, .5, 1, false);
+  { const pm = brass.clone(); pm.side = THREE.DoubleSide; scene.add(new THREE.Mesh(mergeGeometries(pan.map(g => g.toNonIndexed())), pm)); }
+}
+
+
+/* ================= karpet wol: tile motif berulang (1,2 m sepanjang jalur × 2,2 m lebar) =================
+   lis tenun emas di tepi, motif belah ketupat + medali nada-sejenis di tengah, serat bulu karpet, jalur tengah sedikit pudar terinjak.
+   cahaya lampu dihitung per-vertex (sama dengan lantai), tepi karpet punya ketebalan. */
+const CARPET_W = 2.2, TILE_L = 1.2, CARPET_Y = .012;
+const carpetTex = (() => { const W = 512, Hh = 940;   // x = sepanjang jalur, y = melintang
+  const t = canvasTex(W, Hh, g => {
+    g.fillStyle = '#4A1219'; g.fillRect(0, 0, W, Hh);
+    const cy = Hh / 2, top = 128, bot = Hh - 128;
+    // motif belah ketupat bersambung (titik sudut di x=0 dan x=W supaya tile menyambung)
+    const diamond = (k, col, lw) => { g.strokeStyle = col; g.lineWidth = lw; g.beginPath(); g.moveTo(0 + k, cy); g.lineTo(W / 2, top + k); g.lineTo(W - k, cy); g.lineTo(W / 2, bot - k); g.closePath(); g.stroke(); };
+    diamond(0, '#2E070C', 12); diamond(22, '#5E1822', 4); diamond(34, '#38090F', 2);
+    // medali tengah + setengah medali di sambungan tile
+    const rosette = (x, rr) => { g.save(); g.translate(x, cy);
+      for (let k = 0; k < 8; k++) { g.rotate(Math.PI / 4); g.fillStyle = 'rgba(40,6,11,.75)'; g.beginPath(); g.ellipse(rr * .55, 0, rr * .42, rr * .16, 0, 0, Math.PI * 2); g.fill(); }
+      g.strokeStyle = 'rgba(150,100,55,.45)'; g.lineWidth = 3; g.beginPath(); g.arc(0, 0, rr, 0, Math.PI * 2); g.stroke();
+      g.strokeStyle = 'rgba(30,5,9,.8)'; g.lineWidth = 5; g.beginPath(); g.arc(0, 0, rr * .3, 0, Math.PI * 2); g.stroke(); g.restore(); };
+    rosette(W / 2, 92); rosette(0, 60); rosette(W, 60);
+    // lis tepi (atas & bawah, dicerminkan): pengikat gelap, pita tenun emas, garis tipis, baris titik
+    [0, 1].forEach(side => { const Y = y => side ? Hh - y : y, band = (y0, y1, c) => { g.fillStyle = c; g.fillRect(0, Math.min(Y(y0), Y(y1)), W, Math.abs(y1 - y0)); };
+      band(0, 12, '#22060A'); band(26, 66, '#A07F45');
+      for (let x = 0; x < W; x += 4) { g.fillStyle = (x / 4) % 2 ? 'rgba(80,58,25,.45)' : 'rgba(225,195,130,.35)'; g.fillRect(x, Math.min(Y(26), Y(66)), 2, 40); }   // tenunan
+      for (let y = 30; y < 66; y += 6) { g.fillStyle = 'rgba(60,40,15,.25)'; g.fillRect(0, Y(y), W, 1); }
+      band(88, 96, '#8E6F3A');
+      for (let x = 8; x < W; x += 16) { g.fillStyle = 'rgba(160,125,70,.55)'; g.fillRect(x, Math.min(Y(106), Y(114)), 8, 8); } });
+    // serat bulu karpet: bintik terang/gelap + goresan searah jalur
+    for (let k = 0; k < 90000; k++) { const v = Math.random(); g.fillStyle = v < .5 ? `rgba(0,0,0,${.05 + Math.random() * .12})` : `rgba(255,190,190,${.02 + Math.random() * .05})`; g.fillRect(Math.random() * W, Math.random() * Hh, 1, 1); }
+    for (let k = 0; k < 2500; k++) { const x = Math.random() * W, y = Math.random() * Hh; g.strokeStyle = `rgba(${Math.random() < .5 ? '0,0,0' : '255,200,200'},.06)`; g.lineWidth = 1;
+      g.beginPath(); g.moveTo(x, y); g.lineTo(x + 6 + Math.random() * 10, y + (Math.random() - .5) * 2); g.stroke(); }
+    // jalur tengah sedikit pudar (bulu terinjak)
+    const wear = g.createLinearGradient(0, 0, 0, Hh); wear.addColorStop(.3, 'rgba(255,215,210,0)'); wear.addColorStop(.5, 'rgba(255,215,210,.05)'); wear.addColorStop(.7, 'rgba(255,215,210,0)');
+    g.fillStyle = wear; g.fillRect(0, 0, W, Hh);
+  });
+  t.wrapS = THREE.RepeatWrapping; t.anisotropy = renderer.capabilities.getMaxAnisotropy(); return t; })();
+const carpetMat = detail(new THREE.MeshBasicMaterial({ map: carpetTex, vertexColors: true, side: THREE.DoubleSide }), fiberImg, TILE_L / .35, CARPET_W / .35, .55);
+const carpetEdgeMat = new THREE.MeshBasicMaterial({ color: '#21060A', side: THREE.DoubleSide });
+const lightFactor = e => WARM.map(w => Math.min(2.2, Math.pow(.45 + 15 * e * w, 2.2)));   // faktor cahaya panggang -> linear
+function gridGeo(S, P, at) {   // at(i, j) -> [x, y, z, u, v, rgb]
+  const pos = [], uv = [], col = [], idx = [];
+  for (let i = 0; i <= S; i++) for (let j = 0; j <= P; j++) { const [x, y, z, u, v, c] = at(i, j); pos.push(x, y, z); uv.push(u, v); col.push(...c); }
+  for (let i = 0; i < S; i++) for (let j = 0; j < P; j++) { const a = i * (P + 1) + j, b = a + P + 1; idx.push(a, b, a + 1, b, b + 1, a + 1); }
+  const geo = new THREE.BufferGeometry(); geo.setIndex(idx);
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); geo.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); geo.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+  geo.computeVertexNormals(); return geo;
+}
+let ceilTex;   // tekstur kaison plafon (dipakai juga di serambi)
+{ // plafon vintage (sederhana): panel cekung lebar berbingkai garis emas tipis, jalur tengah polos bergaris ganda, lis mahkota bergigi (dentil)
+  const NT = 24, cofferTex = canvasTex(256, 1024, (g, c) => { const W = 256, Hh = 1024, Y = v => Hh * (1 - v);   // v0 = sisi pilar dalam
+    g.fillStyle = 'rgb(62,47,33)'; g.fillRect(0, 0, W, Hh);
+    const gold = 'rgb(178,140,74)', line = (y, w = 2) => { g.fillStyle = gold; g.fillRect(0, y - w / 2, W, w); };
+    const coffer = (v0, v1) => { const x0 = 16, x1 = W - 16, y0 = Y(v1), y1 = Y(v0);
+      for (let s = 0; s < 3; s++) { const k = s * 8; g.fillStyle = `rgb(${54 - s * 8},${41 - s * 6},${29 - s * 4})`; g.fillRect(x0 + k, y0 + k, x1 - x0 - 2 * k, y1 - y0 - 2 * k); }   // undakan miring
+      g.strokeStyle = gold; g.lineWidth = 2; g.strokeRect(x0 + 30, y0 + 30, x1 - x0 - 60, y1 - y0 - 60); };
+    coffer(.06, .43); coffer(.57, .94);
+    line(Y(.47)); line(Y(.53));   // jalur tengah: garis emas ganda
+    const id = g.getImageData(0, 0, W, Hh), p = id.data; for (let k = 0; k < p.length; k += 4) { const n = rnd(-5, 5); p[k] += n; p[k + 1] += n; p[k + 2] += n; } g.putImageData(id, 0, 0);
+  });
+  cofferTex.wrapS = THREE.RepeatWrapping; cofferTex.anisotropy = 8; ceilTex = cofferTex;
+  const S = NT * 8, P = 24, th0 = 0;
+  const ceilMat = detail(new THREE.MeshBasicMaterial({ map: cofferTex, vertexColors: true, side: THREE.DoubleSide }), plasterImg, NT, 3, .6);
+  scene.add(new THREE.Mesh(gridGeo(S, P, (i, j) => { const th = th0 + i / S * Math.PI * 2, r = RIN + (R - RIN) * j / P, x = r * Math.cos(th), z = r * Math.sin(th);
+    return [x, H - .001, z, i / S * NT + .5, j / P, lightFactor(irr(x, H, z, 0, -1, 0)).map(f => Math.max(f, .32))]; }), ceilMat));
+  // lis mahkota (cornice) melingkar: cekung + manik emas + gigi dentil
+  const corMat = new THREE.MeshStandardMaterial({ color: '#4A3826', roughness: .75, side: THREE.DoubleSide }), bead = metal('#C09A55', .28, 1.6), dentM = metal('#8E6C37', .42, 1.2);
+  const CORN = [[0, -.62], [.025, -.6], [.03, -.55], [.05, -.53], [.055, -.47], [.07, -.45], [.075, -.36], [.1, -.34], [.16, -.27], [.24, -.17], [.3, -.1], [.33, -.06], [.35, -.05], [.36, -.02], [.38, 0]];
+  for (const [rr, dir] of [[R, -1], [RIN, 1]]) {
+    const lat = new THREE.Mesh(new THREE.LatheGeometry(CORN.map(([d, y]) => new THREE.Vector2(rr + dir * d, H + y)), 256), corMat); lat.raycast = () => {}; scene.add(lat);
+    for (const [d, y, t] of [[.078, -.355, .012]]) { const tr = new THREE.Mesh(new THREE.TorusGeometry(rr + dir * d, t, 6, 256), bead); tr.rotation.x = Math.PI / 2; tr.position.y = H + y; scene.add(tr); }
+    const N = Math.round(2 * Math.PI * rr / .1), dm = new THREE.InstancedMesh(new THREE.BoxGeometry(.045, .07, .05), dentM, N), o = new THREE.Object3D();
+    for (let k = 0; k < N; k++) { const a = k / N * Math.PI * 2; o.position.set((rr + dir * .08) * Math.cos(a), H - .41, (rr + dir * .08) * Math.sin(a)); o.rotation.y = -a; o.updateMatrix(); dm.setMatrixAt(k, o.matrix); }
+    dm.raycast = () => {}; scene.add(dm);
+  }
+}
+let makeChand;   // pembuat kandelar (dipakai juga di serambi)
+{ // karpet runner melingkar di jalur jalan + lampu gantung di atap
+  const MID = (R + RIN) / 2, CI = MID - 1.1, CO = MID + 1.1;
+  const NT = Math.round(2 * Math.PI * MID / TILE_L), S = 1440, P = 10;
+  scene.add(new THREE.Mesh(gridGeo(S, P, (i, j) => { const th = i / S * Math.PI * 2, r = CI + (CO - CI) * j / P, x = r * Math.cos(th), z = r * Math.sin(th);
+    return [x, CARPET_Y, z, i / S * NT, j / P, lightFactor(irr(x, 0, z, 0, 1, 0))]; }), carpetMat));
+  [CI, CO].forEach(r => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, CARPET_Y, 360, 1, true), carpetEdgeMat); m.position.y = CARPET_Y / 2; scene.add(m); });   // tebal tepi karpet
+
+  const haloTex = canvasTex(128, 128, g => { const rg = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+    rg.addColorStop(0, 'rgba(255,228,180,1)'); rg.addColorStop(.2, 'rgba(255,214,150,.55)'); rg.addColorStop(1, 'rgba(255,214,150,0)'); g.fillStyle = rg; g.fillRect(0, 0, 128, 128); });
+  const haloMat = new THREE.SpriteMaterial({ map: haloTex, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, color: glow('#ffffff', .6) });
+  /* lampu gantung kandelar kuningan antik: rantai, batang vas berbubut, 6 lengan S berukir, cawan, lilin & nyala, liontin kristal */
+  const brassMat = metal('#B8944F', .3, 1.6), candleMat = new THREE.MeshBasicMaterial({ color: '#D9CDB2' }), flameMat = new THREE.MeshBasicMaterial({ color: glow('#FFE2B0', 2.2) });
+  const crystalMat = new THREE.MeshStandardMaterial({ color: '#FFF6E8', metalness: .9, roughness: .04, envMap, envMapIntensity: 2.6 });
+  const V2 = (r, y) => new THREE.Vector2(r, y), lathe = (pts, seg = 24) => new THREE.LatheGeometry(pts.map(([r, y]) => V2(r, y)), seg);
+  const at = (geo, x, y, z) => { geo.translate(x, y, z); return geo; };
+  const yb = H - 1.4, ARM = 6, AR = .4, brass = [], candles = [], flames = [], crystals = [];
+  const medal = lathe([[.7, 0], [.66, -.012], [.62, -.016], [.58, -.012], [.54, -.02], [.47, -.024], [.42, -.018], [.38, -.03], [.31, -.036], [.26, -.03], [.22, -.045], [.16, -.05], [.12, -.065], [.07, -.075], [.03, -.08], [0, -.08]], 48).translate(0, H - .002, 0);   // medali plafon berundak
+  for (let y = H - .07, k = 0; y > yb + .42; y -= .05, k++) { const l = new THREE.TorusGeometry(.022, .006, 6, 12); if (k % 2) l.rotateY(Math.PI / 2); brass.push(at(l, 0, y, 0)); }   // rantai
+  brass.push(at(lathe([[0, .42], [.012, .42], [.03, .4], [.03, .37], [.014, .35], [.016, .3], [.045, .27], [.05, .24], [.02, .21], [.015, .16], [.06, .12], [.085, .07],
+    [.09, .03], [.07, 0], [.11, -.03], [.12, -.06], [.08, -.08], [.035, -.1], [.045, -.14], [.04, -.17], [.012, -.2], [.02, -.24], [.012, -.28], [0, -.3]]), 0, yb, 0));   // batang vas + bola bawah
+  brass.push(at(new THREE.TorusGeometry(AR * .55, .008, 8, 64).rotateX(Math.PI / 2), 0, yb - .05, 0));   // cincin penguat
+  for (let k = 0; k < ARM; k++) { const a = k / ARM * Math.PI * 2, c = Math.cos(a), s = Math.sin(a), P = (r, y) => new THREE.Vector3(r * c, yb + y, r * s);
+    brass.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([P(.08, -.04), P(.2, -.11), P(.34, -.08), P(AR, .02), P(AR, .1)]), 24, .011, 6));   // lengan S
+    const sc = []; for (let t = 0; t <= 1; t += .05) { const ang = t * Math.PI * 1.7, rr = .05 * (1 - t * .7); sc.push(P(.2 + Math.cos(ang) * rr * .6, -.17 + Math.sin(ang + Math.PI / 2) * rr)); }
+    brass.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([P(.16, -.1), ...sc]), 20, .006, 5));   // gulungan hias di bawah lengan
+    const x = AR * c, z = AR * s;
+    brass.push(at(lathe([[0, 0], [.03, 0], [.06, .02], [.065, .03], [.02, .02], [0, .02]], 16), x, yb + .1, z));   // cawan tetesan
+    candles.push(at(new THREE.CylinderGeometry(.017, .017, .1, 10), x, yb + .17, z));
+    flames.push(at(lathe([[0, 0], [.012, .012], [.014, .025], [.008, .045], [0, .06]], 10), x, yb + .22, z));
+    const cr = new THREE.OctahedronGeometry(.02, 0); cr.scale(1, 1.8, 1); crystals.push(at(cr, P(.3, 0).x, yb - .14, P(.3, 0).z));   // liontin kristal
+  }
+  { const cr = new THREE.OctahedronGeometry(.035, 0); cr.scale(1, 2, 1); crystals.push(at(cr, 0, yb - .38, 0)); }
+  const PARTS = [[[medal], Object.assign(brassMat.clone(), { side: THREE.DoubleSide })], [brass, brassMat], [candles, candleMat], [flames, flameMat], [crystals, crystalMat]].map(([gs, m]) => [mergeGeometries(gs.map(g => g.index ? g.toNonIndexed() : g)), m]);
+  const haloS = new THREE.SpriteMaterial({ map: haloTex, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, color: glow('#ffffff', .5) }), haloSoft = haloS.clone(); haloSoft.color = glow('#ffffff', .16);
+  makeChand = () => { const ch = new THREE.Group();
+    PARTS.forEach(([geo, m]) => { const mesh = new THREE.Mesh(geo, m); mesh.raycast = () => {}; ch.add(mesh); });
+    const halo = new THREE.Sprite(haloSoft); halo.scale.setScalar(1.1); halo.position.set(0, yb + .16, 0); ch.add(halo);
+    for (let j = 0; j < ARM; j++) { const b = j / ARM * Math.PI * 2, sp = new THREE.Sprite(haloS); sp.scale.setScalar(.2); sp.position.set(AR * Math.cos(b), yb + .245, AR * Math.sin(b)); ch.add(sp); }
+    return ch; };
+  for (let k = 0; k < NLAMP; k++) { const a = (k + .5) * Math.PI * 2 / NLAMP, ch = makeChand(); ch.position.set(MID * Math.cos(a), 0, MID * Math.sin(a)); ch.rotation.y = a; scene.add(ch); }
+}
+
+const glowTex = canvasTex(256, 512, g => {
+  g.save(); g.translate(128, 186); g.scale(1, 1.3);
+  const rg = g.createRadialGradient(0, 0, 0, 0, 0, 128);
+  rg.addColorStop(0, 'rgba(255,220,165,0.85)'); rg.addColorStop(.32, 'rgba(255,220,165,0.5)'); rg.addColorStop(.66, 'rgba(255,220,165,0.15)'); rg.addColorStop(1, 'rgba(255,220,165,0)');
+  g.fillStyle = rg; g.fillRect(-128, -186 / 1.3, 256, 512 / 1.3); g.restore();
+  g.globalCompositeOperation = 'destination-in';
+  const m = g.createLinearGradient(0, 0, 0, 512); m.addColorStop(0, 'rgba(0,0,0,1)'); m.addColorStop(.4, 'rgba(0,0,0,1)'); m.addColorStop(.7, 'rgba(0,0,0,.16)'); m.addColorStop(.9, 'rgba(0,0,0,0)'); m.addColorStop(1, 'rgba(0,0,0,0)');
+  g.fillStyle = m; g.fillRect(0, 0, 256, 512);
+});
+const shadowTex = canvasTex(256, 256, g => { const rg = g.createRadialGradient(128, 128, 0, 128, 128, 128);
+  rg.addColorStop(0, 'rgba(0,0,0,0.5)'); rg.addColorStop(.25, 'rgba(0,0,0,0.5)'); rg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = rg; g.fillRect(0, 0, 256, 256); });
+const glowMat = new THREE.MeshBasicMaterial({ map: glowTex, transparent: true, depthWrite: false, fog: true, opacity: .45 });
+const shadowMat = new THREE.MeshBasicMaterial({ map: shadowTex, transparent: true, depthWrite: false });
+/* bingkai lukisan lawas: kayu bersepuh emas berukir (manik, gulungan, pita, daun akantus) + ornamen sudut & tengah */
+const FR = .162;   // lebar bingkai dari tepi poster
+const goldify = src => { const c = document.createElement('canvas'); c.width = src.width; c.height = src.height; const g = c.getContext('2d');
+  const d = src.getContext('2d').getImageData(0, 0, c.width, c.height), p = d.data;
+  for (let k = 0; k < p.length; k += 4) { const h = p[k] / 255, a = h < .6 ? h / .6 : (h - .6) / .4, lo = h < .6 ? [34, 22, 10] : [169, 132, 63], hi = h < .6 ? [169, 132, 63] : [236, 198, 120];
+    p[k] = lo[0] + (hi[0] - lo[0]) * a; p[k + 1] = lo[1] + (hi[1] - lo[1]) * a; p[k + 2] = lo[2] + (hi[2] - lo[2]) * a; }
+  g.putImageData(d, 0, 0); return c; };
+const hcanvas = (w, h, draw) => { const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'); g.lineCap = g.lineJoin = 'round'; draw(g, w, h); return c; };
+const spiral = (g, cx, cy, r0, turns, sgn, a0) => { g.beginPath(); for (let k = 0; k <= 48; k++) { const t = k / 48, a = a0 + sgn * t * turns * Math.PI * 2, r = r0 * (1 - t * .8); g.lineTo(cx + Math.cos(a) * r, cy + Math.sin(a) * r); } g.stroke(); };
+const leaf = (g, x, y, len, wid, ang) => { g.save(); g.translate(x, y); g.rotate(ang); const lg = g.createLinearGradient(0, -wid, 0, wid);
+  lg.addColorStop(0, 'rgb(90,90,90)'); lg.addColorStop(.5, 'rgb(240,240,240)'); lg.addColorStop(1, 'rgb(90,90,90)'); g.fillStyle = lg;
+  g.beginPath(); g.moveTo(0, 0); g.bezierCurveTo(len * .3, -wid * 1.3, len * .75, -wid, len, 0); g.bezierCurveTo(len * .75, wid, len * .3, wid * 1.3, 0, 0); g.fill();
+  g.strokeStyle = 'rgb(70,70,70)'; g.lineWidth = 1.6; g.beginPath(); g.moveTo(len * .08, 0); g.lineTo(len * .9, 0); g.stroke();
+  for (let s = 1; s < 4; s++) { g.beginPath(); g.moveTo(len * s / 4.3, 0); g.lineTo(len * s / 4.3 + len * .12, -wid * .7); g.moveTo(len * s / 4.3, 0); g.lineTo(len * s / 4.3 + len * .12, wid * .7); g.stroke(); }
+  g.restore(); };
+// peta tinggi profil memanjang (u = sepanjang sisi, v = melintang profil; v0 = sisi dalam)
+const STRIP_H = hcanvas(256, 512, (g, W, Hh) => {
+  const band = (a, b) => [Hh * (1 - b), Hh * (b - a)], rep = f => { for (const dx of [-W, 0, W]) { g.save(); g.translate(dx, 0); f(); g.restore(); } };
+  let [y, h] = band(0, .12); g.fillStyle = 'rgb(18,18,18)'; g.fillRect(0, y, W, h);   // liner gelap
+  [y, h] = band(.12, .25); g.fillStyle = 'rgb(60,60,60)'; g.fillRect(0, y, W, h);       // manik bulat
+  for (let k = 0; k < 6; k++) rep(() => { const cx = (k + .5) * W / 6, cy = y + h / 2, rg = g.createRadialGradient(cx - 3, cy - 3, 1, cx, cy, h * .48);
+    rg.addColorStop(0, '#fff'); rg.addColorStop(.7, '#999'); rg.addColorStop(1, '#3a3a3a'); g.fillStyle = rg; g.beginPath(); g.ellipse(cx, cy, W / 13, h * .46, 0, 0, 7); g.fill(); });
+  [y, h] = band(.25, .55); g.fillStyle = 'rgb(66,66,66)'; g.fillRect(0, y, W, h);       // friz gulungan
+  g.save(); g.filter = 'blur(1.6px)'; g.strokeStyle = 'rgb(225,225,225)'; g.lineWidth = 8; const my = y + h / 2;
+  rep(() => { g.beginPath(); for (let x = 0; x <= W; x += 4) g.lineTo(x, my + Math.sin(x / W * Math.PI * 2) * h * .22); g.stroke();
+    spiral(g, W * .25, my - h * .02, h * .3, 1.1, 1, Math.PI * .5); spiral(g, W * .75, my + h * .02, h * .3, 1.1, 1, -Math.PI * .5);
+    leaf(g, W * .43, my + h * .1, W * .2, h * .1, -.5); leaf(g, W * .93, my - h * .1, W * .2, h * .1, .5); }); g.restore();
+  [y, h] = band(.55, .68); g.fillStyle = 'rgb(120,120,120)'; g.fillRect(0, y, W, h);    // pita terpilin
+  g.save(); g.beginPath(); g.rect(0, y, W, h); g.clip();
+  for (let k = -2; k < 10; k++) { const x = k * W / 8, lg = g.createLinearGradient(x, 0, x + W / 8, 0); lg.addColorStop(0, '#555'); lg.addColorStop(.55, '#f0f0f0'); lg.addColorStop(1, '#666');
+    g.fillStyle = lg; g.beginPath(); g.moveTo(x, y + h); g.lineTo(x + W / 8, y + h); g.lineTo(x + W / 8 + h * .8, y); g.lineTo(x + h * .8, y); g.fill(); } g.restore();
+  [y, h] = band(.68, 1); g.fillStyle = 'rgb(76,76,76)'; g.fillRect(0, y, W, h);         // daun akantus
+  g.save(); g.beginPath(); g.rect(0, y, W, h); g.clip(); g.filter = 'blur(.8px)';
+  for (let k = 0; k < 3; k++) rep(() => { const x = (k + .2) * W / 3; leaf(g, x, y + h * .95, h * .95, W / 9, -Math.PI / 2 + .35); leaf(g, x + W / 6, y + h * .9, h * .6, W / 14, -Math.PI / 2 - .2); }); g.restore();
+  const id = g.getImageData(0, 0, W, Hh), p = id.data; for (let k = 0; k < p.length; k += 4) { const n = rnd(-10, 10); p[k] = p[k + 1] = p[k + 2] = Math.max(0, Math.min(255, p[k] + n)); } g.putImageData(id, 0, 0);
+});
+// ornamen sudut: titik sudut di (40,216), lengan ke kanan & ke atas
+const drawCorner = (g, W) => { g.strokeStyle = '#fff'; g.fillStyle = '#fff'; g.filter = 'blur(1.2px)';
+  const cx = 40, cy = 216; for (let k = 0; k < 9; k++) leaf(g, cx, cy, 34, 9, -Math.PI / 2 + k * Math.PI / 16 - .05);   // kipas kerang
+  g.lineWidth = 9; spiral(g, cx + 70, cy - 4, 26, 1.15, -1, Math.PI / 2); spiral(g, cx + 4, cy - 70, 26, 1.15, 1, 0);
+  g.lineWidth = 7; g.beginPath(); g.moveTo(cx + 30, cy + 8); g.quadraticCurveTo(cx + 60, cy + 22, cx + 92, cy + 16); g.stroke();
+  g.beginPath(); g.moveTo(cx - 8, cy - 30); g.quadraticCurveTo(cx - 22, cy - 60, cx - 16, cy - 92); g.stroke();
+  leaf(g, cx + 98, cy + 6, 92, 13, -.08); leaf(g, cx - 6, cy - 98, 92, 13, -Math.PI / 2 + .08);
+  leaf(g, cx + 40, cy - 40, 40, 11, -Math.PI / 4); g.beginPath(); g.arc(cx + 8, cy - 8, 11, 0, 7); g.fill(); };
+const drawCenter = (g, W, Hh) => { g.strokeStyle = '#fff'; g.filter = 'blur(1.2px)'; const cx = W / 2, cy = Hh * .72;
+  for (let k = 0; k < 11; k++) leaf(g, cx, cy, 52, 9, -Math.PI + .15 + k * (Math.PI - .3) / 10);   // kerang tengah
+  g.lineWidth = 8; for (const s of [-1, 1]) { spiral(g, cx + s * 62, cy - 4, 22, 1.1, s, Math.PI / 2 + (s < 0 ? Math.PI : 0) * 0);
+    leaf(g, cx + s * 80, cy + 10, 120, 12, s < 0 ? Math.PI - .12 : .12); } };
+const ORN = [[hcanvas(256, 256, drawCorner), .31], [hcanvas(256, 128, drawCenter), .28]].map(([hc, S]) => {
+  const col = goldify(hc), g = col.getContext('2d'), d = g.getImageData(0, 0, col.width, col.height), hp = hc.getContext('2d').getImageData(0, 0, col.width, col.height).data;
+  for (let k = 0; k < d.data.length; k += 4) d.data[k + 3] = Math.min(255, hp[k + 3] * 1.4); g.putImageData(d, 0, 0);
+  const hk = hcanvas(hc.width, hc.height, gg => { gg.fillStyle = '#000'; gg.fillRect(0, 0, hc.width, hc.height); gg.drawImage(hc, 0, 0); });
+  const map = new THREE.CanvasTexture(col); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8;
+  const mat = new THREE.MeshStandardMaterial({ map, bumpMap: new THREE.CanvasTexture(hk), bumpScale: 3, metalness: 1, roughness: .36, envMap, envMapIntensity: 1.8, alphaTest: .45 });
+  return { mat, S, aspect: hc.height / hc.width };
+});
+const stripTex = (c, color) => { const t = new THREE.CanvasTexture(c); t.wrapS = THREE.RepeatWrapping; t.anisotropy = 8; if (color) t.colorSpace = THREE.SRGBColorSpace; return t; };
+const giltMat = new THREE.MeshStandardMaterial({ map: stripTex(goldify(STRIP_H), true), bumpMap: stripTex(STRIP_H), bumpScale: 3, metalness: 1, roughness: .38, envMap, envMapIntensity: 1.8 });
+// profil melintang [jarak keluar dari tepi poster, z, v]
+const PROF = [[-.008, .079, 0], [-.004, .088, .06], [.004, .094, .12], [.010, .100, .15], [.016, .107, .2], [.022, .100, .25], [.028, .101, .27], [.05, .106, .4], [.072, .112, .53],
+  [.078, .12, .56], [.086, .127, .62], [.094, .12, .68], [.104, .124, .73], [.122, .128, .82], [.14, .118, .9], [.153, .098, .95], [.16, .07, .98], [FR, .03, 1]];
+const frameGeo = (hw, hh, prof, period) => { const pos = [], uv = [], idx = [], C = [[-1, -1], [1, -1], [1, 1], [-1, 1]];
+  for (let s = 0; s < 4; s++) { const [ax, ay] = C[s], [bx, by] = C[(s + 1) % 4], dx = (bx - ax) / 2, dy = (by - ay) / 2, base = pos.length / 3;
+    prof.forEach(([d, z, v]) => { for (const [cx, cy] of [[ax, ay], [bx, by]]) { const x = cx * (hw + d), y = cy * (hh + d); pos.push(x, y, z); uv.push((x * dx + y * dy) / period, v); } });
+    for (let i = 0; i < prof.length - 1; i++) { const a0 = base + 2 * i; idx.push(a0, a0 + 2, a0 + 1, a0 + 1, a0 + 2, a0 + 3); } }
+  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); geo.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+  geo.setIndex(idx); geo.computeVertexNormals(); return geo; };
+const ornGeo = (o, places) => mergeGeometries(places.map(([x, y, rot]) => { const pg = new THREE.PlaneGeometry(o.S, o.S * o.aspect); pg.rotateZ(rot); pg.translate(x, y, .131); return pg; }));
+const HW = PW / 2, HH = PH / 2, OD = .058, cS = ORN[0].S * (128 - 40) / 256;   // garis tengah friz; offset pusat ornamen sudut
+const ornFrame = (HW, HH) => [[frameGeo(HW, HH, PROF, .1), giltMat],
+  [ornGeo(ORN[0], [[-1, -1, 0], [1, -1, Math.PI / 2], [1, 1, Math.PI], [-1, 1, -Math.PI / 2]].map(([sx, sy, r]) => { const c = Math.cos(r), s = Math.sin(r);
+    return [sx * (HW + OD) + cS * (c - s), sy * (HH + OD) + cS * (s + c), r]; })), ORN[0].mat],
+  [ornGeo(ORN[1], [[0, HH + OD + .018, 0], [0, -HH - OD - .018, Math.PI], [HW + OD + .018, 0, -Math.PI / 2], [-HW - OD - .018, 0, Math.PI / 2]]), ORN[1].mat]];
+const FRAME_PARTS = ornFrame(HW, HH);
+const glowGeo = (rr, sign) => { const geo = new THREE.PlaneGeometry(1.4 * PW, 1.3 * PH, 32, 1), p = geo.attributes.position;
+  for (let k = 0; k < p.count; k++) { const x = p.getX(k); p.setZ(k, sign * (rr - Math.sqrt(rr * rr - x * x))); } return geo; };
+const GLOW_OUT = glowGeo(17.98, 1), GLOW_IN = glowGeo(12.22, -1);
+const SHADOW_GEO = new THREE.PlaneGeometry(PW + 2 * FR + .32, PH + 2 * FR + .3), GLASS_GEO = new THREE.PlaneGeometry(PW, PH), PRINT_GEO = new THREE.PlaneGeometry(PW, PH);
+const glassMat = new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: .5,   // kaca bingkai: kilau diagonal, tanpa kabut
+  map: canvasTex(256, 340, g => { g.fillStyle = '#000'; g.fillRect(0, 0, 256, 340); g.save(); g.translate(128, 170); g.rotate(-.62);
+    const lg = g.createLinearGradient(-90, 0, 90, 0); lg.addColorStop(0, 'rgba(0,0,0,0)'); lg.addColorStop(.35, 'rgba(70,62,50,1)'); lg.addColorStop(.5, 'rgba(105,94,78,1)'); lg.addColorStop(.62, 'rgba(60,54,44,1)'); lg.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = lg; g.fillRect(-90 - 40, -300, 180, 600); const l2 = g.createLinearGradient(110, 0, 150, 0); l2.addColorStop(0, 'rgba(0,0,0,0)'); l2.addColorStop(.5, 'rgba(60,54,44,1)'); l2.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = l2; g.fillRect(110, -300, 40, 600); g.restore(); }) });
+const LABEL_W = 1.2, LABEL_GEO = new THREE.PlaneGeometry(LABEL_W, LABEL_W * 260 / 640);
+
+const printMats = ITEMS.map(() => new THREE.MeshBasicMaterial({ color: '#1A1815' }));
+const labelMats = ITEMS.map(() => new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, opacity: 0 }));
+const printMeshes = [], outerBySlot = [];
+function addGroup(angle, rad, outward, i, wall, slot) {
+  const g = new THREE.Group(); g.position.set(rad * Math.cos(angle), 0, rad * Math.sin(angle));
+  if (outward) g.lookAt(g.position.x * 2, 0, g.position.z * 2); else g.lookAt(0, 0, 0);
+  const glow = new THREE.Mesh(wall === 'out' ? GLOW_OUT : GLOW_IN, glowMat); glow.position.set(0, PY + .276 * PH, .005);
+  const sh = new THREE.Mesh(SHADOW_GEO, shadowMat); sh.position.set(.05, PY - .06, .01);
+  const pr = new THREE.Mesh(PRINT_GEO, printMats[i]); pr.position.set(0, PY, .077);
+  const lb = new THREE.Mesh(LABEL_GEO, labelMats[i]); lb.position.set(-PW / 2 + LABEL_W / 2, PY - PH / 2 - .42, .02);
+  const gz = new THREE.Mesh(GLASS_GEO, glassMat); gz.position.set(0, PY, .084); gz.raycast = () => {};
+  FRAME_PARTS.forEach(([geo, mat]) => { const m = new THREE.Mesh(geo, mat); m.position.set(0, PY, 0); m.raycast = () => {}; g.add(m); });
+  g.add(glow, sh, pr, gz, lb); scene.add(g);
+  pr.userData = { i, angle, wall, lb }; printMeshes.push(pr); if (wall === 'out') outerBySlot[slot] = pr;
+}
+// dinding luar: nomor karya diisi numberOuter() setelah pose kamera diketahui (01 = bingkai pertama yang terlihat)
+for (let s = 0; s < 36; s++) if (s !== DOOR_SLOT) addGroup(s * STEP, 17.98, false, 0, 'out', s);
+for (let k = 0; k < 24; k++) addGroup((k + .5) * Math.PI * 2 / 24, 12.22, true, ((23 - k + 24) % 24) % ITEMS.length, 'in', k);
+
+/* ================= tiang & tali pembatas museum (dipakai di lorong dan serambi) =================
+   tiang kuningan berbobot (alas kubah, tiang, kepala berleher, cincin kait) + tali beludru melengkung rantai,
+   ujung tali bertutup kuningan dengan kait yang mengait ke cincin tiang. */
+const BAR_TOP = .5;
+const velvetM = new THREE.MeshPhysicalMaterial({ color: '#7A1424', roughness: .85, sheen: 1, sheenRoughness: .3, sheenColor: new THREE.Color('#FF9AA8'), envMap, envMapIntensity: 1.1 });
+const barBrass = metal('#B8944F', .22, 1.8);
+const lathe = pts => new THREE.LatheGeometry(pts.map(([r, y]) => new THREE.Vector2(r, y)), 32);
+const T0 = BAR_TOP;
+const BAR_GEO = {
+  base: lathe([[0, 0], [.115, 0], [.12, .006], [.112, .018], [.085, .03], [.05, .042], [.03, .052], [.022, .066], [0, .066]]),
+  pole: new THREE.CylinderGeometry(.015, .017, T0 - .1, 16).translate(0, .066 + (T0 - .1) / 2, 0),
+  top: lathe([[0, T0 - .04], [.024, T0 - .04], [.026, T0 - .03], [.019, T0 - .02], [.016, T0 - .008], [.028, T0 + .006], [.036, T0 + .03], [.03, T0 + .055], [.012, T0 + .068], [0, T0 + .07]]),
+  ring: new THREE.TorusGeometry(.03, .006, 8, 28).rotateX(Math.PI / 2).translate(0, T0 - .065, 0),
+  cap: new THREE.CylinderGeometry(.03, .028, .06, 16).rotateZ(Math.PI / 2),
+  hook: new THREE.TorusGeometry(.016, .0055, 8, 18),
+};
+function makeBarrier(parent, posts, spans) {
+  const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), one = new THREE.Vector3(1, 1, 1), X1 = new THREE.Vector3(1, 0, 0);
+  const inst = (geo, mat, n) => { const m = new THREE.InstancedMesh(geo, mat, n); m.raycast = () => {}; parent.add(m); return m; };   // tidak menghalangi klik poster
+  const foot = inst(new THREE.PlaneGeometry(.48, .48).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ map: shadowTex, transparent: true, depthWrite: false, opacity: .95 }), posts.length);
+  const parts = ['base', 'pole', 'top', 'ring'].map(k => inst(BAR_GEO[k], barBrass, posts.length));
+  posts.forEach((p, i) => { M.makeTranslation(p.x, p.y, p.z); parts.forEach(m => m.setMatrixAt(i, M)); M.makeTranslation(p.x, p.y + .003, p.z); foot.setMatrixAt(i, M); });
+  const caps = inst(BAR_GEO.cap, barBrass, spans.length * 2), hooks = inst(BAR_GEO.hook, barBrass, spans.length * 2), tubes = [];
+  const yA = T0 - .077, ch = k => Math.cosh(k), K = 2.4, f = t => (ch(K * (t - .5)) - ch(K / 2)) / (1 - ch(K / 2));   // bentuk rantai (catenary), 1 di tengah, 0 di ujung
+  spans.forEach(([a, b], k) => {
+    const A = posts[a], B = posts[b], dir = new THREE.Vector3().subVectors(B, A).setY(0), len = dir.length(); dir.normalize();
+    const pa = A.clone().addScaledVector(dir, .075); pa.y = A.y + yA; const pb = B.clone().addScaledVector(dir, -.075); pb.y = B.y + yA;
+    const sag = .04 + .06 * len, pts = [];
+    for (let s = 0; s <= 16; s++) { const t = s / 16, v = pa.clone().lerp(pb, t); v.y -= sag * f(t); pts.push(v); }
+    const curve = new THREE.CatmullRomCurve3(pts); tubes.push(new THREE.TubeGeometry(curve, 32, .024, 14));
+    [[0, 1], [1, -1]].forEach(([t, sg], e) => { const P = curve.getPoint(t), T = curve.getTangent(t).multiplyScalar(sg);
+      Q.setFromUnitVectors(X1, T); M.compose(P.clone().addScaledVector(T, .018), Q, one); caps.setMatrixAt(k * 2 + e, M);
+      const Hk = P.clone().addScaledVector(T, -.034); Hk.y += .004; M.compose(Hk, Q, one); hooks.setMatrixAt(k * 2 + e, M); });
+  });
+  const rope = new THREE.Mesh(mergeGeometries(tubes), velvetM); tubes.forEach(g => g.dispose()); rope.raycast = () => {}; parent.add(rope);
+}
+{ // lorong: dua tiang di depan tiap poster, tali menyambung keliling (kecuali di depan pintu)
+  const D = .45, X = PW / 2 + .15, posts = [], rings = { out: [], in: [] };
+  printMeshes.forEach(pm => { const g = pm.parent; g.updateMatrixWorld();
+    [-X, X].forEach(x => { const w = new THREE.Vector3(x, 0, D).applyMatrix4(g.matrixWorld); rings[pm.userData.wall].push({ i: posts.length, w, a: Math.atan2(w.z, w.x) }); posts.push(w); }); });
+  const spans = [];
+  Object.entries(rings).forEach(([wall, r]) => { r.sort((p, q) => p.a - q.a); r.forEach((p, k) => { const q = r[(k + 1) % r.length];
+    if (wall === 'out') { const m = Math.atan2(p.w.z + q.w.z, p.w.x + q.w.x) - DOOR_TH; if (Math.abs(Math.atan2(Math.sin(m), Math.cos(m))) < .05) return; }
+    spans.push([p.i, q.i]); }); });
+  makeBarrier(scene, posts, spans);
+}
+
+const fontsReady = Promise.all([
+  document.fonts.load('500 58px Newsreader'), document.fonts.load('italic 400 54px Newsreader'), document.fonts.load('400 30px Cinzel'),
+  document.fonts.load('500 40px "Cormorant Garamond"'), document.fonts.load('600 40px "Cormorant Garamond"'),
+]).catch(() => {}).then(() => document.fonts.ready);
+
+/* ================= serambi + pintu ganda menuju lorong ================= */
+const FD = 11.5, FW = 6, FH = H;   // tinggi plafon serambi = lorong
+const doorL = new THREE.Group(), doorR = new THREE.Group();
+let FOYER = null, cullSets = null;
+function cullHidden() {   // pintu tertutup rapat → sisi seberang tak terlihat: lorong tidak dirender dari serambi, serambi tidak dirender dari lorong
+  if (!FOYER) return;
+  if (!cullSets) { FOYER.updateMatrixWorld(true); const bb = new THREE.Box3(), inv = FOYER.matrixWorld.clone().invert();
+    cullSets = { corridor: scene.children.filter(o => o !== FOYER && !o.isLight && o.visible),
+      // daun pintu, kusen dalam, ambang & karpet yang menembus pintu (menjorok ke sisi lorong) tetap tampil dari lorong
+      foyer: FOYER.children.filter(o => !o.isLight && o.visible && o !== doorL && o !== doorR && bb.setFromObject(o).applyMatrix4(inv).min.z > -.02) }; }
+  const closed = swingA === 0 && swingB === 0, outside = Math.hypot(camera.position.x, camera.position.z) > R;
+  cullSets.corridor.forEach(o => o.visible = !(closed && outside));
+  cullSets.foyer.forEach(o => o.visible = !(closed && !outside));
+}
+{
+  const foyer = new THREE.Group(); foyer.position.set(R * Math.cos(DOOR_TH), 0, R * Math.sin(DOOR_TH));
+  foyer.lookAt(foyer.position.x * 2, 0, foyer.position.z * 2); scene.add(foyer); FOYER = foyer;   // lokal +z = keluar lorong (ke dalam serambi)
+  const add = (m, x, y, z) => { m.position.set(x, y, z); foyer.add(m); return m; };
+  const brassM = metal('#B8944F', .28, 1.6), darkBrass = metal('#8A6A36', .4, 1.3);
+  // cahaya panggang serambi: 2 lampu Art Deco di dinding depan (koordinat lokal serambi) + bayangan sudut
+  const FL = [...[-1, 1].map(sd => [sd * (DOOR_W / 2 + .95), 2.3, .25]), [0, FH - 1.4, .9]];   // + kandelar serambi
+  const irrF = (px, py, pz, nx, ny, nz) => { let e = 0; for (const [lx, ly, lz] of FL) { const dx = lx - px, dy = ly - py, dz = lz - pz, d2 = dx * dx + dy * dy + dz * dz, d = Math.sqrt(d2);
+    const c = (dx * nx + dy * ny + dz * nz) / d; if (c > 0) e += c / (d2 + .7); } return e; };
+  const corner = (a, b) => (.45 + .55 * Math.min(1, a / .7)) * (.45 + .55 * Math.min(1, b / .7));
+  const wallAO = y => (.4 + .6 * Math.min(1, y / .8)) * (.55 + .45 * Math.min(1, (FH - y) / 1.2));
+  const bakeWall = (W, Hc, pt) => shadeTex(W, Hc, (i, j) => { const u = (i + .5) / W, y = (1 - (j + .5) / Hc) * FH, [x, z, n, cA, cB] = pt(u);
+    return lit(WALL_ALB, .42, 4.2, irrF(x, y, z, ...n), wallAO(y) * corner(cA, cB)); });
+  const mk = map => detail(new THREE.MeshBasicMaterial({ map }), plasterImg, 3, 2, .9);
+  const leftM = mk(bakeWall(128, 96, u => { const z = FD * (1 - u); return [-FW / 2, z, [1, 0, 0], z, FD - z]; }));
+  const rightM = mk(bakeWall(128, 96, u => { const z = FD * u; return [FW / 2, z, [-1, 0, 0], z, FD - z]; }));
+  const backM = mk(bakeWall(128, 96, u => { const x = -(u * FW - FW / 2); return [x, FD, [0, 0, -1], x + FW / 2, FW / 2 - x]; }));
+  const frontM = mk(bakeWall(192, 128, u => { const x = u * FW - FW / 2; return [x, .03, [0, 0, 1], x + FW / 2, FW / 2 - x]; }));
+  const foyFloorTex = shadeTex(128, 160, (i, j) => { const x = ((i + .5) / 128 - .5) * FW, z = FD * (j + .5) / 160;
+    return lit([22, 18, 14], .42, 3.6, irrF(x, 0, z, 0, 1, 0), corner(x + FW / 2, FW / 2 - x) * (.45 + .55 * Math.min(1, z / .7))); });
+  // lantai, langit-langit, dinding samping & belakang
+  add(glossyFloor(new THREE.PlaneGeometry(FW, FD), foyFloorTex, 3.75, FD / 1.6), 0, 0, FD / 2).rotation.x = -Math.PI / 2;
+  add(new THREE.Mesh(new THREE.PlaneGeometry(FW, FD), new THREE.MeshBasicMaterial({ color: '#040303' })), 0, FH + .01, FD / 2).rotation.x = Math.PI / 2;
+  add(new THREE.Mesh(new THREE.PlaneGeometry(FD, FH), leftM), -FW / 2, FH / 2, FD / 2).rotation.y = Math.PI / 2;
+  add(new THREE.Mesh(new THREE.PlaneGeometry(FD, FH), rightM), FW / 2, FH / 2, FD / 2).rotation.y = -Math.PI / 2;
+  add(new THREE.Mesh(new THREE.PlaneGeometry(FW, FH), backM), 0, FH / 2, FD).rotation.y = Math.PI;
+  // dinding depan berlubang pintu (bentuk U), UV mengikuti tinggi
+  const sh = new THREE.Shape([[-FW / 2, 0], [-DOOR_W / 2, 0], [-DOOR_W / 2, DOOR_H], [DOOR_W / 2, DOOR_H], [DOOR_W / 2, 0], [FW / 2, 0], [FW / 2, FH], [-FW / 2, FH]].map(([x, y]) => new THREE.Vector2(x, y)));
+  const fg = new THREE.ShapeGeometry(sh), fp = fg.attributes.position, fu = fg.attributes.uv;
+  for (let k = 0; k < fu.count; k++) fu.setXY(k, (fp.getX(k) + FW / 2) / FW, fp.getY(k) / FH);
+  add(new THREE.Mesh(fg, frontM), 0, 0, .02).castShadow = true;   // menahan sorot serambi agar tidak tembus ke lorong
+  // plint + rel kuningan di tiga dinding serambi
+  [[.14, .1], [3.75, .025]].forEach(([y, h]) => {
+    add(new THREE.Mesh(new THREE.BoxGeometry(.012, h, FD), brassM), -FW / 2 + .006, y, FD / 2);
+    add(new THREE.Mesh(new THREE.BoxGeometry(.012, h, FD), brassM), FW / 2 - .006, y, FD / 2);
+    add(new THREE.Mesh(new THREE.BoxGeometry(FW, h, .012), brassM), 0, y, FD - .006);
+  });
+  [-1, 1].forEach(sd => add(new THREE.Mesh(new THREE.BoxGeometry((FW - DOOR_W) / 2 - .2, .1, .012), brassM), sd * (DOOR_W / 2 + .1 + ((FW - DOOR_W) / 2 - .2) / 2), .14, .03));
+  const SHADOW_CAST = [doorL, doorR];   // objek yang menjatuhkan & menerima bayangan nyata
+  // kusen: lapisan dalam lubang + bingkai kuningan di kedua sisi
+  const lin = new THREE.MeshBasicMaterial({ color: '#0E0C0A' });
+  [-1, 1].forEach(sd => add(new THREE.Mesh(new THREE.BoxGeometry(.06, DOOR_H, .22), lin), sd * (DOOR_W / 2 + .03), DOOR_H / 2, -.04));
+  add(new THREE.Mesh(new THREE.BoxGeometry(DOOR_W + .12, .06, .22), lin), 0, DOOR_H + .03, -.04);
+  { // kusen depan: bingkai kayu bersepuh emas berukir (profil sama dengan bingkai lukisan, skala 1,4) + ornamen sudut atas & mahkota tengah
+    const K = 1.4, hw = DOOR_W / 2 / K, hh = DOOR_H / 2 / K, cas = new THREE.Group();
+    cas.add(new THREE.Mesh(frameGeo(hw, hh, PROF, .1), giltMat));   // sisi bawah berada di bawah lantai (tak terlihat)
+    cas.add(new THREE.Mesh(ornGeo(ORN[0], [[1, 1, Math.PI], [-1, 1, -Math.PI / 2]].map(([sx, sy, r]) => { const c = Math.cos(r), s = Math.sin(r);
+      return [sx * (hw + OD) + cS * (c - s), sy * (hh + OD) + cS * (s + c), r]; })), ORN[0].mat));
+    cas.add(new THREE.Mesh(ornGeo(ORN[1], [[0, hh + OD + .018, 0], [hw + OD + .018, 0, -Math.PI / 2], [-hw - OD - .018, 0, Math.PI / 2]]), ORN[1].mat));
+    cas.scale.setScalar(K); add(cas, 0, DOOR_H / 2, -.01);
+    const casIn = cas.clone(); casIn.rotation.y = Math.PI; add(casIn, 0, DOOR_H / 2, -.17);   // sisi lorong: bingkai ukir yang sama, menghadap ke dalam
+    SHADOW_CAST.push(cas); }
+  add(new THREE.Mesh(new THREE.BoxGeometry(DOOR_W, .02, .26), darkBrass), 0, .01, -.04);   // ambang bawah
+  // daun pintu mewah: mahoni berpernis (clearcoat), panel timbul 3D berbevel, list & manik bersepuh emas, medali karangan daun, belah ketupat, frieze manik
+  const woodTex = canvasTex(512, 1024, (g) => { const W = 512, Hh = 1024; g.fillStyle = '#36180B'; g.fillRect(0, 0, W, Hh);
+    for (let k = 0; k < 420; k++) { const x = rnd(0, W); g.strokeStyle = `rgba(${Math.random() < .55 ? '12,4,2' : '96,46,22'},${rnd(.1, .35)})`; g.lineWidth = rnd(.6, 2.6); g.beginPath();
+      g.moveTo(x, 0); g.bezierCurveTo(x + rnd(-12, 12), Hh * .33, x + rnd(-12, 12), Hh * .66, x, Hh); g.stroke(); }
+    for (let k = 0; k < 14; k++) { const x = rnd(0, W), y = rnd(0, Hh); g.strokeStyle = 'rgba(20,8,4,.25)'; g.lineWidth = 1.2; g.beginPath(); g.ellipse(x, y, rnd(6, 16), rnd(30, 80), 0, 0, 7); g.stroke(); } });
+  woodTex.wrapS = woodTex.wrapT = THREE.RepeatWrapping; woodTex.repeat.set(.9, .45); woodTex.anisotropy = 8;
+  const woodMat = new THREE.MeshPhysicalMaterial({ map: woodTex, roughness: .5, clearcoat: 1, clearcoatRoughness: .3, envMap, envMapIntensity: .55 });
+  const giltDoor = metal('#C9A055', .26, 1.8), edgeMat = new THREE.MeshPhysicalMaterial({ color: '#241007', roughness: .5, clearcoat: .6, envMap, envMapIntensity: .6 });
+  const LW = DOOR_W / 2 - .012, LH = DOOR_H - .025, LT = .07, leafGeo = new THREE.BoxGeometry(LW, LH, LT);
+  const PX = (px) => (px / 512 - .5) * LW, PY = (py) => (.5 - py / 1360) * LH, FZ = LT / 2;
+  const outline = (x0, y0, x1, y1, arch, o = 0) => { const s = new THREE.Shape(); x0 -= o; x1 += o; y0 -= o; y1 += o;
+    if (arch) { const r = (x1 - x0) / 2; s.moveTo(x0, y0); s.lineTo(x1, y0); s.lineTo(x1, y1 - r); s.absarc((x0 + x1) / 2, y1 - r, r, 0, Math.PI, false); s.lineTo(x0, y0); }
+    else { s.moveTo(x0, y0); s.lineTo(x1, y0); s.lineTo(x1, y1); s.lineTo(x0, y1); s.lineTo(x0, y0); } return s; };
+  const loop = (shape, z, r, seg = 160) => new THREE.TubeGeometry(new THREE.CatmullRomCurve3(shape.getSpacedPoints(seg).slice(0, -1).map(p => new THREE.Vector3(p.x, p.y, z)), true, 'catmullrom', .02), seg * 2, r, 8, true);
+  const beadsOn = (shape, z, step, r, out) => { const pts = shape.getSpacedPoints(Math.round(shape.getLength() / step)); pts.pop();
+    pts.forEach(p => out.push(new THREE.SphereGeometry(r, 8, 6).translate(p.x, p.y, z))); };
+  const woodG = [], goldG = [];
+  const PANELS = [[96, 110, 416, 760, true], [96, 880, 416, 1250, false]].map(([a, b, c, d, arch]) => [PX(a), PY(d), PX(c), PY(b), arch]);
+  PANELS.forEach(([x0, y0, x1, y1, arch]) => {
+    woodG.push(new THREE.ExtrudeGeometry(outline(x0 + .04, y0 + .04, x1 - .04, y1 - .04, arch), { depth: .01, bevelEnabled: true, bevelThickness: .018, bevelSize: .04, bevelSegments: 4, curveSegments: 32 }).translate(0, 0, FZ));   // bidang timbul berbevel
+    goldG.push(loop(outline(x0, y0, x1, y1, arch, .02), FZ + .012, .014), loop(outline(x0, y0, x1, y1, arch, .055), FZ + .008, .008));   // list emas ganda
+    beadsOn(outline(x0, y0, x1, y1, arch, .037), FZ + .01, .034, .0075, goldG);   // manik di antara list
+  });
+  { // medali oval berkarangan daun di panel atas
+    const [x0, y0, x1, y1] = PANELS[0], cx = (x0 + x1) / 2, cy = y0 + (y1 - y0) * .5, rx = .2, ry = .27, z = FZ + .03;
+    const el = new THREE.Shape(); el.absellipse(cx, cy, rx, ry, 0, Math.PI * 2); goldG.push(loop(el, z, .013, 120));
+    for (let k = 0; k < 30; k++) { const a = k / 30 * Math.PI * 2, lf = new THREE.SphereGeometry(.026, 10, 6).scale(1, .38, .5);
+      lf.rotateZ(a + Math.PI / 2 + (k % 2 ? .55 : -.55)); goldG.push(lf.translate(cx + Math.cos(a) * rx, cy + Math.sin(a) * ry, z + .006)); }
+    for (let k = 0; k < 8; k++) { const a = k / 8 * Math.PI * 2, pt = new THREE.SphereGeometry(.05, 12, 8).scale(.32, 1, .35); pt.translate(0, .06, 0).rotateZ(a); goldG.push(pt.translate(cx, cy, z)); }
+    goldG.push(new THREE.SphereGeometry(.028, 14, 10).translate(cx, cy, z + .01));
+    // hiasan gulungan kecil di kedua sisi puncak lengkung
+    [-1, 1].forEach(sd => { const pts = []; for (let t = 0; t <= 1; t += .05) { const a = t * Math.PI * 2.6, r = .05 * (1 - t * .75); pts.push(new THREE.Vector3(cx + sd * (rx * .9) + Math.cos(a) * r * sd, y1 - .2 + Math.sin(a) * r, FZ + .02)); }
+      goldG.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 40, .007, 6)); });
+  }
+  { // belah ketupat ganda + kancing di panel bawah
+    const [x0, y0, x1, y1] = PANELS[1], cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, z = FZ + .03;
+    [.19, .14].forEach((r, k) => { const d = new THREE.Shape(); d.moveTo(cx, cy - r); d.lineTo(cx + r, cy); d.lineTo(cx, cy + r); d.lineTo(cx - r, cy); d.lineTo(cx, cy - r); goldG.push(loop(d, z, k ? .007 : .011, 80)); });
+    goldG.push(new THREE.SphereGeometry(.03, 14, 10).scale(1, 1, .7).translate(cx, cy, z + .006));
+    [[0, 1], [1, 0], [0, -1], [-1, 0]].forEach(([dx, dy]) => goldG.push(new THREE.SphereGeometry(.012, 8, 6).translate(cx + dx * .24, cy + dy * .24, z)));
+  }
+  { // rel tengah: frieze manik lonjong diapit dua list
+    const ym = PY(820); [-1, 1].forEach(s => goldG.push(new THREE.CylinderGeometry(.008, .008, PX(430) - PX(82), 8).rotateZ(Math.PI / 2).translate(0, ym + s * .045, FZ + .006)));
+    for (let x = PX(96); x <= PX(416) + .001; x += .04) goldG.push(new THREE.SphereGeometry(.014, 10, 8).scale(.8, 1.25, .6).translate(x, ym, FZ + .006));
+  }
+  const DECOR = [[mergeGeometries(woodG.map(g => g.toNonIndexed())), woodMat], [mergeGeometries(goldG.map(g => g.index ? g.toNonIndexed() : g)), giltDoor]];
+  // bayangan panggang di muka daun pintu (aoMap): ceruk kusen menggelapkan tepi, lintel & pediment meneduhi bagian atas, celah tengah & lantai menggelapkan bawah
+  const doorAO = canvasTex(128, 256, g => { g.fillStyle = '#fff'; g.fillRect(0, 0, 128, 256);
+    const vg = g.createLinearGradient(0, 0, 0, 256); vg.addColorStop(0, 'rgba(0,0,0,.62)'); vg.addColorStop(.16, 'rgba(0,0,0,.22)'); vg.addColorStop(.4, 'rgba(0,0,0,0)');
+    vg.addColorStop(.88, 'rgba(0,0,0,.08)'); vg.addColorStop(1, 'rgba(0,0,0,.45)'); g.fillStyle = vg; g.fillRect(0, 0, 128, 256);
+    [[0, 1], [128, -1]].forEach(([x0, d]) => { const hg = g.createLinearGradient(x0, 0, x0 + d * 22, 0); hg.addColorStop(0, 'rgba(0,0,0,.55)'); hg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = hg; g.fillRect(0, 0, 128, 256); }); });
+  doorAO.colorSpace = THREE.NoColorSpace;
+  const faceMat = woodMat.clone(); faceMat.aoMap = doorAO; faceMat.aoMapIntensity = 1;
+  const mats = [edgeMat, edgeMat, edgeMat, edgeMat, faceMat, faceMat];
+  // perangkat kuningan antik: pelat hias (escutcheon) berujung lengkung, kenop bubut, cincin tarik, lubang kunci
+  const plateShape = new THREE.Shape(); { const w = .045, h = .2; plateShape.moveTo(0, -h - .03); plateShape.quadraticCurveTo(w * 1.3, -h, w, -h * .7); plateShape.lineTo(w, h * .7);
+    plateShape.quadraticCurveTo(w * 1.3, h, 0, h + .03); plateShape.quadraticCurveTo(-w * 1.3, h, -w, h * .7); plateShape.lineTo(-w, -h * .7); plateShape.quadraticCurveTo(-w * 1.3, -h, 0, -h - .03); }
+  const plateGeo = new THREE.ExtrudeGeometry(plateShape, { depth: .008, bevelEnabled: true, bevelThickness: .004, bevelSize: .004, bevelSegments: 2, curveSegments: 10 });
+  const knobGeo = new THREE.LatheGeometry([[0, 0], [.018, 0], [.012, .02], [.014, .03], [.03, .045], [.032, .06], [.02, .072], [0, .075]].map(([r, y]) => new THREE.Vector2(r, y)), 20).rotateX(Math.PI / 2);
+  const ringGeo = new THREE.TorusGeometry(.05, .008, 8, 28), keyM = new THREE.MeshBasicMaterial({ color: '#050302' });
+  [[doorL, -1], [doorR, 1]].forEach(([pv, sd]) => {
+    pv.position.set(sd * DOOR_W / 2, 0, 0); foyer.add(pv);
+    const leaf = new THREE.Mesh(leafGeo, mats); leaf.position.set(-sd * (LW / 2 + .006), LH / 2 + .012, 0); pv.add(leaf);
+    [0, Math.PI].forEach(ry => DECOR.forEach(([geo, m]) => { const d = new THREE.Mesh(geo, m); d.rotation.y = ry; leaf.add(d); }));   // ukiran di kedua muka pintu
+    [1, -1].forEach(f => { const hx = -sd * (LW - .1), z = f * .035, hy = 1.32;
+      const pl = new THREE.Mesh(plateGeo, brassM); pl.position.set(hx, hy, z); if (f < 0) pl.rotation.y = Math.PI; pv.add(pl);
+      const kn = new THREE.Mesh(knobGeo, brassM); kn.position.set(hx, hy + .08, z + f * .012); if (f < 0) kn.rotation.y = Math.PI; pv.add(kn);
+      const rg = new THREE.Mesh(ringGeo, brassM); rg.position.set(hx, hy + .08 - .055, z + f * .07); pv.add(rg);
+      const kh = new THREE.Mesh(new THREE.CircleGeometry(.008, 12), keyM); kh.position.set(hx, hy - .1, z + f * .0125); if (f < 0) kh.rotation.y = Math.PI; pv.add(kh); });
+  });
+  // bayangan kontak di lantai serambi: garis gelap tepat di ambang + teduhan lembut di kaki kusen
+  const contact = canvasTex(16, 128, g => { const lg = g.createLinearGradient(0, 0, 0, 128); lg.addColorStop(0, 'rgba(0,0,0,.85)'); lg.addColorStop(.18, 'rgba(0,0,0,.45)'); lg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = lg; g.fillRect(0, 0, 16, 128); });
+  const contactMat = new THREE.MeshBasicMaterial({ map: contact, transparent: true, depthWrite: false });
+  add(new THREE.Mesh(new THREE.PlaneGeometry(DOOR_W + .9, .55), contactMat), 0, .003, .3).rotation.x = -Math.PI / 2;
+  [-1, 1].forEach(sd => add(new THREE.Mesh(new THREE.PlaneGeometry(.7, .5), new THREE.MeshBasicMaterial({ map: shadowTex, transparent: true, depthWrite: false, opacity: .9 })), sd * (DOOR_W / 2 + .3), .0035, .12).rotation.x = -Math.PI / 2);
+  // cahaya lorong yang bocor di bawah pintu
+  const leak = canvasTex(64, 128, g => { const lg = g.createLinearGradient(0, 128, 0, 0);
+    lg.addColorStop(0, 'rgba(255,214,150,.9)'); lg.addColorStop(.25, 'rgba(255,214,150,.35)'); lg.addColorStop(1, 'rgba(255,214,150,0)'); g.fillStyle = lg; g.fillRect(0, 0, 64, 128); });
+  add(new THREE.Mesh(new THREE.PlaneGeometry(DOOR_W - .1, .9), new THREE.MeshBasicMaterial({ map: leak, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: .25 })), 0, .004, .5).rotation.x = -Math.PI / 2;
+  // karpet merah lurus: dari serambi menembus pintu sampai karpet lingkar
+  const MID = (R + RIN) / 2, CO = MID + 1.1, z0 = -(R - CO) - .06, z1 = FD - .7, len = z1 - z0;
+  foyer.updateMatrixWorld(true); const wv = new THREE.Vector3();
+  const sLight = (x, z) => { if (z < 0) { foyer.localToWorld(wv.set(x, 0, z)); return lightFactor(irr(wv.x, 0, wv.z, 0, 1, 0)); }   // bagian di dalam lorong: lampu lorong
+    const e = irrF(x, 0, z, 0, 1, 0); return [1, .86, .66].map(w => Math.min(2.2, Math.pow(.42 + 3.6 * e * w, 2.2))); };   // di serambi: lampu Art Deco
+  const SL = 48, SP = 10;
+  add(new THREE.Mesh(gridGeo(SL, SP, (i, j) => { const z = z0 + len * i / SL, x = -CARPET_W / 2 + CARPET_W * j / SP;
+    return [x, CARPET_Y + .001, z, (z - z0) / TILE_L, j / SP, sLight(x, z)]; }), carpetMat), 0, 0, 0);
+  [-1, 1].forEach(sd => add(new THREE.Mesh(new THREE.PlaneGeometry(len, CARPET_Y + .001), carpetEdgeMat), sd * CARPET_W / 2, (CARPET_Y + .001) / 2, (z0 + z1) / 2).rotation.y = Math.PI / 2);
+  add(new THREE.Mesh(new THREE.PlaneGeometry(CARPET_W, CARPET_Y + .001), carpetEdgeMat), 0, (CARPET_Y + .001) / 2, z1);
+  // tali pembatas di kedua sisi karpet serambi (model sama dengan di lorong)
+  { const PX = 1.42, zs = [1.0, 2.2, 3.4, 4.6, 5.8, 7.0], posts = [], spans = [];
+    [-1, 1].forEach(sd => zs.forEach((z, k) => { posts.push(new THREE.Vector3(sd * PX, 0, z)); if (k) spans.push([posts.length - 2, posts.length - 1]); }));
+    makeBarrier(foyer, posts, spans); }
+  // dua lampu dinding + papan nama di atas pintu
+  const halo = canvasTex(128, 128, g => { const rg = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+    rg.addColorStop(0, 'rgba(255,228,180,1)'); rg.addColorStop(.2, 'rgba(255,214,150,.5)'); rg.addColorStop(1, 'rgba(255,214,150,0)'); g.fillStyle = rg; g.fillRect(0, 0, 128, 128); });
+  // pendar dinding lembut: jatuh-cahaya gaussian, tanpa tepi elips yang terlihat
+  const soft = canvasTex(256, 512, g => { g.translate(128, 256); g.scale(1, 2); const rg = g.createRadialGradient(0, 0, 0, 0, 0, 128);
+    for (let k = 0; k <= 16; k++) { const r = k / 16; rg.addColorStop(r, `rgba(255,212,155,${(Math.exp(-5 * r * r) * (1 - r * r)).toFixed(3)})`); }
+    g.fillStyle = rg; g.fillRect(-128, -128, 256, 256); });
+  const washM = new THREE.MeshBasicMaterial({ map: soft, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: .3 });
+  const haloM = new THREE.SpriteMaterial({ map: halo, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, color: glow('#ffffff', .7) });
+  // sconce Art Deco: kaca buram bercahaya dalam rusuk kuningan, tutup berundak + ujung runcing
+  const glassM = new THREE.MeshBasicMaterial({ color: glow('#ffffff', 1.05), map: canvasTex(8, 128, g => { const lg = g.createLinearGradient(0, 0, 0, 128);
+    lg.addColorStop(0, '#D9B57A'); lg.addColorStop(.25, '#F6E3BE'); lg.addColorStop(.5, '#FFF6E2'); lg.addColorStop(.75, '#F6E3BE'); lg.addColorStop(1, '#D9B57A'); g.fillStyle = lg; g.fillRect(0, 0, 8, 128); }) });
+  [-1, 1].forEach(sd => { const x = sd * (DOOR_W / 2 + .95), lamp = new THREE.Group(); lamp.position.set(x, 2.3, .03); lamp.scale.setScalar(1.3); foyer.add(lamp);
+    const put = (m, px, py, pz) => { m.position.set(px, py, pz); lamp.add(m); return m; };
+    put(new THREE.Mesh(new THREE.BoxGeometry(.17, 1.05, .02), darkBrass), 0, 0, .01);            // pelat belakang
+    put(new THREE.Mesh(new THREE.BoxGeometry(.11, .97, .012), brassM), 0, 0, .026);
+    [-1, 1].forEach(v => put(new THREE.Mesh(new THREE.BoxGeometry(.05, .05, .1), brassM), 0, v * .36, .07));   // penyangga
+    put(new THREE.Mesh(new THREE.CylinderGeometry(.075, .075, .6, 32), glassM), 0, 0, .14);          // tabung kaca
+    for (let k = 0; k < 6; k++) { const a = k / 6 * Math.PI * 2;                                       // rusuk kuningan
+      put(new THREE.Mesh(new THREE.BoxGeometry(.009, .62, .009), brassM), Math.cos(a) * .079, 0, .14 + Math.sin(a) * .079); }
+    [-1, 1].forEach(v => {                                                                             // tutup berundak atas & bawah
+      [[.1, .035, .318], [.078, .03, .35], [.052, .03, .38]].forEach(([r, h, y]) =>
+        put(new THREE.Mesh(new THREE.CylinderGeometry(r, r, h, 32), brassM), 0, v * y, .14));
+      put(new THREE.Mesh(new THREE.ConeGeometry(.03, .16, 24), brassM), 0, v * .475, .14).rotation.x = v > 0 ? 0 : Math.PI;
+      put(new THREE.Mesh(new THREE.SphereGeometry(.018, 12, 8), brassM), 0, v * .56, .14); });
+    put(new THREE.Sprite(haloM), 0, 0, .16).scale.set(.34, .62, 1);
+    add(new THREE.Mesh(new THREE.PlaneGeometry(1.3, 2.4), washM), x, 2.3, .033); });
+  /* ornamen serambi: pilar marmer berkepala emas + balok di atas pintu, panel dinding (wainscot) & lis plafon, lukisan berbingkai ukir, guci di atas tiang, kandelar */
+  const marbleM = new THREE.MeshStandardMaterial({ color: '#17130F', roughness: .22, metalness: .1, envMap, envMapIntensity: .9 });
+  const LP = (pts, seg = 32) => new THREE.LatheGeometry(pts.map(([r, y]) => new THREE.Vector2(r, y)), seg);
+  const CX = DOOR_W / 2 + .52;
+  [-1, 1].forEach(sd => { const x = sd * CX, z = .2;
+    add(new THREE.Mesh(new THREE.BoxGeometry(.4, .32, .4), marbleM), x, .16, z);   // alas
+    add(new THREE.Mesh(LP([[0, 0], [.17, 0], [.17, .04], [.15, .06], [.16, .09], [.13, .12], [0, .12]]), brassM), x, .32, z);   // torus dasar
+    add(new THREE.Mesh(new THREE.CylinderGeometry(.115, .13, 2.86, 24), marbleM), x, .44 + 1.43, z);   // batang
+    add(new THREE.Mesh(LP([[0, 0], [.12, 0], [.13, .03], [.15, .08], [.19, .16], [.22, .2], [.22, .24], [0, .24]]), brassM), x, 3.3, z);   // kepala
+  });
+  const beamMeshes = [add(new THREE.Mesh(new THREE.BoxGeometry(2 * CX + .56, .16, .5), marbleM), 0, 3.63, .2),   // balok atas
+    add(new THREE.Mesh(new THREE.BoxGeometry(2 * CX + .6, .03, .52), brassM), 0, 3.55, .2),
+    add(new THREE.Mesh(new THREE.BoxGeometry(2 * CX + .62, .04, .54), brassM), 0, 3.73, .2)];
+  const mold = [], bx = (w, h, d, x, y, z) => mold.push(new THREE.BoxGeometry(w, h, d).translate(x, y, z));
+  [-1, 1].forEach(sd => { const xw = sd * (FW / 2 - .012);
+    bx(.02, .05, FD, xw, 1.0, FD / 2);   // rel dado
+    for (let z = .5; z + 1.2 < FD - .2; z += 1.45) { const zc = z + .6;   // panel bawah
+      bx(.012, .02, 1.2, xw, .3, zc); bx(.012, .02, 1.2, xw, .82, zc); bx(.012, .54, .02, xw, .56, z); bx(.012, .54, .02, xw, .56, z + 1.2); }
+    bx((FW - DOOR_W) / 2 - .12, .05, .02, sd * (DOOR_W / 2 + .12 + ((FW - DOOR_W) / 2 - .12) / 2), 1.0, .04);   // dado dinding depan
+  });
+  add(new THREE.Mesh(mergeGeometries(mold), brassM), 0, 0, 0);
+  // plafon serambi = plafon lorong: kaison berbingkai emas + jalur tengah bergaris ganda, cahaya panggang dari lampu serambi
+  const CS = 48, CP = 24;
+  add(new THREE.Mesh(gridGeo(CS, CP, (i, j) => { const z = FD * i / CS, x = -FW / 2 + FW * j / CP, e = irrF(x, FH, z, 0, -1, 0);
+    return [x, FH - .001, z, z / 3.9 + .5, j / CP, [1, .86, .66].map(w => Math.max(.32, Math.min(2.2, Math.pow(.42 + 3.6 * e * w, 2.2))))]; }),
+    detail(new THREE.MeshBasicMaterial({ map: ceilTex, vertexColors: true, side: THREE.DoubleSide }), plasterImg, 3, 3, .6)), 0, 0, 0);
+  // lis mahkota bertingkat + manik kuningan + gigi dentil (dinding samping & belakang; dinding depan cukup manik tipis agar papan nama tak tertutup)
+  const corM = new THREE.MeshStandardMaterial({ color: '#4A3826', roughness: .75 }), dentM = metal('#8E6C37', .42, 1.2), cor = [], beadG = [], dents = [];
+  const STEPS = [[.38, .04, -.02], [.3, .08, -.08], [.2, .1, -.17], [.12, .1, -.27], [.075, .06, -.355], [.03, .06, -.47], [.02, .08, -.55]];
+  const run = (len, place) => { STEPS.forEach(([d, h, y]) => cor.push(place(new THREE.BoxGeometry(len, h, d), d / 2, FH + y)));
+    beadG.push(place(new THREE.BoxGeometry(len, .024, .02), .088, FH - .355)); beadG.push(place(new THREE.BoxGeometry(len, .02, .02), .375, FH - .042));
+    for (let t = .06; t < len - .04; t += .1) dents.push(place(new THREE.BoxGeometry(.045, .07, .05), .08, FH - .41, t - len / 2)); };
+  [-1, 1].forEach(sd => run(FD, (geo, d, y, t = 0) => { geo.rotateY(Math.PI / 2); return geo.translate(sd * (FW / 2 - d), y, FD / 2 + t); }));
+  run(FW, (geo, d, y, t = 0) => geo.translate(t, y, FD - d));
+  run(FW, (geo, d, y, t = 0) => geo.translate(t, y, .02 + d));   // dinding depan kini juga berlis mahkota
+  add(new THREE.Mesh(mergeGeometries(cor), corM), 0, 0, 0); add(new THREE.Mesh(mergeGeometries(beadG), brassM), 0, 0, 0); add(new THREE.Mesh(mergeGeometries(dents), dentM), 0, 0, 0);
+  // lukisan lawas berbingkai ukir di dinding samping
+  // lukisan cat minyak gaya lawas (digambar prosedural): pemandangan senja, alam benda bunga, laut malam, danau pegunungan
+  const blob = (g, x, y, r, col) => { const rg = g.createRadialGradient(x, y, 0, x, y, r); rg.addColorStop(0, col); rg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = rg; g.fillRect(x - r, y - r, 2 * r, 2 * r); };
+  const vgrad = (g, W, y0, y1, stops) => { const lg = g.createLinearGradient(0, y0, 0, y1); stops.forEach(([o, c]) => lg.addColorStop(o, c)); g.fillStyle = lg; g.fillRect(0, y0, W, y1 - y0); };
+  const hills = (g, W, base, amp, f, ph, col, H) => { g.fillStyle = col; g.beginPath(); g.moveTo(0, H);
+    for (let x = 0; x <= W; x += 4) g.lineTo(x, base - amp * (.6 * Math.sin(x * f + ph) + .4 * Math.sin(x * f * 2.3 + ph * 1.7))); g.lineTo(W, H); g.fill(); };
+  const tree = (g, x, y, h, col) => { g.fillStyle = '#1a140c'; g.fillRect(x - h * .03, y - h * .45, h * .06, h * .45);
+    for (let k = 0; k < 14; k++) blob(g, x + rnd(-.22, .22) * h, y - h * rnd(.45, 1), h * rnd(.12, .22), col); };
+  const SCENES = [
+    (g, W, H) => {   // pemandangan pedesaan saat senja
+      vgrad(g, W, 0, H * .6, [[0, '#3c4a5a'], [.55, '#c79a5a'], [1, '#e9c27c']]); blob(g, W * .68, H * .5, 90, 'rgba(255,226,160,.9)');
+      for (let k = 0; k < 5; k++) blob(g, rnd(0, W), rnd(H * .08, H * .3), rnd(30, 60), 'rgba(230,190,140,.35)');
+      hills(g, W, H * .56, 18, .012, 1, '#56604e', H); hills(g, W, H * .64, 26, .009, 3, '#3d4630', H); hills(g, W, H * .78, 20, .015, 5, '#2b2e1c', H);
+      g.fillStyle = 'rgba(233,194,124,.55)'; g.beginPath(); g.moveTo(W * .35, H); g.quadraticCurveTo(W * .5, H * .8, W * .62, H * .66); g.quadraticCurveTo(W * .56, H * .82, W * .55, H); g.fill();   // sungai
+      tree(g, W * .18, H * .74, 150, 'rgba(38,44,24,.9)'); tree(g, W * .82, H * .8, 120, 'rgba(32,36,20,.9)'); tree(g, W * .3, H * .7, 70, 'rgba(46,52,30,.9)'); },
+    (g, W, H) => {   // alam benda: vas bunga & buah di meja
+      vgrad(g, W, 0, H, [[0, '#2a2017'], [.6, '#3b2c1e'], [1, '#1a130d']]); blob(g, W * .45, H * .35, 170, 'rgba(120,90,55,.35)');
+      vgrad(g, W, H * .72, H, [[0, '#4a3420'], [1, '#22170e']]); g.fillStyle = 'rgba(0,0,0,.35)'; g.fillRect(0, H * .72, W, 4);
+      const vx = W * .48, vy = H * .72; g.fillStyle = '#5d6f74'; g.beginPath(); g.moveTo(vx - 26, vy); g.bezierCurveTo(vx - 70, vy - 60, vx - 40, vy - 110, vx - 20, vy - 130);
+      g.lineTo(vx + 20, vy - 130); g.bezierCurveTo(vx + 40, vy - 110, vx + 70, vy - 60, vx + 26, vy); g.fill(); blob(g, vx - 22, vy - 70, 22, 'rgba(220,235,235,.55)');
+      for (let k = 0; k < 16; k++) { const a = rnd(-2.6, -.5), r = rnd(30, 110); g.strokeStyle = '#2f4224'; g.lineWidth = 3; g.beginPath(); g.moveTo(vx, vy - 128); g.lineTo(vx + Math.cos(a) * r, vy - 128 + Math.sin(a) * r); g.stroke(); }
+      const cols = ['#b3302a', '#e8dcc2', '#d9a43a', '#c9566a', '#efe6d0'];
+      for (let k = 0; k < 22; k++) { const a = rnd(-2.9, -.25), r = rnd(30, 115), x = vx + Math.cos(a) * r, y = vy - 128 + Math.sin(a) * r * .9, c = cols[k % 5];
+        blob(g, x, y, rnd(14, 24), c); blob(g, x - 3, y - 3, 8, 'rgba(255,245,225,.5)'); }
+      [[W * .2, '#9b2a1e'], [W * .27, '#b8862e'], [W * .76, '#6e2a46'], [W * .82, '#7a3150']].forEach(([x, c]) => { blob(g, x, H * .76, 24, c); blob(g, x - 6, H * .75, 8, 'rgba(255,240,210,.55)'); }); },
+    (g, W, H) => {   // laut malam bersinar bulan dengan kapal layar
+      vgrad(g, W, 0, H * .58, [[0, '#0d1626'], [.7, '#243650'], [1, '#3e5068']]); blob(g, W * .3, H * .2, 70, 'rgba(240,232,200,.55)');
+      g.fillStyle = '#f2ead0'; g.beginPath(); g.arc(W * .3, H * .2, 18, 0, 7); g.fill();
+      for (let k = 0; k < 6; k++) blob(g, rnd(0, W), rnd(H * .1, H * .45), rnd(30, 60), 'rgba(90,105,125,.3)');
+      vgrad(g, W, H * .58, H, [[0, '#1d2c3e'], [1, '#0a121c']]);
+      for (let k = 0; k < 260; k++) { const y = rnd(H * .58, H), w = rnd(10, 40) * (y / H), x = W * .3 + rnd(-1, 1) * (y - H * .55) * .5;
+        g.strokeStyle = `rgba(230,220,180,${rnd(.15, .5)})`; g.lineWidth = rnd(1, 2.5); g.beginPath(); g.moveTo(x - w / 2, y); g.lineTo(x + w / 2, y); g.stroke(); }
+      for (let k = 0; k < 160; k++) { const y = rnd(H * .6, H), x = rnd(0, W); g.strokeStyle = `rgba(120,140,160,${rnd(.1, .3)})`; g.lineWidth = 1.5; g.beginPath(); g.arc(x, y + 6, 10, 3.6, 5.8); g.stroke(); }
+      const bx = W * .66, by = H * .62; g.fillStyle = '#120d0a'; g.beginPath(); g.moveTo(bx - 50, by); g.lineTo(bx + 55, by); g.lineTo(bx + 40, by + 14); g.lineTo(bx - 40, by + 14); g.fill();
+      g.fillRect(bx - 2, by - 120, 3, 120); g.fillStyle = '#d6c9a6'; g.beginPath(); g.moveTo(bx + 2, by - 115); g.quadraticCurveTo(bx + 50, by - 60, bx + 4, by - 8); g.fill();
+      g.beginPath(); g.moveTo(bx - 3, by - 100); g.quadraticCurveTo(bx - 40, by - 50, bx - 4, by - 10); g.fill(); },
+    (g, W, H) => {   // danau pegunungan bersalju
+      vgrad(g, W, 0, H * .55, [[0, '#5b6b78'], [1, '#d9c8a4']]); for (let k = 0; k < 6; k++) blob(g, rnd(0, W), rnd(H * .05, H * .3), rnd(30, 70), 'rgba(240,230,210,.35)');
+      const mtn = (x0, w, h, col, snow) => { g.fillStyle = col; g.beginPath(); g.moveTo(x0 - w, H * .55); g.lineTo(x0, H * .55 - h); g.lineTo(x0 + w, H * .55); g.fill();
+        g.fillStyle = snow; g.beginPath(); g.moveTo(x0 - w * .25, H * .55 - h * .75); g.lineTo(x0, H * .55 - h); g.lineTo(x0 + w * .3, H * .55 - h * .7); g.lineTo(x0 + w * .1, H * .55 - h * .78); g.fill(); };
+      mtn(W * .3, 170, 210, '#5f6a73', '#e8e2d4'); mtn(W * .75, 150, 170, '#4b545c', '#ddd6c6');
+      hills(g, W, H * .56, 8, .02, 2, '#2f3a2c', H);
+      vgrad(g, W, H * .58, H * .86, [[0, '#8f8c7c'], [1, '#3e4a4e']]);   // danau memantulkan langit
+      for (let k = 0; k < 120; k++) { const y = rnd(H * .6, H * .85); g.strokeStyle = `rgba(230,225,205,${rnd(.08, .25)})`; g.lineWidth = 1.2; const x = rnd(0, W); g.beginPath(); g.moveTo(x, y); g.lineTo(x + rnd(10, 30), y); g.stroke(); }
+      vgrad(g, W, H * .86, H, [[0, '#2e3320'], [1, '#161a10']]);
+      for (const [x, h] of [[W * .08, 170], [W * .15, 120], [W * .9, 190], [W * .82, 130]]) { g.fillStyle = '#16200f'; g.beginPath(); g.moveTo(x, H * .9 - h);
+        for (let t = 0; t <= 1; t += .2) { g.lineTo(x + h * .22 * t, H * .9 - h + h * t); g.lineTo(x + h * .1 * t, H * .9 - h + h * t + 8); } for (let t = 1; t >= 0; t -= .2) { g.lineTo(x - h * .1 * t, H * .9 - h + h * t + 8); g.lineTo(x - h * .22 * t, H * .9 - h + h * t); } g.fill(); } },
+  ];
+  const paint = k => canvasTex(384, 480, (g, c) => { const W = 384, H = 480; SCENES[k](g, W, H);
+    const im = g.getImageData(0, 0, W, H).data;   // sapuan kuas: warnai ulang goresan pendek dari warna di bawahnya
+    for (let n = 0; n < 7000; n++) { const x = rnd(0, W) | 0, y = rnd(0, H) | 0, i = (y * W + x) * 4, a = rnd(0, Math.PI), l = rnd(3, 9), j = rnd(-10, 10);
+      g.strokeStyle = `rgba(${im[i] + j | 0},${im[i + 1] + j | 0},${im[i + 2] + j | 0},.8)`; g.lineWidth = rnd(1.5, 3.5); g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); g.stroke(); }
+    g.fillStyle = 'rgba(150,110,40,.13)'; g.fillRect(0, 0, W, H);   // pernis menguning
+    for (let n = 0; n < 60; n++) { g.strokeStyle = 'rgba(20,12,4,.18)'; g.lineWidth = .6; let x = rnd(0, W), y = rnd(0, H); g.beginPath(); g.moveTo(x, y);
+      for (let t = 0; t < 5; t++) { x += rnd(-14, 14); y += rnd(-14, 14); g.lineTo(x, y); } g.stroke(); }   // retak halus
+    const rg = g.createRadialGradient(W / 2, H / 2, W * .3, W / 2, H / 2, W * .85); rg.addColorStop(0, 'rgba(0,0,0,0)'); rg.addColorStop(1, 'rgba(0,0,0,.5)'); g.fillStyle = rg; g.fillRect(0, 0, W, H); });
+  const PWH = .5, PHH = .62, PAINT_PARTS = ornFrame(PWH, PHH), paintGeo = new THREE.PlaneGeometry(2 * PWH, 2 * PHH);
+  [[-1, 2.6, 30], [-1, 5.9, 200], [1, 2.6, 15], [1, 5.9, 120]].forEach(([sd, z, hue], k) => { const pg = new THREE.Group(); pg.rotation.y = -sd * Math.PI / 2;
+    PAINT_PARTS.forEach(([geo, m]) => { const fm = new THREE.Mesh(geo, m); fm.position.y = 2.25; pg.add(fm); });
+    const pic = new THREE.Mesh(paintGeo, new THREE.MeshBasicMaterial({ map: paint(k), color: '#d2d2d2' })); pic.position.set(0, 2.25, .077); pg.add(pic);
+    const sh = new THREE.Mesh(new THREE.PlaneGeometry(2 * PWH + .6, 2 * PHH + .6), shadowMat); sh.position.set(0, 2.18, .01); pg.add(sh);
+    add(pg, sd * FW / 2, 0, z); });
+  // tiang marmer + guci porselen hijau tua berbibir emas, di antara lukisan
+  const urnM = new THREE.MeshStandardMaterial({ color: '#1F3329', roughness: .12, metalness: .2, envMap, envMapIntensity: 1.1 });
+  [-1, 1].forEach(sd => { const x = sd * (FW / 2 - .42), z = 4.25;
+    add(new THREE.Mesh(new THREE.BoxGeometry(.38, 1.0, .38), marbleM), x, .5, z);
+    add(new THREE.Mesh(new THREE.BoxGeometry(.44, .04, .44), brassM), x, 1.02, z); add(new THREE.Mesh(new THREE.BoxGeometry(.44, .05, .44), brassM), x, .025, z);
+    add(new THREE.Mesh(LP([[0, 0], [.1, 0], [.11, .03], [.06, .07], [.07, .12], [.16, .24], [.19, .34], [.17, .44], [.1, .52], [.085, .58], [.12, .62], [.12, .65], [0, .65]]), urnM), x, 1.04, z);
+    add(new THREE.Mesh(new THREE.TorusGeometry(.12, .012, 8, 32), brassM), x, 1.04 + .64, z).rotation.x = Math.PI / 2;
+    add(new THREE.Mesh(new THREE.TorusGeometry(.19, .01, 8, 40), brassM), x, 1.04 + .34, z).rotation.x = Math.PI / 2; });
+  add(makeChand(), 0, FH - H, .9);   // tepat di atas puncak pediment dari sudut kamera awal   // tergantung di tengah serambi, di atas garis pandang ke papan nama   // kandelar serambi (model sama dengan lorong)
+  const plaque = new THREE.MeshBasicMaterial({ transparent: true });
+  { // pediment: mahkota segitiga klasik di atas balok pintu (marmer berbingkai kuningan), papan nama di bidang segitiganya
+    const PB = 2 * CX + .5, PT = .7, y0 = 3.77, L = Math.hypot(PB / 2, PT), ang = Math.atan2(PT, PB / 2);
+    add(new THREE.Mesh(new THREE.ExtrudeGeometry(new THREE.Shape([new THREE.Vector2(-PB / 2, 0), new THREE.Vector2(PB / 2, 0), new THREE.Vector2(0, PT)]), { depth: .14, bevelEnabled: false }), marbleM), 0, y0, .03);
+    [-1, 1].forEach(sd => { add(new THREE.Mesh(new THREE.BoxGeometry(L + .16, .09, .3), brassM), sd * PB / 4, y0 + PT / 2 + .03, .17).rotation.z = -sd * ang;
+      add(new THREE.Mesh(new THREE.BoxGeometry(L + .1, .03, .32), darkBrass), sd * PB / 4, y0 + PT / 2 - .04, .18).rotation.z = -sd * ang;
+      add(new THREE.Mesh(new THREE.SphereGeometry(.07, 16, 12), brassM), sd * (PB / 2 + .02), y0 + .12, .15); });   // ujung akroterion
+    add(new THREE.Mesh(new THREE.SphereGeometry(.09, 16, 12), brassM), 0, y0 + PT + .14, .15);
+    const cart = new THREE.Mesh(ornGeo(ORN[1], [[0, 0, 0]]), ORN[1].mat); cart.scale.setScalar(1.2); add(cart, 0, y0 + PT - .2, .03);   // ornamen kerang di puncak
+  }
+  add(new THREE.Mesh(new THREE.PlaneGeometry(1.2, 1.2 * 90 / 420), plaque), 0, 4.0, .18);
+  fontsReady.then(() => { plaque.map = canvasTex(840, 180, g => {
+    g.strokeStyle = '#B8944F'; g.lineWidth = 3; g.strokeRect(6, 6, 828, 168);
+    g.fillStyle = '#D8BE84'; g.font = '500 76px Newsreader'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('SELECTED WORKS', 420, 94); }); plaque.needsUpdate = true; sceneVer++; });
+  { // bayangan nyata pintu: satu lampu sorot hangat dari arah kandelar (atas-depan); ukiran, kenop, kusen & balok atas menjatuhkan bayangan lembut ke daun pintu
+    renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap; renderer.shadowMap.autoUpdate = false;
+    const sp = new THREE.SpotLight(0xffd6a0, 18, 7, .45, .8, 1.2); sp.position.set(0, 4.5, 2.8); sp.target.position.set(0, 1.5, 0);
+    sp.castShadow = true; sp.shadow.mapSize.setScalar(small() ? 512 : 1024); sp.shadow.bias = -.0004; sp.shadow.normalBias = .01;
+    sp.shadow.camera.near = 1; sp.shadow.camera.far = 7; foyer.add(sp, sp.target);
+    SHADOW_CAST.forEach(o => o.traverse(m => { if (m.isMesh) m.castShadow = m.receiveShadow = true; }));
+    beamMeshes.forEach(m => m.castShadow = true);
+  }
+}
+let swingA = 0, swingB = 0, swing = null;   // A = daun kiri, B = daun kanan (tertinggal sedikit, terasa digerakkan tangan)
+const LEAF_LAG = 90;
+function swingTo(to, dur) { swing = { from: swingA, to, t0: performance.now(), dur: RM ? 0 : dur }; }
+const io3 = x => x < .5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2;
+function doorEase(x, opening) {
+  if (opening) return x < .1 ? .035 * (1 - (1 - x / .1) ** 2) : x < .16 ? .035 : .035 + .965 * io3((x - .16) / .84);   // kunci terlepas → jeda singkat → ayunan
+  return x < .86 ? io3(x / .86) : 1 - .02 * Math.sin(Math.PI * (x - .86) / .14);   // menutup lalu memantul halus di kusen
+}
+const DOOR_OPEN = 1.85;
+const an = renderer.capabilities.getMaxAnisotropy();
+const loadImg = src => new Promise(res => { const im = new Image(); im.crossOrigin = 'anonymous'; im.onload = () => res(im); im.onerror = () => res(null); im.src = src; });
+const fitPoster = im => { const c = document.createElement('canvas'); c.width = 600; c.height = 816;   // potong cover (rata atas), tidak gepeng
+  const k = Math.max(600 / im.naturalWidth, 816 / im.naturalHeight); c.getContext('2d').drawImage(im, (600 - im.naturalWidth * k) / 2, 0, im.naturalWidth * k, im.naturalHeight * k); return c; };
+const texReady = fontsReady.then(() => Promise.all(ITEMS.map(async (it, i) => {
+  let src, url = null;
+  if (it.kind === 'Work' && it.poster !== 'name' && it.shots && it.shots.length) {   // karya: poster gabungan nama + screenshot desktop (melebar) & HP (meninggi)
+    const ims = await Promise.all(it.shots.map(loadImg));
+    src = drawPoster(it, i, { desk: ims.find(m => m && m.naturalWidth >= m.naturalHeight), phone: ims.find(m => m && m.naturalHeight > m.naturalWidth * 1.3) });
+  } else {
+    src = drawPoster(it, i);
+    const cov = it.poster === 'name' ? null : it.img;   // sampul khusus (opsional) untuk lukisan non-karya
+    if (cov) { const im = await loadImg(cov); if (im) { src = fitPoster(im); url = cov; } }
+  }
+  posterURL[i] = url || src.toDataURL('image/jpeg', .88);
+  const t = new THREE.CanvasTexture(src);
+  t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = an; t.needsUpdate = true;
+  printMats[i].map = t; printMats[i].color.set('#ffffff'); printMats[i].needsUpdate = true; sceneVer++;
+  labelMats[i].map = canvasTex(640, 260, g => {
+    g.fillStyle = '#FFF8EC';
+    g.font = '500 58px Newsreader'; let f = 58; while (g.measureText(it.sub).width > 590 && f > 34) { f -= 2; g.font = `500 ${f}px Newsreader`; } g.fillText(it.sub, 30, 82);
+    g.font = 'italic 400 54px Newsreader'; f = 54; while (g.measureText(it.title).width > 590 && f > 32) { f -= 2; g.font = `italic 400 ${f}px Newsreader`; } g.fillText(it.title, 30, 150);
+    g.fillStyle = '#E0C488'; g.font = '500 40px Cinzel'; g.fillText(/^\d/.test(it.year) ? `${it.year} · WORK` : it.year, 30, 222);
+  });
+  labelMats[i].opacity = 1; labelMats[i].needsUpdate = true; sceneVer++;
+}))).then(() => paintAll());
+
+
+/* ================= kamera: pose (th, r, yaw, y, pitch) ================= */
+const walkPose = () => portraitSmall() ? { r: 15.4, yaw: -.42, y: 2.2, pitch: -.10 } : { r: 15.6, yaw: -.30, y: 2.22, pitch: -.12 };
+const Doff = () => portraitSmall() ? .14 + .9 * STEP : .14;
+const focusPose = (a, wall) => { const ps = portraitSmall(), d = ps ? 5.2 : 4.26, y = ps ? PY - 1.05 : PY - .52;
+  return wall === 'out' ? { th: a, r: R - d, yaw: Math.PI / 2, y, pitch: 0 } : { th: a, r: RIN + d, yaw: -Math.PI / 2, y, pitch: 0 }; };
+function applyPose(p, cam = camera) {
+  const c = Math.cos(p.th), s = Math.sin(p.th), cy = Math.cos(p.yaw), sy = Math.sin(p.yaw);
+  cam.position.set(p.r * c, p.y, p.r * s);
+  const dx = cy * s + sy * c, dz = cy * -c + sy * s;
+  cam.lookAt(cam.position.x + dx, p.y + p.pitch, cam.position.z + dz);
+}
+/* nomor dinding luar: bingkai terdekat yang terlihat dari posisi awal di lorong (ukuran jendela saat dimuat) = 01,
+   lalu naik searah langkah (sudut mengecil). Kriteria "terlihat" sama dengan penghitung posisi (updatePos). */
+function numberOuter() {
+  const cam = new THREE.PerspectiveCamera(56, innerWidth / innerHeight, .05, 100);
+  cam.fov = THREE.MathUtils.clamp(2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(40)) / cam.aspect) * 180 / Math.PI, 60, 70); cam.updateProjectionMatrix();
+  applyPose({ th: Doff(), ...walkPose() }, cam); cam.updateMatrixWorld();
+  const v = new THREE.Vector3(); let start = DOOR_SLOT - 2, bd = 1e9;
+  outerBySlot.forEach((m, s) => { if (!m) return; m.getWorldPosition(v); const d = v.distanceTo(cam.position); v.project(cam);
+    if (v.z > 1 || v.x < -.75 || v.x > .85) return; if (d < bd) { bd = d; start = s; } });
+  outerBySlot.forEach((m, s) => { if (!m) return; const i = ((start - s + 72) % 36) % ITEMS.length;
+    m.userData.i = i; m.material = printMats[i]; m.userData.lb.material = labelMats[i]; });
+}
+numberOuter();
+const near = (a, th) => a + Math.PI * 2 * Math.round((th - a) / (Math.PI * 2));
+const E = { io: io3, quart: t => 1 - (1 - t) ** 4, quad: t => 1 - (1 - t) ** 2, cubic: t => 1 - (1 - t) ** 3, expo: t => t >= 1 ? 1 : 1 - 2 ** (-10 * t) };
+
+let mode = 'walk', gl = null, focused = null, target = Doff(), lastPrint = null, started = false;
+let autoOpen = -1;   // karya yang halaman detailnya langsung dibuka begitu kamera tiba (tombol About)
+let cur = { th: target, ...walkPose() };
+function glideTo(to, then, mesh = null, dur = 1150, all = null) {
+  autoOpen = -1; gl = { from: { ...cur }, to, t0: performance.now(), dur: RM ? 0 : dur, then, mesh, all }; mode = 'glide';
+  if (then === 'focus') setHint(true); else setHint(false);
+  pill.classList.remove('on');
+}
+/* judul ringkas: aktif saat pengunjung mulai berjalan, kembali besar lewat logo */
+let homeTh = null, shownAt = 0, compactTimer = 0;
+let tkV = 0, tkTo = 0, tkTw = null;   // ukuran judul: 0 = besar, 1 = ringkas
+const HOLD = 3000;   // judul besar tampil minimal 3 detik
+function setCompact(on) {
+  clearTimeout(compactTimer);
+  if (on && !RM) { const wait = HOLD - (performance.now() - shownAt);
+    if (wait > 0) { compactTimer = setTimeout(() => setCompact(true), wait); return; } }
+  if (document.body.classList.contains('compact') === on) return;
+  document.body.classList.toggle('compact', on);
+  if (!on) homeTh = null;
+}
+if (RM) document.body.classList.add('compact');
+function focusOn(mesh) {
+  setCompact(true);
+  const { angle, wall } = mesh.userData;
+  glideTo(focusPose(near(angle, cur.th), wall), 'focus', mesh);
+}
+const atDoor = () => document.body.classList.contains('door');
+const doorPose = () => ({ th: DOOR_TH, r: R + (portraitSmall() ? 9.6 : 8.3), yaw: -Math.PI / 2, y: 1.72, pitch: portraitSmall() ? -.16 : -.05 });
+let ent = null;
+function enterGallery() {
+  if (!atDoor() || ent || ex || overlayOpen()) return;
+  gl = null; mode = 'enter'; ent = { t0: performance.now(), f: { ...cur }, W: walkPose(), th: Doff(), k0: tkV };
+  document.body.classList.remove('door'); posI = -1; swingTo(DOOR_OPEN, 1300);
+  $('kick').textContent = 'ENTERING THE GALLERY';   // ajakan masuk tidak tertinggal selama animasi
+}
+let ex = null;
+function exitToDoor() {
+  if (atDoor() || ent || ex || overlayOpen()) return;
+  const T = near(DOOR_TH, cur.th), dA = Math.min(3000, 1200 + 900 * Math.abs(T - cur.th));
+  gl = null; focused = null; mode = 'exit'; pill.classList.remove('on'); gallery.classList.remove('hot');
+  ex = { t0: performance.now(), f: { ...cur }, T, dA, P: { ...doorPose(), th: T }, k0: tkV };
+  setTimeout(() => swingTo(DOOR_OPEN, 1300), RM ? 0 : Math.max(0, dA - 1450));
+  document.body.classList.add('door'); $('kick').textContent = 'CLICK OR SCROLL TO ENTER'; posI = -1; if (!RM) setCompact(false);
+}
+function doorHit(x, y) {   // pintu hanya bisa diklik bila terlihat dari posisi kamera (tidak terhalang pilar)
+  if (Math.abs(near(DOOR_TH, cur.th) - cur.th) > 1.4) return false;
+  const r = renderer.domElement.getBoundingClientRect();
+  ndc.set((x - r.left) / r.width * 2 - 1, -((y - r.top) / r.height) * 2 + 1); ray.setFromCamera(ndc, camera);
+  return ray.intersectObjects([doorL, doorR], true).length > 0;
+}
+function leaveDoor() { document.body.classList.remove('door'); ent = null; swingA = swingB = 0; swing = null; posI = -1; }
+function stepBack() { if (mode !== 'focus') return; focused = null; glideTo({ th: cur.th + Doff(), ...walkPose() }, 'walk'); }
+
+/* hint */
+const h1t = $('h1t'), h2t = $('h2t');
+function setHint(f) {
+  h1t.textContent = f ? 'Select the work to open it' : 'Scroll or drag to wander';
+  h2t.textContent = f ? 'Press Esc or click outside to step back' : 'Select a work to view it closely';
+}
+
+/* ================= input ================= */
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), pill = $('pill');
+function hit(x, y) {
+  const r = renderer.domElement.getBoundingClientRect();
+  ndc.set((x - r.left) / r.width * 2 - 1, -((y - r.top) / r.height) * 2 + 1);
+  ray.setFromCamera(ndc, camera);
+  const h = ray.intersectObjects(printMeshes, false)[0]; return h ? h.object : null;
+}
+const overlayOpen = () => document.body.classList.contains('ov');
+let down = null;
+gallery.addEventListener('pointerdown', e => { if (overlayOpen()) return; if (atDoor()) { enterGallery(); return; } down = { x: e.clientX, y: e.clientY, th0: target, drag: false, id: e.pointerId }; });
+addEventListener('pointermove', e => {
+  if (overlayOpen()) return;
+  if (down && e.pointerId === down.id) {
+    const dx = e.clientX - down.x, dy = e.clientY - down.y;
+    if (!down.drag && Math.hypot(dx, dy) > 6) {
+      down.drag = true; gallery.classList.add('drag'); gallery.setPointerCapture?.(e.pointerId);
+      if (mode === 'focus') { stepBack(); }
+    }
+    if (down.drag && mode === 'walk') {
+      const k = small() ? .0042 : .0022;
+      target = down.th0 + (Math.abs(dx) > Math.abs(dy) ? dx : dy) * k; if (RM) cur.th = target;
+    } else if (down.drag && mode === 'glide') { down.th0 = target - ((Math.abs(dx) > Math.abs(dy) ? dx : dy) * (small() ? .0042 : .0022)); }
+    return;
+  }
+  if (e.target !== renderer.domElement) { gallery.classList.remove('hot'); if (!small()) pill.classList.remove('on'); return; }
+  const m = hit(e.clientX, e.clientY);
+  gallery.classList.toggle('hot', !!m || atDoor() || ((mode === 'walk' || mode === 'focus') && doorHit(e.clientX, e.clientY)));
+  if (!small()) {
+    if (m && mode === 'focus' && m === focused) { pill.style.left = e.clientX + 'px'; pill.style.top = e.clientY + 'px'; pill.classList.add('on'); }
+    else pill.classList.remove('on');
+  }
+}, { passive: true });
+addEventListener('pointerup', e => {
+  if (!down || e.pointerId !== down.id) return;
+  const wasDrag = down.drag; down = null; gallery.classList.remove('drag');
+  if (wasDrag || overlayOpen() || e.target !== renderer.domElement) return;
+  const m = hit(e.clientX, e.clientY);
+  if (!m && (mode === 'walk' || mode === 'focus') && doorHit(e.clientX, e.clientY)) { exitToDoor(); return; }
+  if (mode === 'walk') { if (m) focusOn(m); }
+  else if (mode === 'focus') {
+    if (m && m === focused) openPrint(m.userData.i, projectRect(m));
+    else if (m) focusOn(m);
+    else stepBack();
+  }
+});
+addEventListener('pointercancel', () => { down = null; gallery.classList.remove('drag'); });
+gallery.addEventListener('wheel', e => {
+  e.preventDefault(); if (overlayOpen()) return;
+  if (atDoor()) { if (e.deltaY > 0) enterGallery(); return; }
+  if (mode === 'focus') { stepBack(); return; }
+  if (mode !== 'walk') return;
+  const dy = e.deltaY * (e.deltaMode === 1 ? 33 : 1);
+  target -= dy * .0016; if (RM) cur.th = target;
+}, { passive: false });
+addEventListener('wheel', e => { if (atDoor() && !overlayOpen() && e.deltaY > 0) enterGallery(); }, { passive: true });   // gulir di mana saja membuka pintu
+function snap(d) {
+  if (overlayOpen()) return;
+  if (mode === 'focus') { stepBack(); return; }
+  if (mode !== 'walk') return;
+  const D = Doff(); target = (Math.round((target - D) / STEP) - d) * STEP + D; if (RM) cur.th = target;
+}
+$('next').addEventListener('click', () => snap(1));
+$('prev').addEventListener('click', () => snap(-1));
+addEventListener('keydown', e => {
+  if (lbOn()) {   // penampil screenshot terbuka: Esc menutup, panah berpindah foto
+    if (e.key === 'Escape') lbClose();
+    else if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); if (lbList.length > 1) lbShow(lbI + (e.key === 'ArrowRight' ? 1 : -1)); }
+    return;
+  }
+  if (e.key === 'Escape') {
+    if (page.classList.contains('on')) { closePrint(); return; }
+    if (overlayOpen()) { backToRoom(atDoor() ? null : lastPrint); return; }   // Esc juga menutup halaman detail / daftar
+    if (mode === 'focus') stepBack();
+    return;
+  }
+  if (page.classList.contains('on') && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) { e.preventDefault(); stepPrint(e.key === 'ArrowRight' ? 1 : -1); return; }   // pindah karya di halaman detail
+  if (overlayOpen() || /INPUT|TEXTAREA/.test(document.activeElement?.tagName)) return;
+  if (atDoor()) { if (/^(Enter| |ArrowRight|ArrowDown)$/.test(e.key) && !/BUTTON|A/.test(document.activeElement?.tagName)) { e.preventDefault(); enterGallery(); } return; }
+  if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); snap(1); }
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); snap(-1); }
+});
+
+/* proyeksi sudut-sudut print ke layar */
+function projectRect(mesh) {
+  const v = new THREE.Vector3(); let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  for (const [sx, sy] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) {
+    v.set(sx * PW / 2, sy * PH / 2, 0); mesh.localToWorld(v); v.project(camera);
+    const x = (v.x + 1) / 2 * innerWidth, y = (1 - v.y) / 2 * innerHeight;
+    x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
+  }
+  return { left: x0, top: y0, width: x1 - x0, height: y1 - y0 };
+}
+
+/* ================= loop ================= */
+const hl = $('hl');
+let last = performance.now();
+function frame(now) {
+  requestAnimationFrame(frame);
+  const dt = Math.min((now - last) / 1000, .1); last = now;
+  let tkD = null, tkDTo = 0;
+  if (gl) {
+    const t = gl.dur ? Math.min(1, (now - gl.t0) / gl.dur) : 1, f = gl.from, to = gl.to;
+    const e = gl.all ? { th: gl.all(t), yaw: gl.all(t), c: gl.all(t) } : { th: E.io(t), yaw: E.io(Math.min(1, t * 1.08)), c: E.io(t) };   // arah pandang tiba sedikit lebih dulu
+    cur = { th: f.th + (to.th - f.th) * e.th, yaw: f.yaw + (to.yaw - f.yaw) * e.yaw, r: f.r + (to.r - f.r) * e.c, y: f.y + (to.y - f.y) * e.c, pitch: f.pitch + (to.pitch - f.pitch) * e.c };
+    if (t >= 1) {
+      mode = gl.then;
+      if (mode === 'walk') target = cur.th;
+      if (mode === 'focus') { focused = gl.mesh; lastPrint = focused.userData.i;
+        if (autoOpen === lastPrint) { autoOpen = -1; const m = focused; setTimeout(() => { if (mode === 'focus' && focused === m && !overlayOpen()) openPrint(m.userData.i, projectRect(m)); }, 220); } }
+      gl = null;
+    }
+  } else if (mode === 'enter') {
+    const t = now - ent.t0, cl = k => RM ? 1 : Math.min(1, Math.max(0, k)), u = cl((t - 300) / 3600), f = ent.f, W = ent.W;
+    const e1 = E.io(cl(u / .82)), e2 = E.io(cl((u - .5) / .5));   // maju dulu (mulai saat pintu ±25% terbuka), berbelok setelah melewati ambang
+    cur = { th: DOOR_TH + (ent.th - DOOR_TH) * e2, r: f.r + (W.r - f.r) * e1, y: f.y + (W.y - f.y) * e1, pitch: f.pitch + (W.pitch - f.pitch) * e1, yaw: f.yaw + (W.yaw - f.yaw) * e2 };
+    if (!ent.ui && u > .42) { ent.ui = true; clearTimeout(compactTimer); document.body.classList.add('compact'); }   // kalimat dilipat saat kamera melintasi pintu
+    tkD = ent.k0 + (1 - ent.k0) * E.io(u); tkDTo = 1;   // judul mengecil sepanjang gerak kamera, tuntas tepat saat kamera berhenti
+    if (u >= 1) { ent = null; mode = 'walk'; target = cur.th; homeTh = null; swingTo(0, 1500); }
+  } else if (mode === 'exit') {
+    const t = now - ex.t0, io = k => k < .5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2, cl = k => RM ? 1 : Math.min(1, Math.max(0, k));
+    const ka = io(cl(t / ex.dA)), kb = io(cl((t - ex.dA + 250) / 2000)), f = ex.f, P = ex.P, rIn = 16.2;
+    tkD = ex.k0 * (1 - io(cl(t / (ex.dA + 1750)))); tkDTo = 0;   // judul membesar sepanjang gerak mundur, penuh tepat saat kamera berhenti di pintu
+    cur = { th: f.th + (ex.T - f.th) * ka, yaw: f.yaw + (P.yaw - f.yaw) * ka, y: f.y + (P.y - f.y) * ka, pitch: f.pitch + (P.pitch - f.pitch) * ka,
+      r: (f.r + (rIn - f.r) * ka) + (P.r - rIn) * kb };
+    if (ka >= 1 && kb >= 1) { ex = null; mode = 'door'; cur = { ...P }; swingTo(0, 1500); }
+  } else if (mode === 'walk') {
+    cur.th += (target - cur.th) * (RM ? 1 : 1 - Math.exp(-dt / .36));
+    Object.assign(cur, walkPose());
+    if (started && !gl) { if (homeTh === null) homeTh = target; else if (Math.abs(target - homeTh) > .02) setCompact(true); }
+  }
+  if (swing) { const op = swing.to > swing.from, at = lag => swing.dur ? Math.min(1, Math.max(0, (now - swing.t0 - lag) / swing.dur)) : 1;
+    swingA = swing.from + (swing.to - swing.from) * doorEase(at(0), op); swingB = swing.from + (swing.to - swing.from) * doorEase(at(LEAF_LAG), op);
+    if (at(LEAF_LAG) >= 1) { swingA = swingB = swing.to; swing = null; } }
+  doorL.rotation.y = swingA; doorR.rotation.y = -swingB;
+  { // ukuran judul: digerakkan kamera saat masuk/keluar; selain itu transisi halus 0,9 s mengikuti status ringkas
+    const want = document.body.classList.contains('compact') ? 1 : 0; let k;
+    if (RM) { k = tkTo = want; tkTw = null; }
+    else if (tkD !== null) { k = tkD; tkTo = tkDTo; tkTw = null; }
+    else {
+      if (want !== tkTo) { tkTo = want; tkTw = { from: tkV, t0: now }; }
+      if (tkTw) { const p = Math.min(1, (now - tkTw.t0) / 900); k = tkTw.from + (tkTo - tkTw.from) * E.io(p); if (p >= 1) tkTw = null; } else k = tkTo;
+    }
+    if (k !== tkV) { tkV = k; hl.style.setProperty('--tk', k.toFixed(4)); }
+  }
+  applyPose(cur);
+  // layar kecil: pil muncul sendiri di tengah print, 55% ke bawah
+  if (small() && mode === 'focus' && focused && !overlayOpen()) {
+    const r = projectRect(focused); pill.style.left = r.left + r.width / 2 + 'px'; pill.style.top = r.top + r.height * .55 + 'px'; pill.classList.add('on');
+  } else if (small()) pill.classList.remove('on');
+  if (!overlayOpen() || pageFading) { if (composer) {
+      cullHidden(); camera.updateMatrixWorld(); const sig = sceneVer + '|' + swingA + ',' + swingB + '|' + camera.matrixWorld.elements.join() + '|' + camera.projectionMatrix.elements.join();
+      if (sig !== lastSig) {   // ada yang berubah: render penuh (pantulan, AO, bloom); bayangan pintu hanya dihitung ulang saat daun pintu bergerak
+        if (swingA + swingB * 7 !== shadowSwing) { renderer.shadowMap.needsUpdate = true; shadowSwing = swingA + swingB * 7; }
+        composer.render(); lastSig = sig; }
+      film.uniforms.t.value = (now % 997) / 97; film.render(renderer, null, composer.readBuffer);   // grain tetap hidup tiap frame (murah: 1 quad)
+    } else renderer.render(scene, camera); }
+  if (started && !overlayOpen() && !atDoor() && mode !== 'enter' && (++fc % 8 === 0)) updatePos();
+  syncRoute();
+}
+/* di dalam galeri judul kecil di atas PORTFOLIO tetap "SELECTED WORKS" (pudar masuk setelah "ENTERING THE GALLERY") */
+let fc = 0, posI = -1; const _v = new THREE.Vector3();
+function updatePos() {
+  let i = focused ? focused.userData.i : -1;
+  if (i < 0) { let bd = 1e9;
+    for (const m of outerBySlot.filter(Boolean)) { m.getWorldPosition(_v); const d = _v.distanceTo(camera.position); _v.project(camera);
+      if (_v.z > 1 || _v.x < -.75 || _v.x > .85) continue; if (d < bd) { bd = d; i = m.userData.i; } } }
+  if (i < 0 || i === posI) return; posI = i;
+  const k = $('kick'), t = 'SELECTED WORKS';
+  if (k.textContent !== t) { k.style.opacity = 0; setTimeout(() => { k.textContent = t; k.style.opacity = 1; }, 300); }
+}
+
+function resize() {
+  const w = innerWidth, h = innerHeight; sceneVer++;
+  renderer.setSize(w, h); if (composer) { composer.setPixelRatio(Math.min(devicePixelRatio, small() ? 1.5 : 2)); composer.setSize(w, h); }
+  camera.aspect = w / h;
+  // FOV vertikal dihitung dari target FOV horizontal 80°, dibatasi 60–70° → komposisi pintu + kandelar konsisten di semua rasio layar
+  camera.fov = THREE.MathUtils.clamp(2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(40)) / camera.aspect) * 180 / Math.PI, 60, 70); camera.updateProjectionMatrix();
+  reflectors.forEach(m => m.getRenderTarget().setSize(Math.round(w * REF_K()), Math.round(h * REF_K())));
+  paintAll();
+}
+addEventListener('resize', resize);
+
+/* ================= UI teks & animasi pembuka ================= */
+function start() {
+  if (started) return; started = true; window.__ready = true; shownAt = performance.now();
+  document.documentElement.classList.remove('pre', 'fail');
+  if (NOGL) { openList(); return; }
+  const veil = $('veil');
+  veil.animate([{ opacity: 1 }, { opacity: 0 }], { duration: RM ? 0 : 900, easing: 'ease-out', fill: 'forwards' }).onfinish = () => veil.remove();
+  document.body.classList.add('door'); $('kick').textContent = 'CLICK OR SCROLL TO ENTER';
+  const P = doorPose(); cur = { ...P, r: P.r + .9 };
+  glideTo(P, 'door', null, 1600, E.expo);
+  const lines = [...document.querySelectorAll('.hint .ln > span, .cap .ln > span')];
+  const navs = [$('logo'), ...document.querySelectorAll('.links a, .right > *'), $('lead')];
+  lines.forEach((el, k) => el.animate([{ transform: 'translateY(105%)' }, { transform: 'none' }],
+    { duration: RM ? 0 : 1000, delay: RM ? 0 : 250 + k * 60, easing: 'cubic-bezier(.2,.7,.2,1)', fill: 'backwards' }));
+  navs.forEach((el, k) => el.animate([{ opacity: 0 }, { opacity: 1 }],
+    { duration: RM ? 0 : 1000, delay: RM ? 0 : 250 + (lines.length + k) * 60, easing: 'cubic-bezier(.2,.7,.2,1)', fill: 'backwards' }));
+}
+Promise.all([texReady, fontsReady]).then(() => { start(); initRoute(); });
+setTimeout(start, 4000);
+
+/* ================= halaman detail & daftar ================= */
+const page = $('page'), list = $('list'), flyer = $('flyer'), ppImg = $('ppImg'), ppRight = $('ppRight');
+let pageFading = false, curPrint = 0, detailTimer = 0;
+
+/* penampil screenshot (lightbox): klik foto di halaman detail → kaca buram + tombol kembali / berikutnya */
+const lb = $('lb'), lbImg = $('lbImg');
+let lbList = [], lbI = 0, lbFrom = null, lbX0 = null;
+const lbOn = () => lb.classList.contains('on');
+function lbShow(k) {
+  lbI = (k + lbList.length) % lbList.length;
+  lbImg.src = lbList[lbI]; lbImg.alt = `${ITEMS[curPrint].title}, screen ${lbI + 1} of ${lbList.length}`;
+  $('lbCap').textContent = `SCREEN ${pad(lbI + 1)} / ${pad(lbList.length)}`;
+  $('lbPrev').hidden = $('lbNext').hidden = lbList.length < 2;
+}
+function lbOpen(k) {
+  lbList = ITEMS[curPrint].shots || []; if (!lbList.length) return;
+  lbFrom = document.activeElement; lbShow(k);
+  lb.classList.add('on'); lb.setAttribute('aria-hidden', 'false'); $('lbX').focus({ preventScroll: true });
+}
+function lbClose() { if (!lbOn()) return; lb.classList.remove('on'); lb.setAttribute('aria-hidden', 'true'); if (lbFrom && lbFrom.focus) lbFrom.focus({ preventScroll: true }); }
+ppRight.addEventListener('click', e => {
+  const a = e.target.closest('.pp-shots a'); if (!a) return;
+  e.preventDefault(); lbOpen([...ppRight.querySelectorAll('.pp-shots a')].indexOf(a));
+});
+$('lbX').addEventListener('click', lbClose);
+$('lbPrev').addEventListener('click', () => lbShow(lbI - 1));
+$('lbNext').addEventListener('click', () => lbShow(lbI + 1));
+lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.contains('lb-fig')) lbClose(); });   // klik area kosong menutup
+lb.addEventListener('pointerdown', e => { lbX0 = e.clientX; });
+lb.addEventListener('pointerup', e => { if (lbX0 == null || lbList.length < 2) return; const dx = e.clientX - lbX0; lbX0 = null; if (Math.abs(dx) > 50) lbShow(lbI + (dx < 0 ? 1 : -1)); });   // geser di HP
+addEventListener('hashchange', lbClose);   // tombol kembali browser / pindah halaman menutup penampil
+const cardHTML = i => { const p = ITEMS[i]; return `<button class="card" type="button" data-i="${i}"><span class="im" data-p="${i}"></span><span class="ct">${esc(p.title)}</span><span class="ca">${esc(p.sub)}</span><span class="cp">${esc(p.kind.toUpperCase())}</span></button>`; };
+
+function renderPage(i) {
+  const p = ITEMS[i]; curPrint = i;
+  ppImg.dataset.p = i; ppImg.setAttribute('aria-label', p.title); $('ppNum').textContent = `${pad(i + 1)}/${pad(ITEMS.length)}`;
+  ppRight.innerHTML = `
+    <p class="pp-kind">${esc(p.kind.toUpperCase())}</p>
+    <h2 class="pp-title">${esc(p.title)}</h2>
+    <p class="pp-artist">${esc(p.sub)}</p>
+    <p class="pp-desc">${esc(p.desc)}</p>
+    ${p.meta ? `<p class="pp-price">${esc(p.meta)}</p>` : ''}
+    ${p.shots && p.shots.length ? `<div class="pp-shots"><p class="pp-shots-h">SCREENS · ${p.shots.length}</p>${p.shots.map((u, k) =>
+      `<a href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(u)}" alt="${esc(p.title)}, screen ${k + 1} of ${p.shots.length}" loading="lazy" decoding="async" onload="this.parentNode.classList.toggle('tall', this.naturalHeight > this.naturalWidth)"></a>`).join('')}</div>` : ''}`;
+  $('colCards').innerHTML = [1, 2, 3, 4].map(k => cardHTML((i + k) % ITEMS.length)).join('');
+}
+
+function setOverlay(on) { document.body.classList.toggle('ov', on); pill.classList.remove('on'); }
+function setToggle(listOn) { $('tGal').setAttribute('aria-pressed', String(!listOn)); $('tList').setAttribute('aria-pressed', String(listOn)); }
+function showSheet(el, on) { el.classList.toggle('on', on); el.setAttribute('aria-hidden', String(!on)); }
+
+let printFrom = 'gallery';   // asal halaman detail: 'list' atau 'gallery' → tujuan tombol kembali
+function openPrint(i, from) {
+  if (!page.classList.contains('on')) printFrom = list.classList.contains('on') ? 'list' : 'gallery';   // "Lihat juga" tetap memakai asal semula
+  $('ppBack').textContent = printFrom === 'list' ? '← Back to the index' : atDoor() ? '← Back' : '← Back to the gallery';
+  renderPage(i); lastPrint = i;
+  setOverlay(true); showSheet(list, false); showSheet(page, true); setToggle(false);
+  page.querySelectorAll('.dt').forEach(d => d.classList.remove('on'));
+  clearTimeout(detailTimer);
+  detailTimer = setTimeout(() => page.querySelectorAll('.dt').forEach(d => d.classList.add('on')), RM ? 0 : 320);
+  paintAll(page);
+  requestAnimationFrame(() => {
+    const to = ppImg.getBoundingClientRect();
+    if (!from || RM) { ppImg.style.visibility = ''; return; }
+    ppImg.style.visibility = 'hidden';
+    flyer.dataset.p = i; paint(flyer);
+    Object.assign(flyer.style, { display: 'block', left: to.left + 'px', top: to.top + 'px', width: to.width + 'px', height: to.height + 'px' });
+    const a = flyer.animate([
+      { transform: `translate(${from.left - to.left}px, ${from.top - to.top}px) scale(${from.width / to.width}, ${from.height / to.height})` },
+      { transform: 'none' }], { duration: 560, easing: 'cubic-bezier(.22,1,.36,1)' });
+    a.onfinish = () => { ppImg.style.visibility = ''; flyer.style.display = 'none'; };
+  });
+}
+$('colCards').addEventListener('click', e => {
+  const c = e.target.closest('.card'); if (!c) return;
+  const r = c.querySelector('.im').getBoundingClientRect();
+  page.scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' });
+  openPrint(+c.dataset.i, r);
+});
+function openList() {
+  setOverlay(true); showSheet(page, false); showSheet(list, true); setToggle(true);
+  paintAll(list);
+}
+$('listCards').innerHTML = ITEMS.map((_, i) => cardHTML(i)).join('');
+$('listCards').addEventListener('click', e => {
+  const c = e.target.closest('.card'); if (!c) return;
+  openPrint(+c.dataset.i, c.querySelector('.im').getBoundingClientRect());
+});
+function nearestOuter(i) {   // slot dinding luar terdekat yang benar-benar memajang karya i
+  let best = null;
+  for (let s = 0; s < 36; s++) { if (!outerBySlot[s] || outerBySlot[s].userData.i !== i) continue; const a = near(s * STEP, cur.th); if (!best || Math.abs(a - cur.th) < Math.abs(best.a - cur.th)) best = { a, s }; }
+  return best;
+}
+function backToRoom(focusI = lastPrint) {
+  if (NOGL) { openList(); return; }
+  const wasOpen = overlayOpen() || (atDoor() && focusI != null);
+  if (atDoor() && focusI != null) leaveDoor();
+  if (wasOpen) { pageFading = true; setTimeout(() => { pageFading = false; }, 320); }
+  showSheet(page, false); showSheet(list, false); setOverlay(false); setToggle(false);
+  if (focusI == null) return;
+  setCompact(true);   // menuju satu karya: judul mengecil seperti saat karya diklik langsung
+  const best = nearestOuter(focusI);
+  if (wasOpen) { gl = null; cur = { th: best.a + Doff(), ...walkPose() }; target = cur.th; mode = 'walk'; }
+  else if (mode === 'glide') return;
+  glideTo(focusPose(best.a, 'out'), 'focus', outerBySlot[best.s]);
+}
+$('tGal').addEventListener('click', () => backToRoom());
+$('tList').addEventListener('click', openList);
+$('enter').addEventListener('click', e => { e.preventDefault(); openList(); });
+$('logo').addEventListener('click', e => { e.preventDefault(); if (overlayOpen()) backToRoom(null); if (mode === 'focus') stepBack(); if (!RM) setCompact(false); });
+$('room').addEventListener('click', () => backToRoom());
+function closePrint() { if (printFrom === 'list') openList(); else backToRoom(atDoor() ? null : lastPrint); }
+$('ppBack').addEventListener('click', closePrint);
+function stepPrint(d) {   // karya sebelumnya / berikutnya (melingkar 09 → 01)
+  if (!page.classList.contains('on')) return;
+  openPrint((curPrint + d + ITEMS.length) % ITEMS.length, null);
+  if (!RM) ppImg.animate([{ opacity: 0, transform: `translateX(${d * 22}px)` }, { opacity: 1, transform: 'none' }], { duration: 480, easing: 'cubic-bezier(.22,1,.36,1)' });
+  if (page.scrollTop > ppImg.offsetTop + ppImg.offsetHeight) page.scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' });
+}
+$('ppPrev').addEventListener('click', () => stepPrint(-1));
+$('ppNext').addEventListener('click', () => stepPrint(1));
+{ let sx = null, sy = 0;   // geser gambar ke kiri/kanan di layar sentuh
+  ppImg.addEventListener('touchstart', e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+  ppImg.addEventListener('touchend', e => { if (sx == null) return; const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy; sx = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) stepPrint(dx < 0 ? 1 : -1); }, { passive: true }); }
+document.querySelectorAll('.ft-yr').forEach(y => { y.textContent = new Date().getFullYear(); });   // tahun © mengikuti tahun berjalan
+list.append(page.querySelector('.foot').cloneNode(true));   // footer yang sama di dasar halaman daftar
+{ const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: .15 });
+  document.querySelectorAll('.foot').forEach(f => io.observe(f)); }
+document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault(); const go = a.dataset.go;
+  if (go === 'gallery') backToRoom(); else if (go === 'list') { openList(); list.scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' }); }
+  else if (go === 'about') {   // kamera tetap meluncur ke poster About, lalu halaman detailnya langsung terbuka
+    const ai = ITEMS.findIndex(it => it.kind === 'About');
+    if (NOGL) { openPrint(ai, null); return; }
+    backToRoom(ai); if (mode === 'glide' && gl && gl.mesh && gl.mesh.userData.i === ai) autoOpen = ai;
+  }
+}));
+
+
+resize();
+/* ================= URL & tombol back/forward browser =================
+   '' = pintu · #gallery = lorong · #all = daftar · #work-03 = halaman detail.
+   Setiap perpindahan dari UI dicatat ke riwayat; menutup sesuatu lewat UI = mundur satu langkah riwayat,
+   sehingga tombol back browser / swipe-back HP selalu kembali ke tampilan sebelumnya, bukan keluar dari situs. */
+const parseRoute = h => { h = (h || '').replace(/^#/, ''); const m = /^work-(\d+)$/.exec(h);
+  if (m && +m[1] >= 1 && +m[1] <= ITEMS.length) return h; return h === 'gallery' || h === 'all' ? h : ''; };
+const routeURL = r => r ? '#' + r : location.pathname + location.search;
+function routeNow() {
+  if (page.classList.contains('on')) return 'work-' + pad(lastPrint + 1);
+  if (list.classList.contains('on')) return 'all';
+  return atDoor() ? '' : 'gallery';
+}
+let navRoutes = null, navIdx = 0, applying = false;
+function initRoute() {
+  const r = parseRoute(location.hash); navRoutes = ['']; navIdx = 0;
+  history.replaceState({ i: 0 }, '', routeURL(''));
+  if (r) applyRoute(r);   // tautan langsung, mis. .../#work-02 → langsung membuka karya itu
+}
+function syncRoute() {   // dipanggil tiap frame: mencatat perubahan tampilan ke riwayat browser
+  if (!navRoutes || applying || ent || ex) return;
+  const r = routeNow(); if (r === navRoutes[navIdx]) return;
+  if (navIdx > 0 && navRoutes[navIdx - 1] === r) { navIdx--; applying = true; history.back(); return; }   // UI "kembali" = mundur di riwayat
+  if (r.startsWith('work-') && navRoutes[navIdx].startsWith('work-')) { navRoutes[navIdx] = r; history.replaceState({ i: navIdx }, '', routeURL(r)); return; }   // pindah karya lewat "Lihat juga"
+  navRoutes.length = navIdx + 1; navRoutes.push(r); navIdx++; history.pushState({ i: navIdx }, '', routeURL(r));
+}
+function applyRoute(r) {
+  if (r === routeNow()) return;
+  if (r.startsWith('work-')) { openPrint(+r.slice(5) - 1, null); return; }
+  if (r === 'all') { openList(); return; }
+  if (r === 'gallery') {
+    if (page.classList.contains('on')) backToRoom(lastPrint); else if (list.classList.contains('on')) backToRoom(null);
+    if (atDoor() && !overlayOpen()) enterGallery(); return; }
+  // r === '' (pintu)
+  if (overlayOpen()) backToRoom(null);
+  if (!atDoor()) { if (mode === 'focus') { focused = null; mode = 'walk'; } exitToDoor(); }
+}
+addEventListener('popstate', e => {
+  if (!navRoutes) return;
+  const i = e.state && typeof e.state.i === 'number' ? e.state.i : 0;
+  const r = parseRoute(location.hash);
+  if (applying) { applying = false; navIdx = i; return; }   // mundur yang dipicu UI sendiri: tampilan sudah sesuai
+  navIdx = Math.min(i, navRoutes.length - 1); if (navRoutes[navIdx] !== r) { navRoutes.length = navIdx + 1; navRoutes[navIdx] = r; }
+  applyRoute(r);
+});
+
+requestAnimationFrame(frame);
+window.__dbg = { get cur() { return cur; }, get mode() { return mode; }, printMeshes, projectRect, camera };
+</script>
+</body>
+</html>
