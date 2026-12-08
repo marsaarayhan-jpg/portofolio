@@ -1337,6 +1337,7 @@ const texReady = fontsReady.then(() => Promise.all(ITEMS.map(async (it, i) => {
     g.fillStyle = '#E0C488'; g.font = '500 40px Cinzel'; g.fillText(/^\d/.test(it.year) ? `${it.year} · WORK` : it.year, 30, 222);
   }, PS);
   labelMats[i].opacity = 1; labelMats[i].needsUpdate = true; sceneVer++;
+  renderer.initTexture?.(t); renderer.initTexture?.(labelMats[i].map);   // kirim ke GPU sekarang (masih di pintu), bukan saat animasi masuk → tidak patah-patah
 }))).then(() => paintAll());
 
 
@@ -1523,6 +1524,10 @@ function projectRect(mesh) {
 
 /* ================= loop ================= */
 const hl = $('hl');
+/* HP: saat kamera/pintu bergerak render 1,5× agar lancar; begitu diam kembali 2× agar poster & teks tajam */
+let hiRes = true;
+const resK = () => Math.min(devicePixelRatio, hiRes || !small() ? 2 : 1.5);
+const setRes = hi => { if (hi === hiRes || !composer) return; hiRes = hi; composer.setPixelRatio(resK()); lastSig = null; };
 let last = performance.now();
 function frame(now) {
   requestAnimationFrame(frame);
@@ -1577,6 +1582,7 @@ function frame(now) {
   if (small() && mode === 'focus' && focused && !overlayOpen()) {
     const r = projectRect(focused); pill.style.left = r.left + r.width / 2 + 'px'; pill.style.top = r.top + r.height * .55 + 'px'; pill.classList.add('on');
   } else if (small()) pill.classList.remove('on');
+  setRes(!(small() && (gl || swing || mode === 'enter' || mode === 'exit' || (mode === 'walk' && Math.abs(target - cur.th) > 1e-3))));
   if (!overlayOpen() || pageFading) { if (composer) {
       cullHidden(); camera.updateMatrixWorld(); const sig = sceneVer + '|' + swingA + ',' + swingB + '|' + camera.matrixWorld.elements.join() + '|' + camera.projectionMatrix.elements.join();
       if (sig !== lastSig) {   // ada yang berubah: render penuh (pantulan, AO, bloom); bayangan pintu hanya dihitung ulang saat daun pintu bergerak
@@ -1601,7 +1607,7 @@ function updatePos() {
 
 function resize() {
   const w = innerWidth, h = innerHeight; sceneVer++;
-  renderer.setSize(w, h); if (composer) { composer.setPixelRatio(Math.min(devicePixelRatio, 2)); composer.setSize(w, h); }
+  renderer.setSize(w, h); if (composer) { composer.setPixelRatio(resK()); composer.setSize(w, h); }
   camera.aspect = w / h;
   // FOV vertikal dihitung dari target FOV horizontal 80°, dibatasi 60–70° → komposisi pintu + kandelar konsisten di semua rasio layar
   camera.fov = THREE.MathUtils.clamp(2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(40)) / camera.aspect) * 180 / Math.PI, 60, 70); camera.updateProjectionMatrix();
