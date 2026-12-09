@@ -323,7 +323,7 @@ body.door #enter { color:var(--gold); border-color:var(--gold); }
   <p>The connection may be slow, or this browser may not support 3D. Please reload the page, or reach me directly.</p>
   <div class="row"><a href="https://wa.me/6287757856929" target="_blank" rel="noopener">MESSAGE ON WHATSAPP</a><button type="button" onclick="location.reload()">RELOAD</button></div>
 </div></div>
-<script>setTimeout(function () { if (!window.__ready) document.documentElement.classList.add('fail'); }, 10000);</script>
+<script>setTimeout(function () { if (!window.__ready) document.documentElement.classList.add('fail'); }, 25000);   // koneksi HP lambat: beri waktu lebih sebelum menyerah</script>
 
 <div class="gui">
   <div class="arrows">
@@ -388,6 +388,7 @@ body.door #enter { color:var(--gold); border-color:var(--gold); }
   <button type="button" class="lb-btn lb-nav lb-next" id="lbNext" aria-label="Next screen">→</button>
 </div>
 
+<script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js"></script>   <!-- iOS/Safari < 16.4 belum mengenal importmap -->
 <script type="importmap">
 { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
 </script>
@@ -443,6 +444,8 @@ const $ = id => document.getElementById(id);
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const MQ = matchMedia('(max-width:819px), (orientation:portrait) and (max-width:1100px), (orientation:landscape) and (max-height:500px)');
 const small = () => MQ.matches;
+if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prototype.roundRect = function (x, y, w, h, r) {   // iOS < 16
+  r = Math.min(+r || 0, w / 2, h / 2); this.moveTo(x + r, y); this.arcTo(x + w, y, x + w, y + h, r); this.arcTo(x + w, y + h, x, y + h, r); this.arcTo(x, y + h, x, y, r); this.arcTo(x, y, x + w, y, r); this.closePath(); };
 const portraitSmall = () => MQ.matches && innerWidth < innerHeight;
 const esc = t => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const pad = n => String(n).padStart(2, '0');
