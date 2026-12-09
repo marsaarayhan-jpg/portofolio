@@ -404,7 +404,7 @@ import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
    Poster karya dibuat otomatis dengan format yang sama: nama + screenshot desktop pertama (melebar) + screenshot HP pertama (meninggi).
    poster: 'name' = poster hanya berisi nama aplikasi. `img` (opsional) = sampul khusus untuk lukisan non-karya. */
 const ITEMS = [
-  { kind: 'Work', title: 'Time Capsule', sub: 'Web app · Digital time capsule', year: '2026', motif: 'web', need: 'Web app', img: null,
+  { kind: 'Work', title: 'Time Capsule', sub: 'Web app · Digital time capsule', year: '2025', motif: 'web', need: 'Web app', img: null,
     shots: ['assets/timecapsule-1.jpg', 'assets/timecapsule-2.jpg', 'assets/timecapsule-3.jpg', 'assets/timecapsule-mobile-1.jpg'],
     desc: 'A private place to write letters to the future. Users write a message, choose the exact date it may be opened, and seal it; the capsule stays locked until that moment, with a live countdown showing the time left.', meta: 'Live at timecapsule.my.id · Full case study in preparation' },
   { kind: 'Work', title: 'Jinsei Work', sub: 'Website · Online store', year: '2026', motif: 'web', need: 'Toko online', img: null,
@@ -918,7 +918,7 @@ const LABEL_W = 1.2, LABEL_GEO = new THREE.PlaneGeometry(LABEL_W, LABEL_W * 260 
 
 const printMats = ITEMS.map(() => new THREE.MeshBasicMaterial({ color: '#1A1815' }));
 const labelMats = ITEMS.map(() => { const m = new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, opacity: 0 });
-  m.onBeforeCompile = sh => { sh.fragmentShader = sh.fragmentShader.replace('#include <map_fragment>', 'diffuseColor *= texture2D( map, vMapUv, -0.6 );'); };   // mip bias: teks kecil di bawah poster tetap tajam (tidak lembek karena mipmap)
+  m.onBeforeCompile = sh => { sh.fragmentShader = sh.fragmentShader.replace('#include <map_fragment>', '#ifdef USE_MAP\n diffuseColor *= texture2D( map, vMapUv, -0.6 );\n#endif'); };   // mip bias: teks kecil di bawah poster tetap tajam (tidak lembek karena mipmap)
   return m; });
 const printMeshes = [], outerBySlot = [];
 function addGroup(angle, rad, outward, i, wall, slot) {
