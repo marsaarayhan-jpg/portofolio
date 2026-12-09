@@ -1708,7 +1708,7 @@ function openPrint(i, from) {
     if (!from || RM) { ppImg.style.visibility = ''; return; }
     ppImg.style.visibility = 'hidden';
     flyer.dataset.p = i; paint(flyer);
-    Object.assign(flyer.style, { display: 'block', left: to.left + 'px', top: to.top + 'px', width: to.width + 'px', height: to.height + 'px' });
+    Object.assign(flyer.style, { display: 'block', left: to.left + 'px', top: to.top + 'px', width: to.width + 'px', height: to.height + 'px', boxShadow: getComputedStyle(ppImg).boxShadow });   // bingkai emas ikut terbang sejak awal
     const a = flyer.animate([
       { transform: `translate(${from.left - to.left}px, ${from.top - to.top}px) scale(${from.width / to.width}, ${from.height / to.height})` },
       { transform: 'none' }], { duration: 560, easing: 'cubic-bezier(.22,1,.36,1)' });
