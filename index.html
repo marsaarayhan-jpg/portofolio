@@ -796,6 +796,11 @@ let makeChand;   // pembuat kandelar (dipakai juga di serambi)
   const at = (geo, x, y, z) => { geo.translate(x, y, z); return geo; };
   const yb = H - 1.4, ARM = 6, AR = .4, brass = [], candles = [], flames = [], crystals = [];
   const medal = lathe([[.7, 0], [.66, -.012], [.62, -.016], [.58, -.012], [.54, -.02], [.47, -.024], [.42, -.018], [.38, -.03], [.31, -.036], [.26, -.03], [.22, -.045], [.16, -.05], [.12, -.065], [.07, -.075], [.03, -.08], [0, -.08]], 48).translate(0, H - .002, 0);   // medali plafon berundak
+  { // medali: plester senada plafon (bukan logam yang memantulkan karpet merah), sedikit lebih terang di tengah karena tersorot lilin
+    const ps = medal.attributes.position, cl = [], A = new THREE.Color('rgb(64,49,34)'), B = new THREE.Color('rgb(104,80,54)'), c = new THREE.Color();
+    for (let k = 0; k < ps.count; k++) { c.lerpColors(B, A, Math.min(1, Math.hypot(ps.getX(k), ps.getZ(k)) / .7)); cl.push(c.r, c.g, c.b); }
+    medal.setAttribute('color', new THREE.Float32BufferAttribute(cl, 3)); }
+  const rings = []; [[.7, .002], [.42, .018], [.16, .05]].forEach(([r, d]) => rings.push(at(new THREE.TorusGeometry(r, .009, 6, 96).rotateX(Math.PI / 2), 0, H - d - .004, 0)));   // cincin emas tipis, senada garis emas plafon
   for (let y = H - .07, k = 0; y > yb + .42; y -= .05, k++) { const l = new THREE.TorusGeometry(.022, .006, 6, 12); if (k % 2) l.rotateY(Math.PI / 2); brass.push(at(l, 0, y, 0)); }   // rantai
   brass.push(at(lathe([[0, .42], [.012, .42], [.03, .4], [.03, .37], [.014, .35], [.016, .3], [.045, .27], [.05, .24], [.02, .21], [.015, .16], [.06, .12], [.085, .07],
     [.09, .03], [.07, 0], [.11, -.03], [.12, -.06], [.08, -.08], [.035, -.1], [.045, -.14], [.04, -.17], [.012, -.2], [.02, -.24], [.012, -.28], [0, -.3]]), 0, yb, 0));   // batang vas + bola bawah
@@ -811,7 +816,7 @@ let makeChand;   // pembuat kandelar (dipakai juga di serambi)
     const cr = new THREE.OctahedronGeometry(.02, 0); cr.scale(1, 1.8, 1); crystals.push(at(cr, P(.3, 0).x, yb - .14, P(.3, 0).z));   // liontin kristal
   }
   { const cr = new THREE.OctahedronGeometry(.035, 0); cr.scale(1, 2, 1); crystals.push(at(cr, 0, yb - .38, 0)); }
-  const PARTS = [[[medal], Object.assign(brassMat.clone(), { side: THREE.DoubleSide })], [brass, brassMat], [candles, candleMat], [flames, flameMat], [crystals, crystalMat]].map(([gs, m]) => [mergeGeometries(gs.map(g => g.index ? g.toNonIndexed() : g)), m]);
+  const PARTS = [[[medal], new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.DoubleSide })], [rings, new THREE.MeshBasicMaterial({ color: 'rgb(178,140,74)' })], [brass, brassMat], [candles, candleMat], [flames, flameMat], [crystals, crystalMat]].map(([gs, m]) => [mergeGeometries(gs.map(g => g.index ? g.toNonIndexed() : g)), m]);
   const haloS = new THREE.SpriteMaterial({ map: haloTex, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, color: glow('#ffffff', .5) }), haloSoft = haloS.clone(); haloSoft.color = glow('#ffffff', .16);
   makeChand = () => { const ch = new THREE.Group();
     PARTS.forEach(([geo, m]) => { const mesh = new THREE.Mesh(geo, m); mesh.raycast = () => {}; ch.add(mesh); });
