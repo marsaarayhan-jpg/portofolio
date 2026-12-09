@@ -236,7 +236,8 @@ body.compact .toggle { bottom:calc(175 * var(--u)); }
 /* ---------- depan pintu ---------- */
 body.door .arrows, body.door .hint { opacity:0; visibility:hidden; pointer-events:none; }
 body.door .kicker { color:var(--gold); background:rgba(11,10,9,.62); padding:7px 12px 6px; border-radius:99px; -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }   /* ajakan masuk lebih terbaca di atas karpet & tali */
-body.door #enter { color:var(--gold); border-color:var(--gold); }   /* jalan pintas ke daftar karya langsung dari halaman awal */
+body.door #enter { color:var(--gold); border-color:var(--gold); }
+.ctas { display:flex; flex-wrap:wrap; align-items:flex-end; gap:calc(14 * var(--u)) max(22px, calc(30 * var(--u))); }   /* VIEW ALL + WhatsApp berdampingan */   /* jalan pintas ke daftar karya langsung dari halaman awal */
 .arrows, #enter { transition:opacity .6s, visibility 0s; }
 /* tombol panah kiri/kanan disembunyikan; navigasi lewat gulir, seret, atau tombol panah keyboard */
 .arrows { display:none !important; }
@@ -339,8 +340,8 @@ body.door #enter { color:var(--gold); border-color:var(--gold); }   /* jalan pin
       <h1 class="ln" id="hl"><span><span class="wd">PORTFOLIO</span></span></h1>
     </div>
     <div class="lead" id="lead">
-      <p class="tag">A curated collection of websites and applications, each one designed and built by Rayhan Marsa.A.</p>
-      <a class="enter ln" href="#" id="enter"><span>VIEW ALL →</span></a>
+      <p class="tag">Websites and web apps for businesses, from online stores to clinic and point-of-sale systems, each one designed and built by Rayhan Marsa.A.</p>
+      <div class="ctas"><a class="enter ln" href="#" id="enter"><span>VIEW ALL →</span></a><a class="enter ln wa" href="https://wa.me/6287757856929" target="_blank" rel="noopener" aria-label="Message Rayhan on WhatsApp (opens in a new tab)"><span>WHATSAPP ↗</span></a></div>
     </div>
   </div>
 </div>
